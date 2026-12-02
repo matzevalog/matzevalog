@@ -65,7 +65,7 @@ hebrew2greg <- function(hebrew_date) {
 # hebrew2greg("30.Ad.5710")
 
 # codes <- c("QBA", "SDB")
-codes <- c("QBA")
+codes <- c("QBA", "NVL")
 
 map(codes, function(code){
   
@@ -84,6 +84,8 @@ map(codes, function(code){
   str_glue("data/{code}_координаты.xlsx") |> 
     read_xlsx() |> 
     select(Number, Latitude, Longitude) |> 
+    mutate(Latitude = as.double(Latitude), 
+           Longitude = as.double(Longitude))
     filter(!is.na(Number)) ->
     coordinates
   
@@ -92,7 +94,7 @@ map(codes, function(code){
     full_join(coordinates, by = "Number") |> 
     mutate(Year = as.character(Year))
 }) |> 
-  list_rbind() |> 
+  list_rbind() 
   distinct() |> 
   mutate(Code = str_extract(Number, "[A-z]{1,}"),
          Final = str_extract(Number, "[A-z]{1,}$"),
@@ -324,9 +326,11 @@ map(codes, function(code){
          license = "[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ru)",
          place = case_when(str_detect(Number, "QBA") ~ 'Куба (цент.)',
                            str_detect(Number, "SDB") ~ 'Стародуб',
+                           str_detect(Number, "NVL") ~ 'Невель',
                            TRUE ~ NA),
          flag = case_when(str_detect(Number, "QBA") ~ 'AZ',
                            str_detect(Number, "SDB") ~ 'RU',
+                          str_detect(Number, "NVL") ~ 'RU',
                            TRUE ~ NA)) |> 
   ungroup() ->
   res

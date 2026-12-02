@@ -256,6 +256,7 @@ for_qmd_generation |>
   ungroup() |>
   mutate(place_tag = case_when(str_detect(Number, "QBA") ~ "QBA",
                                str_detect(Number, "SDB") ~ "SDB",
+                               str_detect(Number, "NVL") ~ "NVL",
                                TRUE ~ NA)) |> 
   distinct() ->
   for_qmd_generation_second_step
@@ -311,7 +312,8 @@ for_qmd_generation_second_step |>
   group_by(Number) |>
   mutate(name_dates = str_c(name_dates, collapse = "\n---\n\n"),
          Place2 = case_when(place == "Куба (цент.)" ~ "Куба (центральное)",
-                            place == "Стародуб" ~ "Стародуб")) |>
+                            place == "Стародуб" ~ "Стародуб",
+                            place == "Невель" ~ "Невель")) |>
   str_glue_data(
 '
 ---
