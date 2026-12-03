@@ -1,0 +1,271 @@
+---
+title: "Невель"
+subtitle: "Россия"
+description: " "
+short-title: "Невель"
+place: "Невель"
+country: "Россия"
+hist-location: "Российская империя, Витебская губерния"
+catalog: '[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"} Каталог](/tombstones.qmd#category=c:NVL){.btn .btn-outline-info .custom-btn role="button"}'
+lat: 56.028602
+lng: 29.918868
+community: "евреи-ашкеназы"
+tomb-dating: "1910--2024"
+status: "действующее"
+tomb-amount: 764
+area: "4,5 га"
+year: 2026
+code: "NVL"
+source: "Архив полевых исследований Центра «Сэфер»"
+link: https://sfira.org
+contact: students@sefercenter.org
+image: ../additional_images/NVL_cover.JPG
+lightbox: true
+df-print: kable
+format: 
+  html:
+    custom-callout:
+      tip-callout:
+        icon: false 
+        color: "#dbae63"
+    filters:
+      - custom-callout
+    title-block-banner: "#00000000"
+    title-block-banner-color: "rgba(255, 255, 255, 0.9)"
+include-in-header:
+  - text: |
+      <style>
+      .description { display: none; }
+
+      .reduced-intervals p { margin-bottom: 0.4em; }
+
+      .button-intervals p {
+        margin-top: 1.5em;
+        margin-bottom: 0;
+      }
+
+      .panel-tabset { margin-top: 2em; }
+
+      #title-block-header .quarto-title-banner {
+        display: grid !important;
+        align-items: center;
+        min-height: fit-content;
+      }
+      
+      #title-block-header .quarto-title {
+        align-self: center;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+      
+      #title-block-header .quarto-title-meta {
+        display: none !important;
+      }
+
+      #title-block-header {
+        align-items: center;
+        background: 
+          linear-gradient(
+            rgba(0, 0, 0, 0),
+            rgba(0, 0, 0, 0)
+          ),
+          url(../additional_images/NVL_banner.png);
+        background-size: contain; 
+        background-repeat: no-repeat;
+        aspect-ratio: 1920 / 360;
+        min-height: 100px;
+        background-position-y: top;
+        margin-block-end: 0em;
+        opacity: 1;
+        z-index: -1;
+      }    
+     
+      table, table tr, table th, table td {
+        border: none !important;
+        border-bottom: none !important;
+        border-top: none !important;
+      } 
+      
+      .figure p {
+        overflow: hidden;
+        border-radius: 0.25em;
+        margin-bottom: 0.5em !important;
+      }
+
+      .figure img {
+          transition: transform 0.2s ease-in-out, filter 0.2s ease-in-out;
+          margin-bottom: 0em;
+          display: block;
+      }
+    
+      .figure img:hover {
+          transform: scale(1.05);
+          filter: brightness(100%);
+      }
+
+      .figure figcaption {
+          display: none;
+      }
+
+      .table-striped td:nth-child(1),
+      .table-striped td:nth-child(3) {
+          color: #929292;
+      }
+
+      .table-striped tr {
+          --bs-table-accent-bg: #fff;
+          vertical-align: middle;
+      }     
+
+      </style>
+
+include-after-body:
+  - text: |
+      <script>
+          document.addEventListener("DOMContentLoaded", function() {
+            const lightboxLinks = document.querySelectorAll('a.lightbox');
+            
+            lightboxLinks.forEach(link => {
+              const img = link.querySelector('img');
+              if (img && img.alt) {
+                link.setAttribute('data-bs-toggle', 'tooltip');
+                link.setAttribute('data-bs-placement', 'bottom');
+                
+                new bootstrap.Tooltip(link, {
+                  title: img.alt
+                });
+              }
+            });
+          });
+      </script>
+---
+
+::: {style="font-size: 1em; margin-bottom: 1.5em"}
+[Кладбища](../cemeteries.qmd) > NVL
+:::
+
+::: {.custom-frame}
+
+|||||
+|-------------|------------------------------------------------------------------------|-----------------|------------------------------------------|
+| Место       | Невель                                                                 | Площадь         | 4,5 га                                   |
+| Расположение| Россия, Псковская область                                              | Памятников      | 746                                      |
+| Координаты  | [56°01'43.0"N 29°55'17.2"E](https://maps.app.goo.gl/Q5mTF7iWomiFhdaYA) | Датировка       | 1910--2024                               |
+| Община      | евреи-ашкеназы                                                         | Год описания    | 2026                                     |
+| Статус      | действующее                                                            | Источник        | Архив полевых исследований Центра «Сэфер»|
+
+: {.striped tbl-colwidths="[14,36,14,36]"}
+
+:::
+
+:::: {.panel-tabset}
+
+### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;"}  О кладбище
+
+Еврейское кладбище Невеля расположено в городской черте на пересечении ул. Зеленой и Белодедова. Некрополь занимает площадь ок. 4,5 га, на момент лета 2026 г. значительная часть территории покрыта густой растительностью (деревья и кустарники), центральная часть территории -- заболочена. С востока на запад кладбище пересекает дорога, надгробия в этой части кладбища сохранились частично. В восточной части некрополя расположен военный мемориал и две братские могилы солдат Красной армии, которые используются для подзахоронений останков солдат, обнаруженных поисковиками.
+
+Самые ранние надгробия невельского кладбища датируются 1820-ми гг. С этого периода территория некрополя непрерывно использовалась еврейской общиной Невеля. Захоронения на кладбище и продолжается по сей день, кладбище является действующим и используется для новых захоронений и подзахоронений.
+
+На кладбище можно выделить несколько участков по периодам. Юго-восточная часть кладбища -- самые ранние надгробия (вторая четверть -- середина XIX в.), юго-западная часть кладбища -- захоронения начала XX в., северо-западная часть кладбища -- захоронения 1920--1960-х гг., северо-восточный участок -- с 1970-х и по настоящее время.
+
+Вплоть до середины 1970-х гг. большинство надгробий имели двуязычные тексты, на иврите и русском. Ивритские тексты сохраняли традиционную структуру текстов эпитафий: вводную фразу «здесь покоится», запись имени и патронима покойного, дату смерти по еврейскому календарю и заключительную фразу «Да будет душа его/её завязана в узле жизни». Многочисленные двуязычные тексты представляют богатый материал для исследователей еврейской ономастики.
+
+Частичная каталогизация кладбища была выполнена в рамках [школы-экспедиции центра «Сэфер»](https://sefercenter.org/rus/education/educational_programmes/nevel2026.php), проходившей 2--9 августа 2026 г. В ходе экспедиции была исследована современная часть некрополя (севро-западный и северо-восточный участки) и задокументированы 746 памятников, самые ранние из которых датируются 1910-ми гг. Работу по каталогизации кладбища планируется продолжить в будущем.
+
+*Текст подготовила А. Киселева*
+
+### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"}  Карта
+
+::::{.columns .reduced-intervals}
+
+::: {.column style="width: 50%; text-align: left;"}
+**Онлайн--карта**
+:::
+
+::: {.column style="width: 50%; text-align: right;"}
+[[{{< fa regular file-pdf size=sm >}}]{style="vertical-align: middle"} Скачать pdf-карту](../data/NVL_map.pdf){.btn .btn-outline-info .btn-sm role="button"}
+:::
+
+::::
+
+- Нажмите [{{< fa layer-group size=sm >}}]{style="vertical-align: middle;"} чтобы выбрать вид карты и тип отображаемых памятников
+- Нажмите [{{< fa magnifying-glass size=sm >}}]{style="vertical-align: middle;"} для поиска памятника по номеру
+
+```{r}
+#| fig-height: 9
+#| fig-width: 9
+
+suppressPackageStartupMessages(library(tidyverse))
+library(leaflet)
+library(leaflet.extras)
+
+read_csv("../data/data.csv", show_col_types = FALSE, progress = FALSE) |>
+  filter(place == "Невель",
+         !is.na(Longitude),
+         !is.na(Latitude)) |> 
+  mutate(Sex = case_when(Sex == "женский" ~ "женские", 
+                         Sex == "мужской" ~ "мужские",
+                         Sex == "неизвестный" ~ "неизвестные",
+                         TRUE ~ "смешанные"),
+         Sex = factor(Sex, levels = c("мужские", "женские", "смешанные", "неизвестные")),
+         icons = case_when(Sex == "мужские" ~ "../additional_images/Tomb-men.svg",
+                           Sex == "женские" ~ "../additional_images/Tomb-women.svg",
+                           Sex == "смешанные" ~ "../additional_images/Tomb-mix.svg",
+                           Sex == "неизвестные" ~ "../additional_images/Tomb-unknown.svg"),
+         url = str_c("<div style='text-align: center;'><b>", Number, "</b>", "<br>",
+                     "<a href = ../tombstones/", Number, "-I.html>На страницу памятника</a></div>")) ->
+  for_map
+
+pal_gender <- colorFactor(palette = c("#964265", "#4B64BE", "#A7A7A7", "#E9B424"), 
+                          domain = c("мужские","женские","смешанные","неизвестные"))
+
+tombIcons <- icons(
+  iconUrl = for_map$icons,
+  iconWidth = 10, iconHeight = 12,
+  iconAnchorX = 5, iconAnchorY = 12
+)
+
+for_map |> 
+  leaflet() |>  
+  addTiles(group = "OSM") |> 
+  addProviderTiles(providers$Esri.WorldImagery, group = "Esri") |> 
+  addMarkers(lng = ~Longitude,
+             lat = ~Latitude,
+             label = ~Number,
+             icon = tombIcons,
+             group = ~Sex,
+             popup =  ~url) |> 
+  addLegend(pal = pal_gender,
+            values = ~Sex,
+            title = "", 
+            position = "bottomleft") |>
+  addLayersControl(baseGroups = c("Esri","OSM"), 
+                   overlayGroups = c("мужские","женские","смешанные","неизвестные")) |> 
+  addSearchFeatures(targetGroups = c("мужские","женские","смешанные","неизвестные"),
+                    options = searchFeaturesOptions(zoom = 20,
+                                                    position = "topright"))
+```
+
+
+### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;"}  Фотогалерея
+
+*Материалы будут добавлены позже.*
+
+### [{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"}  Каталог
+
+Частичная каталогизация кладбища была выполнена в рамках [школы-экспедиции центра «Сэфер»](https://sefercenter.org/rus/education/educational_programmes/nevel2026.php), проходившей 2--9 августа 2026 г. Полевое исследование проводилось параллельно с работами по благоустройству территории, в связи с чем было принято решение начать описание кладбища с современного (северного) участка. В ходе экспедиции были задокументированы 746 памятников: прочитаны и переведены тексты эпитафий на русском, иврите и идише; описан декор, размеры и форма памятников; сделаны фотографии памятников и произведена частичная геодезическая съемка территории.
+ 
+Работу по каталогизации кладбища планируется продолжить в следующие годы. Целью дальнейшего исследования будет описание надгробных памятников на старом (южном) участке кладбища. Во время предварительного обследования на нём были обнаружены надгробные памятники, датирующиеся 1820-ми гг.
+
+В электронном каталоге, подготовленном по результатам первой экспедиции, доступны подробные сведения о каждом надгробии, а также карта кладбища в онлайн- и pdf-форматах. 
+
+Материалы предоставлены для публикации Центром «Сэфер».
+
+::: {.button-intervals}
+
+[[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Смотреть каталог](/tombstones.qmd#category=c:NVL){.btn .btn-outline-info role="button"}
+[[{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Скачать данные (XLS-файл)](../data/NVL_data.xlsx){.btn .btn-outline-info role="button" style="margin-left: 1em;"}
+
+:::
+
+::::
