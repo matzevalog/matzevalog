@@ -1,0 +1,245 @@
+---
+title: "NVL0441"
+place: "[Невель](../cemeteries/NVL.html)"
+country-code: RU
+name-ru: "МАРКОВ Гершон, сын Шломо (Шлемович)"
+name-he: "גרשן בן שלמה"
+year-gr: 1937
+year-he: 5697
+categories:
+  - c:NVL
+  - g:мужской
+  - tt:неизвестен
+
+  - l:иврит
+  - l:русский
+  - d:-
+  - m:металл
+
+lightbox: true
+format:
+  html:
+    df-print: kable
+include-in-header:
+  - text: |
+      <style>
+         .quarto-title { display: none; }
+         .tab-content {
+            padding-top: 0.2em;
+            padding-bottom: 0.2em;
+         }
+         .panel-tabset { margin-top: 1em; }
+         table tbody tr:nth-of-type(odd) {
+            background-color: rgba(0, 0, 0, 0.04) !important;
+         }
+         table, table tr, table th, table td {
+            border: none !important;
+            border-bottom: none !important;
+            border-top: none !important;
+         }
+          .name-ru-style p { font-size: 1.2em; margin-bottom: 0.1em; }
+          .name-he-style p { font-size: 1.25em; margin-bottom: 0; color: #929292; }
+          .sidebar.sidebar-navigation>* { padding-top: 1.1em; }
+          #title-block-header { margin-block-end: 0em; }
+          
+          .date-panel .column p {margin-top: 0;
+                                  margin-bottom: 0;
+          }
+                
+         .figure p {
+              overflow: hidden;
+              border-radius: 0.25rem;
+              margin-bottom: 1.2em !important;
+          }
+          
+          .figure img {
+              transition: transform 0.2s ease-in-out, filter 0.2s ease-in-out;
+              margin-bottom: 0em;
+              display: block;
+          }
+        
+          .figure img:hover {
+              transform: scale(1.05);
+              filter: brightness(100%);
+          }
+
+          .custom-table td:nth-child(1) {
+              color: #929292;
+          }
+
+          .table-striped tr {
+            --bs-table-accent-bg: #fff;
+            vertical-align: middle;
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
+      </style>
+---
+
+::: {style="font-size: 1em; margin-bottom: 1.2em"}
+[Невель](../cemeteries/NVL.html) > NVL0441
+:::
+
+```{r}
+suppressPackageStartupMessages(library(tidyverse))
+```
+
+
+:::: {.columns}
+
+::: {.column width="20%"}
+::: {layout-ncol=4}
+
+```{r}
+#| lightbox:
+#|   group: photos
+
+knitr::include_graphics("../images/No_photo.png")
+
+```
+:::
+:::
+
+::: {.column width="1.5em"}
+:::
+
+::: {.column width="74%"}
+
+::: {.custom-frame}
+::: {.name-ru-style}
+**МАРКОВ Гершон, сын Шломо (Шлемович)**
+:::
+
+::: {.name-he-style}
+גרשן בן שלמה
+:::
+
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
+::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
+![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
+:::
+
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
+-.-.1863 
+
+[--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
+:::
+
+::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
+![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
+:::
+
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
+-.-.1937 
+
+[19.Ni.5697]{style="color: #929292"}
+:::
+
+::::
+
+:::
+
+::: {.panel-tabset}
+
+#### Эпитафия
+
+```{r}
+tibble(`Оригинал` = "...
+ר׳ גרשן בּר שלמה
+נפטר י׳ט ניסן שנ׳ תרצ׳ז
+Марков
+Гершон Шлемович
+1863 - 1937 г.",
+       `Перевод` = "…
+р. Гершон, сын Шломо
+Умер 19 нисана {5}697 года
+Марков
+Гершон Шлемович
+1863 - 1937 г.") |>
+  mutate(`Оригинал` = str_split(`Оригинал`, "
+"),
+         `Перевод` = str_split(`Перевод`, "
+")) |>
+  unnest_longer(c(`Оригинал`, `Перевод`)) |> 
+  mutate(id = 1:n()) |> 
+  relocate(id, .before = Перевод) |> 
+  rename(` ` = id) |> 
+  knitr::kable(align = c("r", "c", "l"))
+```
+
+---
+
+:::: {.custom-table-wrap}
+::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
+- - Примечания
+  -  
+
+- - Язык
+  - иврит, русский
+
+- - Метки
+  - 
+
+:::
+::::
+
+#### Памятник
+
+:::: {.custom-table-wrap}
+::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
+- - Тип памятника
+  - неизвестен
+
+- - Материал
+  - металл ( )
+
+- - Размеры
+  - 34×31×1  --- табличка; 42×2×1  --- столбик
+
+- - Тип декора
+  - -
+
+- - Элементы декора
+  -  
+
+- - Координаты
+  - [56.02876417, 29.92264917 "Показать на карте"](https://www.google.com/maps/place/56.02876417, 29.92264917)
+
+:::
+::::
+
+#### Источник
+
+:::: {.custom-table-wrap}
+::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
+- - Место хранения
+  - Архив полевых исследований Центра «Сэфер»
+
+- - Контакты
+  - students@sefer.ru
+
+- - Ссылка
+  - [https://sfira.org](https://sfira.org)
+
+- - Исходный ID
+  -  
+
+- - Условия использования
+  - [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ru)
+
+:::
+::::
+
+:::
+
+:::
+
+:::
+

@@ -1,9 +1,9 @@
 ---
 title: "QBA0957"
-place: Куба (цент.)
-flag: AZ
-name-ru: ГУРШУМОВ Экман, сын Авнила (Авнилович)
-name-he: אקמן בן אבניל
+place: "[Куба (цент.)](../cemeteries/QBA.html)"
+country-code: AZ
+name-ru: "ГУРШУМОВ Экман, сын Авнила (Авнилович)"
+name-he: "אקמן בן אבניל"
 year-gr: 2017
 year-he: 5777
 categories:
@@ -18,7 +18,7 @@ categories:
   - d:портретный
   - m:габбро-диорит
   - m:металл
-  
+
 lightbox: true
 format:
   html:
@@ -63,17 +63,23 @@ include-in-header:
         
           .figure img:hover {
               transform: scale(1.05);
-              filter: brightness(108%);
+              filter: brightness(100%);
           }
 
           .custom-table td:nth-child(1) {
               color: #929292;
           }
 
-        .table-striped tr {
+          .table-striped tr {
             --bs-table-accent-bg: #fff;
             vertical-align: middle;
-        }
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
       </style>
 ---
 
@@ -89,6 +95,7 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
+::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -100,6 +107,7 @@ knitr::include_graphics("../images/QBA0957_3.JPG")
 knitr::include_graphics("../images/QBA0957_4.JPG")
 
 ```
+:::
 :::
 
 ::: {.column width="1.5em"}
@@ -116,22 +124,25 @@ knitr::include_graphics("../images/QBA0957_4.JPG")
 אקמן בן אבניל
 :::
 
-:::: {.columns .date-panel style="display: flex; align-items: top; margin-top: 0.8em;"}
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
 23.07.1966 
 
 [--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 01.06.2017 
 
 [07.Si.5777]{style="color: #929292"}
@@ -192,7 +203,7 @@ _B_
   - иврит, русский
 
 - - Метки
-  -  
+  - 
 
 :::
 ::::
@@ -217,7 +228,7 @@ _B_
   - ваза, портрет и звезда Давида на стеле, менора с обратной стороны
 
 - - Координаты
-  - 41.3713203, 48.50950878 [Показать на карте](https://www.google.com/maps/place/41.3713203, 48.50950878){style="margin-left: 1em"}
+  - [41.3713203, 48.50950878 "Показать на карте"](https://www.google.com/maps/place/41.3713203, 48.50950878)
 
 :::
 ::::

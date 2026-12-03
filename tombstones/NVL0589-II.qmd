@@ -1,0 +1,300 @@
+---
+title: "NVL0589"
+place: "[Невель](../cemeteries/NVL.html)"
+country-code: RU
+name-ru: "ШВАРЦ Ицхок Яковлевич"
+name-he: "?"
+year-gr: 1949
+year-he: 0
+categories:
+  - c:NVL
+  - g:мужской
+  - tt:плита/саркофаг
+
+  - l:иврит
+  - l:русский
+  - d:-
+  - m:гранит
+  - m:бетон
+
+lightbox: true
+format:
+  html:
+    df-print: kable
+include-in-header:
+  - text: |
+      <style>
+         .quarto-title { display: none; }
+         .tab-content {
+            padding-top: 0.2em;
+            padding-bottom: 0.2em;
+         }
+         .panel-tabset { margin-top: 1em; }
+         table tbody tr:nth-of-type(odd) {
+            background-color: rgba(0, 0, 0, 0.04) !important;
+         }
+         table, table tr, table th, table td {
+            border: none !important;
+            border-bottom: none !important;
+            border-top: none !important;
+         }
+          .name-ru-style p { font-size: 1.2em; margin-bottom: 0.1em; }
+          .name-he-style p { font-size: 1.25em; margin-bottom: 0; color: #929292; }
+          .sidebar.sidebar-navigation>* { padding-top: 1.1em; }
+          #title-block-header { margin-block-end: 0em; }
+          
+          .date-panel .column p {margin-top: 0;
+                                  margin-bottom: 0;
+          }
+                
+         .figure p {
+              overflow: hidden;
+              border-radius: 0.25rem;
+              margin-bottom: 1.2em !important;
+          }
+          
+          .figure img {
+              transition: transform 0.2s ease-in-out, filter 0.2s ease-in-out;
+              margin-bottom: 0em;
+              display: block;
+          }
+        
+          .figure img:hover {
+              transform: scale(1.05);
+              filter: brightness(100%);
+          }
+
+          .custom-table td:nth-child(1) {
+              color: #929292;
+          }
+
+          .table-striped tr {
+            --bs-table-accent-bg: #fff;
+            vertical-align: middle;
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
+      </style>
+---
+
+::: {style="font-size: 1em; margin-bottom: 1.2em"}
+[Невель](../cemeteries/NVL.html) > NVL0589
+:::
+
+```{r}
+suppressPackageStartupMessages(library(tidyverse))
+```
+
+
+:::: {.columns}
+
+::: {.column width="20%"}
+::: {layout-ncol=4}
+
+```{r}
+#| lightbox:
+#|   group: photos
+
+knitr::include_graphics("../images/No_photo.png")
+
+```
+:::
+:::
+
+::: {.column width="1.5em"}
+:::
+
+::: {.column width="74%"}
+
+::: {.custom-frame}
+::: {.name-ru-style}
+**ШВАРЦ Ривка, дочь Йехуды (Рива Иудовна)**
+:::
+
+::: {.name-he-style}
+רבקה בת יהודה
+:::
+
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
+::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
+![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
+:::
+
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
+-.-.1877 
+
+[--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
+:::
+
+::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
+![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
+:::
+
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
+-.-.1961 
+
+[30.Av.5719]{style="color: #929292"}
+:::
+
+::::
+
+---
+
+::: {.name-ru-style}
+**ШВАРЦ Ицхок Яковлевич**
+:::
+
+::: {.name-he-style}
+?
+:::
+
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
+::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
+![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
+:::
+
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
+-- 
+
+[--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
+:::
+
+::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
+![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
+:::
+
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
+-.-.1949 
+
+[--]{style="color: #929292"}
+:::
+
+::::
+
+:::
+
+::: {.panel-tabset}
+
+#### Эпитафия
+
+```{r}
+tibble(`Оригинал` = "פנ
+האשה רבקה
+בת ר יהודה
+נפ א׳ר׳ח׳ אלול תשכא
+ת׳נ׳צ׳ב׳ה׳
+Шварц
+Рива
+Иудовна
+1877 - 1961
+Шварц
+Ицхок
+Янкелевич
+- 1949
+От детей
+папы и мамы",
+       `Перевод` = "Здесь покоится
+женщина Ривка,
+дочь р. Йехуды.
+Умерла в первый день новомесячья элула {5}719 <года>.
+Да будет душа её завязана в узле жизни
+Шварц
+Рива
+Иудовна
+1877 - 1961
+Шварц
+Ицхок
+Янкелевич
+- 1949
+От детей
+папы и мамы") |>
+  mutate(`Оригинал` = str_split(`Оригинал`, "
+"),
+         `Перевод` = str_split(`Перевод`, "
+")) |>
+  unnest_longer(c(`Оригинал`, `Перевод`)) |> 
+  mutate(id = 1:n()) |> 
+  relocate(id, .before = Перевод) |> 
+  rename(` ` = id) |> 
+  knitr::kable(align = c("r", "c", "l"))
+```
+
+---
+
+:::: {.custom-table-wrap}
+::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
+- - Примечания
+  -  
+
+- - Язык
+  - иврит, русский
+
+- - Метки
+  - 
+
+:::
+::::
+
+#### Памятник
+
+:::: {.custom-table-wrap}
+::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
+- - Тип памятника
+  - плита/саркофаг
+
+- - Материал
+  - гранит, бетон (бетонная плита, мраморная табличка с именем)
+
+- - Размеры
+  - ?×53×130
+
+- - Тип декора
+  - -
+
+- - Элементы декора
+  -  
+
+- - Координаты
+  - [56.02876831, 29.92265331 "Показать на карте"](https://www.google.com/maps/place/56.02876831, 29.92265331)
+
+:::
+::::
+
+#### Источник
+
+:::: {.custom-table-wrap}
+::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
+- - Место хранения
+  - Архив полевых исследований Центра «Сэфер»
+
+- - Контакты
+  - students@sefer.ru
+
+- - Ссылка
+  - [https://sfira.org](https://sfira.org)
+
+- - Исходный ID
+  -  
+
+- - Условия использования
+  - [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ru)
+
+:::
+::::
+
+:::
+
+:::
+
+:::
+

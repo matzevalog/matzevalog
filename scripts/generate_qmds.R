@@ -246,7 +246,7 @@ for_qmd_generation |>
          year_he = if_else(is.na(year_he), "0", year_he),
          Tags = str_squish(Tags),
          Material_code_new = str_split(Material_code, ", ") |> unlist() |> str_c("  - m:", ... = _, collapse = "\n") |> str_remove_all("  - m: "),
-         Tag_code_new = str_split(Tags, ", ") |> unlist() |> str_c("  - t:", ... = _, collapse = "\n") |> str_remove_all("  - t:"),
+         Tag_code_new = str_split(Tags, ", ") |> unlist() |> str_c("  - t:", ... = _, collapse = "\n") |> str_remove_all("  - t:$"),
          Tomb_type_new = Tomb_type |> str_c("  - tt:", ... = _, collapse = "\n") |> str_remove_all("  - tt: "),
          Lang_new = str_split(Lang, ", ") |> unlist() |> str_c("  - la:", ... = _, collapse = "\n") |> str_remove_all("  - la: "),
          Decor_code_new = str_split(Decor_code, ", ") |> unlist() |> str_c("  - d:", ... = _, collapse = "\n") |> str_remove_all("  - d: "),
@@ -318,10 +318,10 @@ for_qmd_generation_second_step |>
 '
 ---
 title: "{Number}"
-place: "[{place} "{country}"](../cemeteries/{place_tag}.html)"
-flag: {flag}
-name-ru: {Name_RU}
-name-he: {Name_HE}
+place: "[{place}](../cemeteries/{place_tag}.html)"
+country-code: {country_code}
+name-ru: "{Name_RU}"
+name-he: "{Name_HE}"
 year-gr: {year}
 year-he: {year_he}
 categories:

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,13 +12,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,10 +39,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3159e899a551c722363b16ac2b3f16ba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e082c8fa3d71d9ae23c31714ca8ae245.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
@@ -116,17 +113,23 @@ ul.task-list li input[type="checkbox"] {
 
     .figure img:hover {
         transform: scale(1.05);
-        filter: brightness(108%);
+        filter: brightness(100%);
     }
 
     .custom-table td:nth-child(1) {
         color: #929292;
     }
 
-  .table-striped tr {
+    .table-striped tr {
       --bs-table-accent-bg: #fff;
       vertical-align: middle;
-  }
+    }
+
+    .custom-frame,
+    .tab-content {
+      min-width: 20em;
+    }
+
 </style>
 
 
@@ -204,33 +207,37 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="columns">
 <div class="column" style="width:20%;">
-<div class="cell">
+<div class="quarto-layout-panel" data-layout-ncol="4">
+<div class="quarto-layout-row">
+<div class="cell quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><a href="../images/QBA1100_1.JPG" class="lightbox" data-gallery="photos"><img src="../images/QBA1100_1.JPG" class="img-fluid figure-img" width="400"></a></p>
+<p><a href="../images/QBA1100_1.JPG" class="lightbox" data-gallery="photos"><img src="../images/QBA1100_1.JPG" class="img-fluid figure-img"></a></p>
 </figure>
 </div>
 </div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><a href="../images/QBA1100_2.JPG" class="lightbox" data-gallery="photos"><img src="../images/QBA1100_2.JPG" class="img-fluid figure-img" width="400"></a></p>
+<p><a href="../images/QBA1100_2.JPG" class="lightbox" data-gallery="photos"><img src="../images/QBA1100_2.JPG" class="img-fluid figure-img"></a></p>
 </figure>
 </div>
 </div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><a href="../images/QBA1100_3.JPG" class="lightbox" data-gallery="photos"><img src="../images/QBA1100_3.JPG" class="img-fluid figure-img" width="400"></a></p>
+<p><a href="../images/QBA1100_3.JPG" class="lightbox" data-gallery="photos"><img src="../images/QBA1100_3.JPG" class="img-fluid figure-img"></a></p>
 </figure>
 </div>
 </div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><a href="../images/QBA1100_4.JPG" class="lightbox" data-gallery="photos"><img src="../images/QBA1100_4.JPG" class="img-fluid figure-img" width="600"></a></p>
+<p><a href="../images/QBA1100_4.JPG" class="lightbox" data-gallery="photos"><img src="../images/QBA1100_4.JPG" class="img-fluid figure-img"></a></p>
 </figure>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -244,15 +251,17 @@ ul.task-list li input[type="checkbox"] {
 <div class="name-he-style">
 <p>אליעזר בן אבשלום</p>
 </div>
-<div class="columns date-panel" style="display: flex; align-items: top; margin-top: 0.8em;">
+<div class="columns date-panel" style="display: flex; margin-top: 0.8em;">
 <div class="column text-center" style="width: fit-content; flex: 0 0 auto;">
 <p><img src="../additional_images/Cradle-b.svg" title="Дата рождения" class="nolightbox img-fluid" style="width:1.4em"></p>
-</div><div class="column" style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;">
+</div><div class="column" style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;">
 <p>–</p>
 <p><span style="color: #929292">–</span></p>
+</div><div class="column text-center" style="width: 5%; min-width: 1em; flex: 0 0 auto;">
+
 </div><div class="column text-center" style="width: fit-content; flex: 0 0 auto;">
 <p><img src="../additional_images/Tombstone-b.svg" title="Дата смерти" class="nolightbox img-fluid" style="width:1.4em"></p>
-</div><div class="column" style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;">
+</div><div class="column" style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;">
 <p>13.02.1889*</p>
 <p><span style="color: #929292">12.Ad1.5649</span></p>
 </div>
@@ -391,7 +400,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td style="text-align: left;">Координаты</td>
-<td style="text-align: left;">41.37007151, 48.50727124 <a href="https://www.google.com/maps/place/41.37007151,%2048.50727124" style="margin-left: 1em">Показать на карте</a></td>
+<td style="text-align: left;"><a href="https://www.google.com/maps/place/41.37007151,%2048.50727124">41.37007151, 48.50727124 “Показать на карте”</a></td>
 </tr>
 </tbody>
 </table>
@@ -847,8 +856,8 @@ ul.task-list li input[type="checkbox"] {
 <p><span style="vertical-align: middle; color: #af8b4f;"><i class="fa-regular fa-envelope fa-1x" aria-label="envelope"></i></span> <a href="mailto:matzevalog@gmail.com">matzevalog@gmail.com</a></p>
 </div>
     <div class="nav-footer-right">
-<p><span style="vertical-align: top;"><i class="fa-regular fa-copyright fa-sm" aria-label="copyright"></i></span> Интерфейс и структура сайта защищены авторским правом, 2026.</p>
-<p><span style="vertical-align: top;"><i class="fa-brands fa-creative-commons fa-sm" aria-label="creative-commons"></i></span> Материалы доступны по лицензии <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ru">CС BY-NC 4.0</a> или на условиях правообладателей.</p>
+<p>Интерфейс и структура сайта защищены авторским правом, 2026 <span style="vertical-align: top;"><i class="fa-regular fa-copyright fa-sm" aria-label="copyright"></i></span></p>
+<p>Опубликованные материалы размещены на условиях правообладателей.</p>
 </div>
   </div>
 </footer>

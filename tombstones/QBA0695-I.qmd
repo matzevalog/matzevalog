@@ -1,9 +1,9 @@
 ---
 title: "QBA0695"
-place: Куба (цент.)
-flag: AZ
-name-ru: ПИНХАСОВ Цион, сын Йехиэля (Сион Ихиилович)
-name-he: ציון בן יחיאל
+place: "[Куба (цент.)](../cemeteries/QBA.html)"
+country-code: AZ
+name-ru: "ПИНХАСОВ Цион, сын Йехиэля (Сион Ихиилович)"
+name-he: "ציון בן יחיאל"
 year-gr: 1995
 year-he: 5755
 categories:
@@ -19,7 +19,7 @@ categories:
   - d:портретный
   - m:известняк
   - m:лабрадорит
-  
+
 lightbox: true
 format:
   html:
@@ -64,17 +64,23 @@ include-in-header:
         
           .figure img:hover {
               transform: scale(1.05);
-              filter: brightness(108%);
+              filter: brightness(100%);
           }
 
           .custom-table td:nth-child(1) {
               color: #929292;
           }
 
-        .table-striped tr {
+          .table-striped tr {
             --bs-table-accent-bg: #fff;
             vertical-align: middle;
-        }
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
       </style>
 ---
 
@@ -90,6 +96,7 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
+::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,6 +109,7 @@ knitr::include_graphics("../images/QBA0695_3.JPG")
 knitr::include_graphics("../images/QBA0695_4.JPG")
 
 ```
+:::
 :::
 
 ::: {.column width="1.5em"}
@@ -118,22 +126,25 @@ knitr::include_graphics("../images/QBA0695_4.JPG")
 ציון בן יחיאל
 :::
 
-:::: {.columns .date-panel style="display: flex; align-items: top; margin-top: 0.8em;"}
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
 -.-.1914 
 
 [--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 21.06.1995 
 
 [23.Si.5755]{style="color: #929292"}
@@ -192,7 +203,7 @@ _B_
   - иврит, русский
 
 - - Метки
-  -  
+  - 
 
 :::
 ::::
@@ -217,7 +228,7 @@ _B_
   - архитектурное навершие с бутоном, полукруглая арка со звездой Давида в нише на полуколоннах; портрет на вставке, звезда Давида на панели
 
 - - Координаты
-  - 41.37113983, 48.50854585 [Показать на карте](https://www.google.com/maps/place/41.37113983, 48.50854585){style="margin-left: 1em"}
+  - [41.37113983, 48.50854585 "Показать на карте"](https://www.google.com/maps/place/41.37113983, 48.50854585)
 
 :::
 ::::

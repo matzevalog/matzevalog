@@ -1,9 +1,9 @@
 ---
 title: "QBA1036"
-place: Куба (цент.)
-flag: AZ
-name-ru: Элиша, сын Рафаэля
-name-he: אלישע בן רפאל
+place: "[Куба (цент.)](../cemeteries/QBA.html)"
+country-code: AZ
+name-ru: "Элиша, сын Рафаэля"
+name-he: "אלישע בן רפאל"
 year-gr: 1897
 year-he: 5658
 categories:
@@ -16,7 +16,7 @@ categories:
   - d:растительный
   - d:традиционная символика
   - m:известняк
-  
+
 lightbox: true
 format:
   html:
@@ -61,17 +61,23 @@ include-in-header:
         
           .figure img:hover {
               transform: scale(1.05);
-              filter: brightness(108%);
+              filter: brightness(100%);
           }
 
           .custom-table td:nth-child(1) {
               color: #929292;
           }
 
-        .table-striped tr {
+          .table-striped tr {
             --bs-table-accent-bg: #fff;
             vertical-align: middle;
-        }
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
       </style>
 ---
 
@@ -87,6 +93,7 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
+::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -95,6 +102,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA1036.JPG")
 
 ```
+:::
 :::
 
 ::: {.column width="1.5em"}
@@ -111,22 +119,25 @@ knitr::include_graphics("../images/QBA1036.JPG")
 אלישע בן רפאל
 :::
 
-:::: {.columns .date-panel style="display: flex; align-items: top; margin-top: 0.8em;"}
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
 -- 
 
 [--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 17.10.1897* 
 
 [21.Ti.5658]{style="color: #929292"}
@@ -191,7 +202,7 @@ tibble(`Оригинал` = "א֒יש חמודות
   - иврит
 
 - - Метки
-  -  
+  - 
 
 :::
 ::::
@@ -216,7 +227,7 @@ tibble(`Оригинал` = "א֒יש חמודות
   - звезда Давида в обрамлении цветочной композиции; фигурные ниши для текста; между нишами растительный элемент; две ветви у основания стелы
 
 - - Координаты
-  - 41.37063031, 48.50889381 [Показать на карте](https://www.google.com/maps/place/41.37063031, 48.50889381){style="margin-left: 1em"}
+  - [41.37063031, 48.50889381 "Показать на карте"](https://www.google.com/maps/place/41.37063031, 48.50889381)
 
 :::
 ::::

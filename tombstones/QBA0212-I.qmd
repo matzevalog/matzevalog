@@ -1,9 +1,9 @@
 ---
 title: "QBA0212"
-place: Куба (цент.)
-flag: AZ
-name-ru: Ривка, дочь Шамая
-name-he: רבקה בת שמאי
+place: "[Куба (цент.)](../cemeteries/QBA.html)"
+country-code: AZ
+name-ru: "Ривка, дочь Шамая"
+name-he: "רבקה בת שמאי"
 year-gr: 1932
 year-he: 5692
 categories:
@@ -15,7 +15,7 @@ categories:
   - d:архитектурно-орнаментальный
   - d:традиционная символика
   - m:известняк
-  
+
 lightbox: true
 format:
   html:
@@ -60,17 +60,23 @@ include-in-header:
         
           .figure img:hover {
               transform: scale(1.05);
-              filter: brightness(108%);
+              filter: brightness(100%);
           }
 
           .custom-table td:nth-child(1) {
               color: #929292;
           }
 
-        .table-striped tr {
+          .table-striped tr {
             --bs-table-accent-bg: #fff;
             vertical-align: middle;
-        }
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
       </style>
 ---
 
@@ -86,6 +92,7 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
+::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -96,6 +103,7 @@ knitr::include_graphics("../images/QBA0212_2.JPG")
 knitr::include_graphics("../images/QBA0212_3.JPG")
 
 ```
+:::
 :::
 
 ::: {.column width="1.5em"}
@@ -112,22 +120,25 @@ knitr::include_graphics("../images/QBA0212_3.JPG")
 רבקה בת שמאי
 :::
 
-:::: {.columns .date-panel style="display: flex; align-items: top; margin-top: 0.8em;"}
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
 -- 
 
 [--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 20.08.1932* 
 
 [18.Av.5692]{style="color: #929292"}
@@ -196,7 +207,7 @@ _C_
   - иврит
 
 - - Метки
-  -  
+  - 
 
 :::
 ::::
@@ -221,7 +232,7 @@ _C_
   - звезда Давида в круглой нише, фигурная рамка для текста
 
 - - Координаты
-  - 41.3702612, 48.50679107 [Показать на карте](https://www.google.com/maps/place/41.3702612, 48.50679107){style="margin-left: 1em"}
+  - [41.3702612, 48.50679107 "Показать на карте"](https://www.google.com/maps/place/41.3702612, 48.50679107)
 
 :::
 ::::

@@ -1,9 +1,9 @@
 ---
 title: "QBA1017"
-place: Куба (цент.)
-flag: AZ
-name-ru: Банбаша, дочь Даниэля
-name-he: בנבשא בת דניאל
+place: "[Куба (цент.)](../cemeteries/QBA.html)"
+country-code: AZ
+name-ru: "Банбаша, дочь Даниэля"
+name-he: "בנבשא בת דניאל"
 year-gr: 1944
 year-he: 5705
 categories:
@@ -16,7 +16,7 @@ categories:
   - d:традиционная символика
   - m:известняк
   - m:бетон
-  
+
 lightbox: true
 format:
   html:
@@ -61,17 +61,23 @@ include-in-header:
         
           .figure img:hover {
               transform: scale(1.05);
-              filter: brightness(108%);
+              filter: brightness(100%);
           }
 
           .custom-table td:nth-child(1) {
               color: #929292;
           }
 
-        .table-striped tr {
+          .table-striped tr {
             --bs-table-accent-bg: #fff;
             vertical-align: middle;
-        }
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
       </style>
 ---
 
@@ -87,6 +93,7 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
+::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -95,6 +102,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA1017.JPG")
 
 ```
+:::
 :::
 
 ::: {.column width="1.5em"}
@@ -111,22 +119,25 @@ knitr::include_graphics("../images/QBA1017.JPG")
 בנבשא בת דניאל
 :::
 
-:::: {.columns .date-panel style="display: flex; align-items: top; margin-top: 0.8em;"}
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
 -- 
 
 [--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 12.11.1944* 
 
 [26.Ch.5705]{style="color: #929292"}
@@ -173,7 +184,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - иврит
 
 - - Метки
-  -  
+  - 
 
 :::
 ::::
@@ -198,7 +209,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - полукруглая стела со зведой Давида
 
 - - Координаты
-  - 41.37075617, 48.5089301 [Показать на карте](https://www.google.com/maps/place/41.37075617, 48.5089301){style="margin-left: 1em"}
+  - [41.37075617, 48.5089301 "Показать на карте"](https://www.google.com/maps/place/41.37075617, 48.5089301)
 
 :::
 ::::

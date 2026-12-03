@@ -1,9 +1,9 @@
 ---
 title: "QBA0513"
-place: Куба (цент.)
-flag: AZ
-name-ru: АГАРУНОВА Лиза, дочь Авраама
-name-he: לאה בת אברהם
+place: "[Куба (цент.)](../cemeteries/QBA.html)"
+country-code: AZ
+name-ru: "АГАРУНОВА Лиза, дочь Авраама"
+name-he: "לאה בת אברהם"
 year-gr: 1944
 year-he: 5704
 categories:
@@ -18,16 +18,6 @@ categories:
   - m:известняк
   - m:мрамор
   - t:преждевременная смерть
-
-
-
-
-
-
-
-
-
-
 lightbox: true
 format:
   html:
@@ -72,17 +62,23 @@ include-in-header:
         
           .figure img:hover {
               transform: scale(1.05);
-              filter: brightness(108%);
+              filter: brightness(100%);
           }
 
           .custom-table td:nth-child(1) {
               color: #929292;
           }
 
-        .table-striped tr {
+          .table-striped tr {
             --bs-table-accent-bg: #fff;
             vertical-align: middle;
-        }
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
       </style>
 ---
 
@@ -98,6 +94,7 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
+::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,6 +105,7 @@ knitr::include_graphics("../images/QBA0513_2.JPG")
 knitr::include_graphics("../images/QBA0513_3.JPG")
 
 ```
+:::
 :::
 
 ::: {.column width="1.5em"}
@@ -124,22 +122,25 @@ knitr::include_graphics("../images/QBA0513_3.JPG")
 לאה בת אברהם
 :::
 
-:::: {.columns .date-panel style="display: flex; align-items: top; margin-top: 0.8em;"}
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
 -- 
 
 [--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 02.05.1944* 
 
 [09.Iy.5704]{style="color: #929292"}
@@ -196,16 +197,6 @@ tibble(`Оригинал` = "פ֗ נ֗
 - - Метки
   - преждевременная смерть
 
-
-
-
-
-
-
-
-
-
-
 :::
 ::::
 
@@ -229,7 +220,7 @@ tibble(`Оригинал` = "פ֗ נ֗
   - треугольное завершение с волютами; звезда Давида над текстом эпитафии в мраморной табличке
 
 - - Координаты
-  - 41.3706372, 48.50793597 [Показать на карте](https://www.google.com/maps/place/41.3706372, 48.50793597){style="margin-left: 1em"}
+  - [41.3706372, 48.50793597 "Показать на карте"](https://www.google.com/maps/place/41.3706372, 48.50793597)
 
 :::
 ::::

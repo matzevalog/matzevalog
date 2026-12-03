@@ -1,9 +1,9 @@
 ---
 title: "QBA0593a"
-place: Куба (цент.)
-flag: AZ
-name-ru: ШАМАИЛОВ Йедидья, сын Юшве (Юшваевич)
-name-he: ידידיה בן יושבע
+place: "[Куба (цент.)](../cemeteries/QBA.html)"
+country-code: AZ
+name-ru: "ШАМАИЛОВ Йедидья, сын Юшве (Юшваевич)"
+name-he: "ידידיה בן יושבע"
 year-gr: 2003
 year-he: 5763
 categories:
@@ -17,7 +17,7 @@ categories:
   - d:традиционная символика
   - d:портретный
   - m:гранит
-  
+
 lightbox: true
 format:
   html:
@@ -62,17 +62,23 @@ include-in-header:
         
           .figure img:hover {
               transform: scale(1.05);
-              filter: brightness(108%);
+              filter: brightness(100%);
           }
 
           .custom-table td:nth-child(1) {
               color: #929292;
           }
 
-        .table-striped tr {
+          .table-striped tr {
             --bs-table-accent-bg: #fff;
             vertical-align: middle;
-        }
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
       </style>
 ---
 
@@ -88,6 +94,7 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
+::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -98,6 +105,7 @@ knitr::include_graphics("../images/QBA0593a_1.JPG")
 knitr::include_graphics("../images/QBA0593a_2.JPG")
 
 ```
+:::
 :::
 
 ::: {.column width="1.5em"}
@@ -114,22 +122,25 @@ knitr::include_graphics("../images/QBA0593a_2.JPG")
 ידידיה בן יושבע
 :::
 
-:::: {.columns .date-panel style="display: flex; align-items: top; margin-top: 0.8em;"}
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
 28.02.1925 
 
 [--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 29.04.2003 
 
 [27.Ni.5763]{style="color: #929292"}
@@ -190,7 +201,7 @@ _B_
   - иврит, русский
 
 - - Метки
-  -  
+  - 
 
 :::
 ::::
@@ -215,7 +226,7 @@ _B_
   - цветы на плите, фотопортрет, звезда Давида
 
 - - Координаты
-  - 41.37109293, 48.50809096 [Показать на карте](https://www.google.com/maps/place/41.37109293, 48.50809096){style="margin-left: 1em"}
+  - [41.37109293, 48.50809096 "Показать на карте"](https://www.google.com/maps/place/41.37109293, 48.50809096)
 
 :::
 ::::

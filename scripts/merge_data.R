@@ -82,10 +82,10 @@ map(codes, function(code){
     zamery
   
   str_glue("data/{code}_координаты.xlsx") |> 
-    read_xlsx() |> 
+    read_xlsx(guess_max = 4000) |> 
     select(Number, Latitude, Longitude) |> 
     mutate(Latitude = as.double(Latitude), 
-           Longitude = as.double(Longitude))
+           Longitude = as.double(Longitude)) |> 
     filter(!is.na(Number)) ->
     coordinates
   
@@ -94,7 +94,7 @@ map(codes, function(code){
     full_join(coordinates, by = "Number") |> 
     mutate(Year = as.character(Year))
 }) |> 
-  list_rbind() 
+  list_rbind() |> 
   distinct() |> 
   mutate(Code = str_extract(Number, "[A-z]{1,}"),
          Final = str_extract(Number, "[A-z]{1,}$"),
@@ -328,10 +328,10 @@ map(codes, function(code){
                            str_detect(Number, "SDB") ~ 'Стародуб',
                            str_detect(Number, "NVL") ~ 'Невель',
                            TRUE ~ NA),
-         flag = case_when(str_detect(Number, "QBA") ~ 'AZ',
-                           str_detect(Number, "SDB") ~ 'RU',
-                          str_detect(Number, "NVL") ~ 'RU',
-                           TRUE ~ NA)) |> 
+         country_code = case_when(str_detect(Number, "QBA") ~ 'AZ',
+                                  str_detect(Number, "SDB") ~ 'RU',
+                                  str_detect(Number, "NVL") ~ 'RU',
+                                  TRUE ~ NA)) |> 
   ungroup() ->
   res
 
@@ -393,3 +393,7 @@ read_csv("data/data.csv", show_col_types = FALSE, progress = FALSE) |>
 read_csv("data/data.csv", show_col_types = FALSE, progress = FALSE) |> 
   filter(str_detect(Number, "SDB")) |> 
   writexl::write_xlsx("data/SDB_data.xlsx")
+
+read_csv("data/data.csv", show_col_types = FALSE, progress = FALSE) |> 
+  filter(str_detect(Number, "NVL")) |> 
+  writexl::write_xlsx("data/NVL_data.xlsx")

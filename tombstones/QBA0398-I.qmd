@@ -1,9 +1,9 @@
 ---
 title: "QBA0398"
-place: Куба (цент.)
-flag: AZ
-name-ru: РАФАИЛОВА Хувар, дочь Эвьятара
-name-he: כובאר בת אביתר
+place: "[Куба (цент.)](../cemeteries/QBA.html)"
+country-code: AZ
+name-ru: "РАФАИЛОВА Хувар, дочь Эвьятара"
+name-he: "כובאר בת אביתר"
 year-gr: 1957
 year-he: 5719
 categories:
@@ -17,7 +17,7 @@ categories:
   - d:растительный
   - d:традиционная символика
   - m:известняк
-  
+
 lightbox: true
 format:
   html:
@@ -62,17 +62,23 @@ include-in-header:
         
           .figure img:hover {
               transform: scale(1.05);
-              filter: brightness(108%);
+              filter: brightness(100%);
           }
 
           .custom-table td:nth-child(1) {
               color: #929292;
           }
 
-        .table-striped tr {
+          .table-striped tr {
             --bs-table-accent-bg: #fff;
             vertical-align: middle;
-        }
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
       </style>
 ---
 
@@ -88,6 +94,7 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
+::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -96,6 +103,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0398.JPG")
 
 ```
+:::
 :::
 
 ::: {.column width="1.5em"}
@@ -112,22 +120,25 @@ knitr::include_graphics("../images/QBA0398.JPG")
 כובאר בת אביתר
 :::
 
-:::: {.columns .date-panel style="display: flex; align-items: top; margin-top: 0.8em;"}
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
 -.-.1868 
 
 [--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 -.-.1957 
 
 [29.Sh.5719]{style="color: #929292"}
@@ -182,7 +193,7 @@ tibble(`Оригинал` = "פה נטמנה אשה
   - иврит, русский
 
 - - Метки
-  -  
+  - 
 
 :::
 ::::
@@ -207,7 +218,7 @@ tibble(`Оригинал` = "פה נטמנה אשה
   - треугольное завершение с волютами и растительными мотивами, ниже звезда Давида
 
 - - Координаты
-  - 41.37076506, 48.50761287 [Показать на карте](https://www.google.com/maps/place/41.37076506, 48.50761287){style="margin-left: 1em"}
+  - [41.37076506, 48.50761287 "Показать на карте"](https://www.google.com/maps/place/41.37076506, 48.50761287)
 
 :::
 ::::

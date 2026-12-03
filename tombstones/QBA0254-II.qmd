@@ -1,9 +1,9 @@
 ---
 title: "QBA0254"
-place: Куба (цент.)
-flag: AZ
-name-ru: Нахум, сын Сасона
-name-he: נחום בן ששון
+place: "[Куба (цент.)](../cemeteries/QBA.html)"
+country-code: AZ
+name-ru: "Нахум, сын Сасона"
+name-he: "נחום בן ששון"
 year-gr: 1934
 year-he: 5694
 categories:
@@ -20,7 +20,7 @@ categories:
   - m:песчаник
   - m:известняк
   - m:мрамор
-  
+
 lightbox: true
 format:
   html:
@@ -65,17 +65,23 @@ include-in-header:
         
           .figure img:hover {
               transform: scale(1.05);
-              filter: brightness(108%);
+              filter: brightness(100%);
           }
 
           .custom-table td:nth-child(1) {
               color: #929292;
           }
 
-        .table-striped tr {
+          .table-striped tr {
             --bs-table-accent-bg: #fff;
             vertical-align: middle;
-        }
+          }
+
+          .custom-frame,
+          .tab-content { 
+            min-width: 20em; 
+          }
+      
       </style>
 ---
 
@@ -91,6 +97,7 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
+::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,6 +108,7 @@ knitr::include_graphics("../images/QBA0254_1.JPG")
 knitr::include_graphics("../images/QBA0254_2.JPG")
 
 ```
+:::
 :::
 
 ::: {.column width="1.5em"}
@@ -117,22 +125,25 @@ knitr::include_graphics("../images/QBA0254_2.JPG")
 רבקה בת בעז
 :::
 
-:::: {.columns .date-panel style="display: flex; align-items: top; margin-top: 0.8em;"}
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
 -.-.1884 
 
 [--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 -.-.1957 
 
 [16.Ad.5717]{style="color: #929292"}
@@ -150,22 +161,25 @@ knitr::include_graphics("../images/QBA0254_2.JPG")
 נחום בן ששון
 :::
 
-:::: {.columns .date-panel style="display: flex; align-items: top; margin-top: 0.8em;"}
+:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em; padding-right: 3.5em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
 -.-.1871 
 
 [--]{style="color: #929292"}
+:::
+
+::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
 ![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
 :::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.8em;"}
+::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 -.-.1934 
 
 [15.Ni.5694]{style="color: #929292"}
@@ -230,7 +244,7 @@ tibble(`Оригинал` = "פ״ נ״
   - иврит, русский
 
 - - Метки
-  -  
+  - 
 
 :::
 ::::
@@ -255,7 +269,7 @@ tibble(`Оригинал` = "פ״ נ״
   - фигурное навершие с растительным орнаментом и волютами; фотопортрет женщины в медальоне; две витые полуколонны с двух сторон стелы
 
 - - Координаты
-  - 41.37093525, 48.5066809 [Показать на карте](https://www.google.com/maps/place/41.37093525, 48.5066809){style="margin-left: 1em"}
+  - [41.37093525, 48.5066809 "Показать на карте"](https://www.google.com/maps/place/41.37093525, 48.5066809)
 
 :::
 ::::

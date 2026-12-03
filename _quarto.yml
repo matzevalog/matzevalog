@@ -53,6 +53,8 @@ website:
                   contents:
                     - text: "- Cтародуб"
                       href: "tombstones.qmd#category=c:SDB"
+                    - text: "- Невель"
+                      href: "tombstones.qmd#category=c:NVL"
             - text: "---"
             - section: "ПОЛ"
               contents:
