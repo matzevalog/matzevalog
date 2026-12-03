@@ -1,5 +1,12 @@
 [
   {
+    "listing": "/cemeteries.html",
+    "items": [
+      "/cemeteries/QBA.html",
+      "/cemeteries/SDB.html"
+    ]
+  },
+  {
     "listing": "/tombstones.html",
     "items": [
       "/tombstones/QBA0893-I.html",
@@ -1966,13 +1973,6 @@
       "/tombstones/QBA0187-I.html",
       "/tombstones/QBA0186-I.html",
       "/tombstones/QBA0139-I.html"
-    ]
-  },
-  {
-    "listing": "/cemeteries.html",
-    "items": [
-      "/cemeteries/QBA.html",
-      "/cemeteries/SDB.html"
     ]
   }
 ]
