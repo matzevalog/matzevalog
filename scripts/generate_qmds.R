@@ -311,14 +311,14 @@ for_qmd_generation_second_step |>
 ')) |>
   group_by(Number) |>
   mutate(name_dates = str_c(name_dates, collapse = "\n---\n\n"),
-         Place2 = case_when(place == "Куба (цент.)" ~ "Куба (центральное)",
+         Place2 = case_when(place == "Куба (центральное)" ~ "Куба (центральное)",
                             place == "Стародуб" ~ "Стародуб",
                             place == "Невель" ~ "Невель")) |>
   str_glue_data(
 '
 ---
 title: "{Number}"
-place: "[{place}](../cemeteries/{place_tag}.html)"
+place: '[{place}](../cemeteries/{place_tag}.html "{country}")'
 country-code: {country_code}
 name-ru: "{Name_RU}"
 name-he: "{Name_HE}"
@@ -409,7 +409,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {{.columns}}
 
 ::: {{.column width="20%"}}
-::: {{layout-ncol=4}}
 
 ```{{r}}
 #| lightbox:
@@ -418,7 +417,7 @@ suppressPackageStartupMessages(library(tidyverse))
 {image}
 
 ```
-:::
+
 :::
 
 ::: {{.column width="1.5em"}}
@@ -482,7 +481,7 @@ tibble(`Оригинал` = "{Epitaph}",
   - {Decor_RU}
 
 - - Координаты
-  - [{Coordinates} "Показать на карте"](https://www.google.com/maps/place/{Coordinates})
+  - [{Coordinates}](https://www.google.com/maps/place/{Coordinates} "Показать на карте")
 
 :::
 ::::
