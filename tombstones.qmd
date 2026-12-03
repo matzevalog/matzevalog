@@ -104,7 +104,7 @@ include-after-body:
   - text: |
       <script>
       document.addEventListener('click', function(event) {
-        const customButton = event.target.closest('.listing-catalog .btn, .listing-catalog a');
+        const customButton = event.target.closest('.listing-place .btn, .listing-place a');
         
         if (customButton) {
           event.stopPropagation();
