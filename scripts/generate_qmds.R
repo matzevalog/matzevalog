@@ -318,7 +318,10 @@ for_qmd_generation_second_step |>
 '
 ---
 title: "{Number}"
-place: '[{place}](../cemeteries/{place_tag}.html "{country}")'
+place: |
+    [{place}](../cemeteries/{place_tag}.html "Перейти на страницу кладбища")
+
+    [{country}]{{style="color: #929292"}}
 country-code: {country_code}
 name-ru: "{Name_RU}"
 name-he: "{Name_HE}"
