@@ -311,7 +311,7 @@ for_qmd_generation_second_step |>
 ')) |>
   group_by(Number) |>
   mutate(name_dates = str_c(name_dates, collapse = "\n---\n\n"),
-         Place2 = case_when(place == "Куба (центральное)" ~ "Куба (центральное)",
+         Place2 = case_when(place == "Куба (цент.)" ~ "Куба (центральное)",
                             place == "Стародуб" ~ "Стародуб",
                             place == "Невель" ~ "Невель")) |>
   str_glue_data(
@@ -319,7 +319,7 @@ for_qmd_generation_second_step |>
 ---
 title: "{Number}"
 place: |
-    [{place}](../cemeteries/{place_tag}.html "Перейти на страницу кладбища")
+    [{place}](./cemeteries/{place_tag}.html "Перейти на страницу кладбища")
 
     [{country}]{{style="color: #929292"}}
 country-code: {country_code}
