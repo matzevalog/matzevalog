@@ -47,10 +47,9 @@ include-in-header:
               text-align: right;
          }
 
-          .quarto-listing-table .listing-place a {
-              position: relative !important;
-              z-index: 2 !important;
-          }
+         .quarto-listing-table td:nth-child(6) p {
+              margin-bottom: 0;
+         }
 
          ul.pagination li {
             padding-right: 0;
