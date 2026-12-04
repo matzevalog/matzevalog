@@ -22,7 +22,7 @@ listing:
     fields: [code, title, country, status, tomb-dating, tomb-amount, catalog]
     sort-ui: [code, title, country, status, tomb-dating, tomb-amount]
     filter-ui: [code, title, country, status]    
-    field-links: [code]
+    field-links: []
     field-display-names:
       code: "Код"
       title: "Место"
