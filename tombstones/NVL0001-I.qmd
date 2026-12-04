@@ -1,7 +1,7 @@
 ---
 title: "NVL0001"
 place: |
-    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+    [Невель](./cemeteries/NVL.html "Перейти на страницу кладбища")
 
     [Россия]{style="color: #929292"}
 country-code: RU

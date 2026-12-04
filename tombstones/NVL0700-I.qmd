@@ -1,7 +1,7 @@
 ---
 title: "NVL0700"
 place: |
-    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+    [Невель](./cemeteries/NVL.html "Перейти на страницу кладбища")
 
     [Россия]{style="color: #929292"}
 country-code: RU
@@ -202,7 +202,7 @@ tibble(`Оригинал` = "-",
   -  
 
 - - Координаты
-  - [ ](https://www.google.com/maps/place/  "Показать на карте")
+  - [56.029149, 29.920695](https://www.google.com/maps/place/56.029149, 29.920695 "Показать на карте")
 
 :::
 ::::

@@ -1,13 +1,13 @@
 ---
 title: "NVL0353"
 place: |
-    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+    [Невель](./cemeteries/NVL.html "Перейти на страницу кладбища")
 
     [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БЕРЕЗИН Ицхак Элиэзер, сын Хаима"
 name-he: "בערעזין יצחק אליעזר בן חיים"
-year-gr: 0
+year-gr: 1936
 year-he: 5695
 categories:
   - c:NVL
@@ -139,7 +139,7 @@ knitr::include_graphics("../images/NVL0353.jpg")
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
--- 
+-.-.1936* 
 
 [04.Iy.5695]{style="color: #929292"}
 :::
@@ -175,7 +175,7 @@ knitr::include_graphics("../images/NVL0353.jpg")
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
--- 
+-.-.1936* 
 
 [01.Ad.5696]{style="color: #929292"}
 :::
@@ -268,7 +268,7 @@ _L_
   - стилизованная менора(?) ??
 
 - - Координаты
-  - [56.02876172, 29.92264672](https://www.google.com/maps/place/56.02876172, 29.92264672 "Показать на карте")
+  - [56.02912, 29.921355](https://www.google.com/maps/place/56.02912, 29.921355 "Показать на карте")
 
 :::
 ::::

@@ -1,7 +1,7 @@
 ---
 title: "QBA0573"
 place: |
-    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+    [Куба (цент.)](./cemeteries/QBA.html "Перейти на страницу кладбища")
 
     [Азербайджан]{style="color: #929292"}
 country-code: AZ
@@ -88,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[NA](../cemeteries/QBA.html) > QBA0573
+[Куба (центральное)](../cemeteries/QBA.html) > QBA0573
 :::
 
 ```{r}
