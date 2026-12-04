@@ -19,7 +19,7 @@ code: "NVL"
 source: "Архив полевых исследований Центра «Сэфер»"
 link: https://sfira.org
 contact: students@sefercenter.org
-image: ../additional_images/NVL_cover.jpg
+image: ../additional_images/NVL_01.jpg
 lightbox: true
 df-print: kable
 format: 
@@ -93,14 +93,14 @@ include-in-header:
       }
 
       .figure img {
-          transition: transform 0.2s ease-in-out, filter 0.2s ease-in-out;
+          transition: filter 0.2s ease-in-out;
+          filter: brightness(97%);
           margin-bottom: 0em;
           display: block;
       }
     
       .figure img:hover {
-          transform: scale(1.05);
-          filter: brightness(100%);
+          filter: brightness(105%);
       }
 
       .figure figcaption {
