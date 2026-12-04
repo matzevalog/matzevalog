@@ -101,8 +101,12 @@ include-in-header:
           }
 
           .quarto-listing-table th:nth-child(2),
-          .quarto-listing-table td:nth-child(2), {
+          .quarto-listing-table td:nth-child(2) {
               text-align: left;
+          }
+
+          .quarto-listing-table td:nth-child(1) {
+              color: #a78f70;
           }
 
       </style>
