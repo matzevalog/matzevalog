@@ -1,6 +1,9 @@
 ---
 title: "NVL0139"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЦАДКИН Борис Вениаминович"
 name-he: ""
@@ -8,7 +11,7 @@ year-gr: 1997
 year-he: 0
 categories:
   - c:NVL
-  - g:M
+  - g:мужской
   - tt:индивидуальный
 
   - l:русский
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0139_0.jpg")
+knitr::include_graphics("../images/NVL0139_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -156,7 +159,7 @@ tibble(`Оригинал` = "Цадкин
 Вениаминович
 1926
 1997",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 
@@ -208,7 +211,7 @@ tibble(`Оригинал` = "Цадкин
   - звезда Давида, берёзовая ветвь и два цветка
 
 - - Координаты
-  - [56.02875578, 29.92264078 "Показать на карте"](https://www.google.com/maps/place/56.02875578, 29.92264078)
+  - [56.02875578, 29.92264078](https://www.google.com/maps/place/56.02875578, 29.92264078 "Показать на карте")
 
 :::
 ::::

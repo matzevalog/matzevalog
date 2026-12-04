@@ -1,6 +1,9 @@
 ---
 title: "QBA0936"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ПАРДИЛОВА Хана, дочь Мордехая (Хана Мардахоевна)"
 name-he: "חנה בת מרדכי"
@@ -86,7 +89,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0936
+[NA](../cemeteries/QBA.html) > QBA0936
 :::
 
 ```{r}
@@ -97,7 +100,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0936_2.JPG")
 knitr::include_graphics("../images/QBA0936_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -265,7 +267,7 @@ tibble(`Оригинал` = "פ״ נ״
   - навершие со звездой Давида, полукруглая арка с витыми полуколоннами, две звезды Давида и двойной портрет на вставке, растительный орнамент в центре плиты, края основания фигурно оформлены
 
 - - Координаты
-  - [41.37134931, 48.50932932 "Показать на карте"](https://www.google.com/maps/place/41.37134931, 48.50932932)
+  - [41.37134931, 48.50932932](https://www.google.com/maps/place/41.37134931, 48.50932932 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0350"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "САЛАМОНОВО Рахель, дочь Элиягу (Рахил Элиягуевна)"
 name-he: "רחל בת אליהו"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0350
+[NA](../cemeteries/QBA.html) > QBA0350
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0350_1.JPG")
 knitr::include_graphics("../images/QBA0350_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -226,7 +228,7 @@ tibble(`Оригинал` = "פ֗נ֗
   - полукруглое завершение с плечиками и керамическим медальоном с фотопортретом
 
 - - Координаты
-  - [41.37029192, 48.50763344 "Показать на карте"](https://www.google.com/maps/place/41.37029192, 48.50763344)
+  - [41.37029192, 48.50763344](https://www.google.com/maps/place/41.37029192, 48.50763344 "Показать на карте")
 
 :::
 ::::

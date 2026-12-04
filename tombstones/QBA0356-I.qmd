@@ -1,6 +1,9 @@
 ---
 title: "QBA0356"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШАЛУМОВ Азарья, сын Шалома (Шалумович)"
 name-he: "עזריה בן שלום"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0356
+[NA](../cemeteries/QBA.html) > QBA0356
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0356_2.JPG")
 knitr::include_graphics("../images/QBA0356_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - изогнутые скосы украшены листьями, пояс с пальметками, звезда Давида на текстовой вставке
 
 - - Координаты
-  - [41.37065156, 48.50746206 "Показать на карте"](https://www.google.com/maps/place/41.37065156, 48.50746206)
+  - [41.37065156, 48.50746206](https://www.google.com/maps/place/41.37065156, 48.50746206 "Показать на карте")
 
 :::
 ::::

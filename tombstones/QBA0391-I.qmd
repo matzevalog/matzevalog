@@ -1,6 +1,9 @@
 ---
 title: "QBA0391"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ДАВЫДОВ Гамзик, сын Гада (Годович)"
 name-he: "גמזיכּ בן גד"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0391
+[NA](../cemeteries/QBA.html) > QBA0391
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0391_1.JPG")
 knitr::include_graphics("../images/QBA0391_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -236,7 +238,7 @@ _B_
   - портрет, звезда Давида, пояс с растительным мотивом на основании стелы, на плите две гвоздики и лента
 
 - - Координаты
-  - [41.37091279, 48.50755038 "Показать на карте"](https://www.google.com/maps/place/41.37091279, 48.50755038)
+  - [41.37091279, 48.50755038](https://www.google.com/maps/place/41.37091279, 48.50755038 "Показать на карте")
 
 :::
 ::::

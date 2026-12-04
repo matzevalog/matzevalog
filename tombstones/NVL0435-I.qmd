@@ -1,6 +1,9 @@
 ---
 title: "NVL0435"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "КАЛЬМАНСОН Йохевед, дочь Шмуэля"
 name-he: "קלמנסאהן יוכבד בת שמואל"
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0435_0.jpg")
+knitr::include_graphics("../images/NVL0435_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -215,7 +218,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   -  
 
 - - Координаты
-  - [56.028764, 29.922649 "Показать на карте"](https://www.google.com/maps/place/56.028764, 29.922649)
+  - [56.028764, 29.922649](https://www.google.com/maps/place/56.028764, 29.922649 "Показать на карте")
 
 :::
 ::::

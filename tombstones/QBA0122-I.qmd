@@ -1,6 +1,9 @@
 ---
 title: "QBA0122"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Ицхак Рахамим, сын Йехонатана (Исхог)"
 name-he: "יצחק רחמים בן יהונתן"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0122
+[NA](../cemeteries/QBA.html) > QBA0122
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0122_2.JPG")
 knitr::include_graphics("../images/QBA0122_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -224,7 +226,7 @@ tibble(`Оригинал` = "פנ
   - полукруглое завершение стелы, звезда Давида с ветвями по бокам, цветы у основания, две фигурные ниши с текстом, фигурное оформление лицевых граней
 
 - - Координаты
-  - [41.36963872, 48.50650486 "Показать на карте"](https://www.google.com/maps/place/41.36963872, 48.50650486)
+  - [41.36963872, 48.50650486](https://www.google.com/maps/place/41.36963872, 48.50650486 "Показать на карте")
 
 :::
 ::::

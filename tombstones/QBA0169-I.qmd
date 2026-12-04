@@ -1,6 +1,9 @@
 ---
 title: "QBA0169"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Хизкия, сын Менаше (Изгиё)"
 name-he: "חזקיה בן מנשה"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0169
+[NA](../cemeteries/QBA.html) > QBA0169
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ knitr::include_graphics("../images/QBA0169_1.JPG")
 knitr::include_graphics("../images/QBA0169_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -220,7 +222,7 @@ tibble(`Оригинал` = "פה נטמן איש
   - две фигурные ниши для текста, рамка
 
 - - Координаты
-  - [41.36974756, 48.50669611 "Показать на карте"](https://www.google.com/maps/place/41.36974756, 48.50669611)
+  - [41.36974756, 48.50669611](https://www.google.com/maps/place/41.36974756, 48.50669611 "Показать на карте")
 
 :::
 ::::

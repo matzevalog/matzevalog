@@ -1,6 +1,9 @@
 ---
 title: "QBA0776"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "МАШИЯХОВА Мирьям, дочь Яакова (Мирян Якубовна)"
 name-he: "מרים בת יעגב"
@@ -86,7 +89,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0776
+[NA](../cemeteries/QBA.html) > QBA0776
 :::
 
 ```{r}
@@ -97,7 +100,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0776_1.JPG")
 knitr::include_graphics("../images/QBA0776_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -229,7 +231,7 @@ _B_
   - треугольное завершение с волютами и растительными мотивами, конек, витые полуколонны, звезда Давида и портрет на вставке, звезда Давида в курглой нише стеле, у основания стелы край рельефно оформлен, ваза
 
 - - Координаты
-  - [41.37129732, 48.5088145 "Показать на карте"](https://www.google.com/maps/place/41.37129732, 48.5088145)
+  - [41.37129732, 48.5088145](https://www.google.com/maps/place/41.37129732, 48.5088145 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0696"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ПИНХАСОВА Маргалот, дочь Натаниэля (Марголут Натаниновна)"
 name-he: "מרגלות בת נתנאל"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0696
+[NA](../cemeteries/QBA.html) > QBA0696
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0696_1.JPG")
 knitr::include_graphics("../images/QBA0696_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ tibble(`Оригинал` = "מרגלות בת נתנאל
   - навершие с рельефом звезды Давида, полукруглая арка на полуколоннах в нише которой портрет, вставка с текстом; портрет, оформленный растительным орнаментом
 
 - - Координаты
-  - [41.37111847, 48.50854992 "Показать на карте"](https://www.google.com/maps/place/41.37111847, 48.50854992)
+  - [41.37111847, 48.50854992](https://www.google.com/maps/place/41.37111847, 48.50854992 "Показать на карте")
 
 :::
 ::::

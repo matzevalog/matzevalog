@@ -1,6 +1,9 @@
 ---
 title: "NVL0408"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "Эстер, дочь Яакова"
 name-he: "אסתר בת יעקב"
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0408_0.jpg")
+knitr::include_graphics("../images/NVL0408_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -209,7 +212,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.02876325, 29.92264825 "Показать на карте"](https://www.google.com/maps/place/56.02876325, 29.92264825)
+  - [56.02876325, 29.92264825](https://www.google.com/maps/place/56.02876325, 29.92264825 "Показать на карте")
 
 :::
 ::::

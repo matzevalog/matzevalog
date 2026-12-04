@@ -1,6 +1,9 @@
 ---
 title: "NVL0203"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "КОСИНОВА Ева Моисеевна"
 name-he: ""
@@ -91,16 +94,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0203.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -158,7 +160,7 @@ tibble(`Оригинал` = "Косинова
 ЛЮБИМ
 СКОPБИМ
 ДЕТИ ВНУКИ",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "Косинова
   - оливковая ветвь
 
 - - Координаты
-  - [56.02875756, 29.92264256 "Показать на карте"](https://www.google.com/maps/place/56.02875756, 29.92264256)
+  - [56.02875756, 29.92264256](https://www.google.com/maps/place/56.02875756, 29.92264256 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "NVL0637"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ДРАПКИН Цви Гирш, сын Исраэля (Григорий Израильевич)"
 name-he: "דראפקין צבי הירש בן ישראל"
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0637_0.jpg")
+knitr::include_graphics("../images/NVL0637_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -222,7 +225,7 @@ tibble(`Оригинал` = "פ׳נ
   - звезда Давида
 
 - - Координаты
-  - [56.02876967, 29.92265467 "Показать на карте"](https://www.google.com/maps/place/56.02876967, 29.92265467)
+  - [56.02876967, 29.92265467](https://www.google.com/maps/place/56.02876967, 29.92265467 "Показать на карте")
 
 :::
 ::::

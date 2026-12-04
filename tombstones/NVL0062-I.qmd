@@ -1,6 +1,9 @@
 ---
 title: "NVL0062"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ХАНУКОВА Сима Еруховна"
 name-he: ""
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0062_0.jpg")
+knitr::include_graphics("../images/NVL0062_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -205,7 +208,7 @@ tibble(`Оригинал` = "Ханукова
   - звезда Давида
 
 - - Координаты
-  - [56.02875369, 29.92263869 "Показать на карте"](https://www.google.com/maps/place/56.02875369, 29.92263869)
+  - [56.02875369, 29.92263869](https://www.google.com/maps/place/56.02875369, 29.92263869 "Показать на карте")
 
 :::
 ::::

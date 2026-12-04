@@ -1,8 +1,11 @@
 ---
 title: "NVL0239"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "РАТОВСКАЯ Мася, дочь Шломо"
+name-ru: "РАТОВСКАЯ Мася, дочь Шломо (C.)"
 name-he: "ראטאווסקי מאשי בת שלמה"
 year-gr: 1936
 year-he: 5696
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0239_0.jpg")
+knitr::include_graphics("../images/NVL0239_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,7 +114,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**РАТОВСКАЯ Мася, дочь Шломо**
+**РАТОВСКАЯ Мася, дочь Шломо (C.)**
 :::
 
 ::: {.name-he-style}
@@ -212,7 +215,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.02875856, 29.92264356 "Показать на карте"](https://www.google.com/maps/place/56.02875856, 29.92264356)
+  - [56.02875856, 29.92264356](https://www.google.com/maps/place/56.02875856, 29.92264356 "Показать на карте")
 
 :::
 ::::

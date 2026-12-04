@@ -1,6 +1,9 @@
 ---
 title: "NVL0367"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "Неизвестный(-ая)"
 name-he: "אלמוני(ת)"
@@ -91,16 +94,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0367.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -199,7 +201,7 @@ tibble(`Оригинал` = "-",
   -  
 
 - - Координаты
-  - [56.02876211, 29.92264711 "Показать на карте"](https://www.google.com/maps/place/56.02876211, 29.92264711)
+  - [56.02876211, 29.92264711](https://www.google.com/maps/place/56.02876211, 29.92264711 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0769"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АБРАМОВ Марик, сын Рафаэля (Рафаилович)"
 name-he: "מריכ בן רפאל"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0769
+[NA](../cemeteries/QBA.html) > QBA0769
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0769_1.JPG")
 knitr::include_graphics("../images/QBA0769_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -228,7 +230,7 @@ _RV_
   - портрет и звезда Давида на стеле, на оборотной стороне стелы портрет сидячий, на плите два цветка, один из них сломан, белая ваза
 
 - - Координаты
-  - [41.37127687, 48.50878012 "Показать на карте"](https://www.google.com/maps/place/41.37127687, 48.50878012)
+  - [41.37127687, 48.50878012](https://www.google.com/maps/place/41.37127687, 48.50878012 "Показать на карте")
 
 :::
 ::::

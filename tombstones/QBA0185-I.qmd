@@ -1,6 +1,9 @@
 ---
 title: "QBA0185"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИЗЬЯГУЕВА Эстер, дочь Натанэля (Истир Натаниловна)"
 name-he: "אסתר בת נתנאל"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0185
+[NA](../cemeteries/QBA.html) > QBA0185
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0185_2.JPG")
 knitr::include_graphics("../images/QBA0185_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -226,7 +228,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - треугольное завершение с волютами, растительным мотивом, увенчанное звездой Давида, два фотопортрета с золотой окантовкой и рельефными растительными узорами на медальонах, звезда Давида на мраморной вставке
 
 - - Координаты
-  - [41.37018085, 48.50671696 "Показать на карте"](https://www.google.com/maps/place/41.37018085, 48.50671696)
+  - [41.37018085, 48.50671696](https://www.google.com/maps/place/41.37018085, 48.50671696 "Показать на карте")
 
 :::
 ::::

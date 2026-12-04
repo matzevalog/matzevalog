@@ -1,6 +1,9 @@
 ---
 title: "QBA0366"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИЛЬЯЕВА Хана, дочь Илии (Ильяевна)"
 name-he: "חנה בת אליא"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0366
+[NA](../cemeteries/QBA.html) > QBA0366
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0366_1.JPG")
 knitr::include_graphics("../images/QBA0366_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -234,7 +236,7 @@ _B_
   - стела имеет полукруглое завершение со звездой Давида в нише, две фигурные ниши для текста
 
 - - Координаты
-  - [41.37101894, 48.5074048 "Показать на карте"](https://www.google.com/maps/place/41.37101894, 48.5074048)
+  - [41.37101894, 48.5074048](https://www.google.com/maps/place/41.37101894, 48.5074048 "Показать на карте")
 
 :::
 ::::

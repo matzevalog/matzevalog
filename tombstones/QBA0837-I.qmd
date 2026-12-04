@@ -1,6 +1,9 @@
 ---
 title: "QBA0837"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЗАРБАИЛОВА Ифрод, дочь Нисана (Нисоновна)"
 name-he: "יפרוד בת ניסן"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0837
+[NA](../cemeteries/QBA.html) > QBA0837
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0837_1.JPG")
 knitr::include_graphics("../images/QBA0837_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ _B_
   - скошенный край стелы, портрет и звезда Давида на стеле; два цветка на плите
 
 - - Координаты
-  - [41.37129351, 48.50896298 "Показать на карте"](https://www.google.com/maps/place/41.37129351, 48.50896298)
+  - [41.37129351, 48.50896298](https://www.google.com/maps/place/41.37129351, 48.50896298 "Показать на карте")
 
 :::
 ::::

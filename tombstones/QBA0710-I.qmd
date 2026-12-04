@@ -1,6 +1,9 @@
 ---
 title: "QBA0710"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЕЛИЗАРОВА Царах, дочь Циона (Сарах Сионовна)"
 name-he: "צרח בת ציון"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0710
+[NA](../cemeteries/QBA.html) > QBA0710
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0710_1.JPG")
 knitr::include_graphics("../images/QBA0710_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -220,7 +222,7 @@ tibble(`Оригинал` = "פ״ נ״
   - треугольное завершение с волютами, растительными мотивом, конёк; две звезды Давида, портрет на медальоне, орнаментальный пояс с пальметкой; орнамент из цветов по бокам стелы, витые полуколонный, звезда Давида на мраморной вставке
 
 - - Координаты
-  - [41.37117045, 48.50859971 "Показать на карте"](https://www.google.com/maps/place/41.37117045, 48.50859971)
+  - [41.37117045, 48.50859971](https://www.google.com/maps/place/41.37117045, 48.50859971 "Показать на карте")
 
 :::
 ::::

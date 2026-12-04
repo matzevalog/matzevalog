@@ -1,6 +1,9 @@
 ---
 title: "NVL0148"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЧЕРТКОВ Григорий Иосифович"
 name-he: ""
@@ -8,7 +11,7 @@ year-gr: 1995
 year-he: 0
 categories:
   - c:NVL
-  - g:M
+  - g:мужской
   - tt:L-образный
 
   - l:русский
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0148_0.jpg")
+knitr::include_graphics("../images/NVL0148_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -154,7 +157,7 @@ tibble(`Оригинал` = "Чертков
 Григорий
 Иосифович
 23/10 1919 - 10/6 1995",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 ") |>
@@ -205,7 +208,7 @@ tibble(`Оригинал` = "Чертков
   - изображение двух гвоздик и валторны
 
 - - Координаты
-  - [56.02875603, 29.92264103 "Показать на карте"](https://www.google.com/maps/place/56.02875603, 29.92264103)
+  - [56.02875603, 29.92264103](https://www.google.com/maps/place/56.02875603, 29.92264103 "Показать на карте")
 
 :::
 ::::

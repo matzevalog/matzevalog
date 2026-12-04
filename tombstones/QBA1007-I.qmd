@@ -1,6 +1,9 @@
 ---
 title: "QBA1007"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Меир, сын Рахамима"
 name-he: "מאיר בן רחמים"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1007
+[NA](../cemeteries/QBA.html) > QBA1007
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ knitr::include_graphics("../images/QBA1007_1.JPG")
 knitr::include_graphics("../images/QBA1007_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +220,7 @@ tibble(`Оригинал` = "פה נטמן
   - фигурная ниша для текста
 
 - - Координаты
-  - [41.37083212, 48.50904496 "Показать на карте"](https://www.google.com/maps/place/41.37083212, 48.50904496)
+  - [41.37083212, 48.50904496](https://www.google.com/maps/place/41.37083212, 48.50904496 "Показать на карте")
 
 :::
 ::::

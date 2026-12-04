@@ -1,6 +1,9 @@
 ---
 title: "NVL0593"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ГУСИНОВА Эстер, дочь Арье Лейба (Эсфирь Львовна)"
 name-he: "אסתר בת ארי לייב"
@@ -94,16 +97,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0593_0.jpg")
+knitr::include_graphics("../images/NVL0593_1.jpg")
+knitr::include_graphics("../images/NVL0593_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -228,7 +232,7 @@ _TB_
   - бюст женщины
 
 - - Координаты
-  - [56.02876842, 29.92265342 "Показать на карте"](https://www.google.com/maps/place/56.02876842, 29.92265342)
+  - [56.02876842, 29.92265342](https://www.google.com/maps/place/56.02876842, 29.92265342 "Показать на карте")
 
 :::
 ::::

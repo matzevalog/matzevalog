@@ -1,6 +1,9 @@
 ---
 title: "QBA0266"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Элияху, сын Бенциона"
 name-he: "אליהו בן בן ציון"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0266
+[NA](../cemeteries/QBA.html) > QBA0266
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0266.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -223,7 +225,7 @@ tibble(`Оригинал` = "פ֗ נ֗
   - портал с текстом, по бокам витые полуколонны с капителями; полукруглое завершение; звезда Давида в портале
 
 - - Координаты
-  - [41.37031319, 48.50710082 "Показать на карте"](https://www.google.com/maps/place/41.37031319, 48.50710082)
+  - [41.37031319, 48.50710082](https://www.google.com/maps/place/41.37031319, 48.50710082 "Показать на карте")
 
 :::
 ::::

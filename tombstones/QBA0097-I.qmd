@@ -1,6 +1,9 @@
 ---
 title: "QBA0097"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ПИНХАСОВ Танхум, сын Яакова (Талхум Якубович)"
 name-he: "תנחום בן יעקב"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0097
+[NA](../cemeteries/QBA.html) > QBA0097
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0097_2.JPG")
 knitr::include_graphics("../images/QBA0097_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -224,7 +226,7 @@ _B_
   - архитектурное навершие, увенчанное звездой Давида, портал образованный полукруглым сводом и витыми полуколоннами, портрет на одной гранитной вставке, звезда Давида на второй
 
 - - Координаты
-  - [41.37022445, 48.50642152 "Показать на карте"](https://www.google.com/maps/place/41.37022445, 48.50642152)
+  - [41.37022445, 48.50642152](https://www.google.com/maps/place/41.37022445, 48.50642152 "Показать на карте")
 
 :::
 ::::

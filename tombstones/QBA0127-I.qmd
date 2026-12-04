@@ -1,6 +1,9 @@
 ---
 title: "QBA0127"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШАМАИЛОВА Либа, дочь Шмуэля (Либо)"
 name-he: "ליבא בת שמואל"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0127
+[NA](../cemeteries/QBA.html) > QBA0127
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0127_0.JPG")
 knitr::include_graphics("../images/QBA0127_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -210,7 +212,7 @@ tibble(`Оригинал` = "פ׳נ אשה חשובה מרת
   - звезда Давида на текстовой вставке
 
 - - Координаты
-  - [41.36973977, 48.50656804 "Показать на карте"](https://www.google.com/maps/place/41.36973977, 48.50656804)
+  - [41.36973977, 48.50656804](https://www.google.com/maps/place/41.36973977, 48.50656804 "Показать на карте")
 
 :::
 ::::

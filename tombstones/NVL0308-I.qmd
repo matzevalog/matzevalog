@@ -1,6 +1,9 @@
 ---
 title: "NVL0308"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПНИЗОВСКИЙ Йосеф Давид, сын Моше"
 name-he: "פניזאװסקי יוסף דוד בן משה"
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0308_0.jpg")
+knitr::include_graphics("../images/NVL0308_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -207,7 +210,7 @@ tibble(`Оригинал` = "החסיד
   -  
 
 - - Координаты
-  - [56.02876047, 29.92264547 "Показать на карте"](https://www.google.com/maps/place/56.02876047, 29.92264547)
+  - [56.02876047, 29.92264547](https://www.google.com/maps/place/56.02876047, 29.92264547 "Показать на карте")
 
 :::
 ::::

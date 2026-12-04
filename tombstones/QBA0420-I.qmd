@@ -1,6 +1,9 @@
 ---
 title: "QBA0420"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АДИНЯЕВ Элиэзер, сын Йехиэля (Илəизир Ихиилович)"
 name-he: "אליעזר בן יחיאל"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0420
+[NA](../cemeteries/QBA.html) > QBA0420
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0420_2.JPG")
 knitr::include_graphics("../images/QBA0420_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -234,7 +236,7 @@ _B_
   - стела со скошенным краем, портрет в полный рост на лицевой стороне, семисвечник на обратной стороне. На плите звезда Давида, текст, изображение двух гвоздик, стебель одной из них сломан.
 
 - - Координаты
-  - [41.3705348, 48.50780974 "Показать на карте"](https://www.google.com/maps/place/41.3705348, 48.50780974)
+  - [41.3705348, 48.50780974](https://www.google.com/maps/place/41.3705348, 48.50780974 "Показать на карте")
 
 :::
 ::::

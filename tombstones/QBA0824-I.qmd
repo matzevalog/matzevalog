@@ -1,6 +1,9 @@
 ---
 title: "QBA0824"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЗАРБАИЛОВА Шифра, дочь Сасона (Шифро)"
 name-he: "שפרה בת ששון"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0824
+[NA](../cemeteries/QBA.html) > QBA0824
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0824_1.JPG")
 knitr::include_graphics("../images/QBA0824_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -226,7 +228,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - архитектурное завершение с двумя волютами и растительным элементом, портрет в медальоне, звезда Давида на табличке. Скошенные грани в основании стелы.
 
 - - Координаты
-  - [41.37107257, 48.50901025 "Показать на карте"](https://www.google.com/maps/place/41.37107257, 48.50901025)
+  - [41.37107257, 48.50901025](https://www.google.com/maps/place/41.37107257, 48.50901025 "Показать на карте")
 
 :::
 ::::

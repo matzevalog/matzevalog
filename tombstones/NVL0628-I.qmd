@@ -1,6 +1,9 @@
 ---
 title: "NVL0628"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ИЦИЛЕВ Элиэзер, сын Шнеура Залмана Йоэля"
 name-he: "איציליעו אליעזר בן שניאור זלמן יואל"
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0628_0.jpg")
+knitr::include_graphics("../images/NVL0628_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -211,7 +214,7 @@ tibble(`Оригинал` = "פˇנ
   -  
 
 - - Координаты
-  - [56.02876942, 29.92265442 "Показать на карте"](https://www.google.com/maps/place/56.02876942, 29.92265442)
+  - [56.02876942, 29.92265442](https://www.google.com/maps/place/56.02876942, 29.92265442 "Показать на карте")
 
 :::
 ::::

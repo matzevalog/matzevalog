@@ -1,6 +1,9 @@
 ---
 title: "QBA0190"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Дина Хана, дочь Мордехая (Дино)"
 name-he: "דינה חנה בת מרדכי"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0190
+[NA](../cemeteries/QBA.html) > QBA0190
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0190_1.JPG")
 knitr::include_graphics("../images/QBA0190_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "פ״נ
   - полукруглое завершение, в портале на нем звезда Давида в окружении переплетённых цветов, текст в арке, образованной полукруглым сводом и двумя полуколоннами с растительным мотивом на капители
 
 - - Координаты
-  - [41.36989558, 48.5067799 "Показать на карте"](https://www.google.com/maps/place/41.36989558, 48.5067799)
+  - [41.36989558, 48.5067799](https://www.google.com/maps/place/41.36989558, 48.5067799 "Показать на карте")
 
 :::
 ::::

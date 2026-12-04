@@ -1,6 +1,9 @@
 ---
 title: "QBA0708"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЕЛИЗАРОВ Йермия, сын Эфраима (Ирмие Ифраимович)"
 name-he: "ירמיא בן אפרים"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0708
+[NA](../cemeteries/QBA.html) > QBA0708
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0708_1.JPG")
 knitr::include_graphics("../images/QBA0708_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -226,7 +228,7 @@ _B_
   - архитектурное навершие с бутоном, полукруглая арка на полуколоннах, звезда Давида на вставке, медальон с портретом на стеле, ваза рядом
 
 - - Координаты
-  - [41.3711844, 48.50862251 "Показать на карте"](https://www.google.com/maps/place/41.3711844, 48.50862251)
+  - [41.3711844, 48.50862251](https://www.google.com/maps/place/41.3711844, 48.50862251 "Показать на карте")
 
 :::
 ::::

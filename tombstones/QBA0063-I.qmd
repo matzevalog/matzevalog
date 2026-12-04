@@ -1,6 +1,9 @@
 ---
 title: "QBA0063"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Ципора, дочь Яфета (Сипро)"
 name-he: "צפורה בת יפת"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0063
+[NA](../cemeteries/QBA.html) > QBA0063
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0063.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ tibble(`Оригинал` = "פנ
   - звезда Давида, полукруглое завершение
 
 - - Координаты
-  - [41.36984911, 48.50636071 "Показать на карте"](https://www.google.com/maps/place/41.36984911, 48.50636071)
+  - [41.36984911, 48.50636071](https://www.google.com/maps/place/41.36984911, 48.50636071 "Показать на карте")
 
 :::
 ::::

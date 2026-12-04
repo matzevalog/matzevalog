@@ -1,6 +1,9 @@
 ---
 title: "NVL0688"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БЕРЕЗИН Самуил Абрамович"
 name-he: ""
@@ -95,16 +98,18 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0688_0.jpg")
+knitr::include_graphics("../images/NVL0688_1.jpg")
+knitr::include_graphics("../images/NVL0688_2.jpg")
+knitr::include_graphics("../images/NVL0688_3.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -209,7 +214,7 @@ tibble(`Оригинал` = "Березин
   - звезда Давида и фотография
 
 - - Координаты
-  - [56.02877108, 29.92265608 "Показать на карте"](https://www.google.com/maps/place/56.02877108, 29.92265608)
+  - [56.02877108, 29.92265608](https://www.google.com/maps/place/56.02877108, 29.92265608 "Показать на карте")
 
 :::
 ::::

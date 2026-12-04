@@ -1,6 +1,9 @@
 ---
 title: "QBA0415"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "РАФАИЛОВ Ицхак, сын Рафаэля (Исак Рафаилович)"
 name-he: "יצחק בן רפאל"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0415
+[NA](../cemeteries/QBA.html) > QBA0415
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0415_1.JPG")
 knitr::include_graphics("../images/QBA0415_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - архитектурное навершие, увенчанное звездой Давида, орнаментальный пояс с пальметками, звезда Давида в круглой нише, гирлянда из лент с листьями и цветком, два цветка по сторонам от нижней  текстовой вставке. У основания пояс с геометрическим орнаментом. На плите звезда Давида и фигурная рама.
 
 - - Координаты
-  - [41.37073727, 48.50764441 "Показать на карте"](https://www.google.com/maps/place/41.37073727, 48.50764441)
+  - [41.37073727, 48.50764441](https://www.google.com/maps/place/41.37073727, 48.50764441 "Показать на карте")
 
 :::
 ::::

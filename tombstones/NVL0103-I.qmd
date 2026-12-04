@@ -1,6 +1,9 @@
 ---
 title: "NVL0103"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПЕРЛОВА Галина Моисеевна"
 name-he: ""
@@ -93,16 +96,18 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0103_0.jpg")
+knitr::include_graphics("../images/NVL0103_1.jpg")
+knitr::include_graphics("../images/NVL0103_2.jpg")
+knitr::include_graphics("../images/NVL0103_3.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -213,7 +218,7 @@ tibble(`Оригинал` = "Перлова
   - оливковая ветвь на стеле; оливковые ветви по саркофагу; фото
 
 - - Координаты
-  - [56.02875478, 29.92263978 "Показать на карте"](https://www.google.com/maps/place/56.02875478, 29.92263978)
+  - [56.02875478, 29.92263978](https://www.google.com/maps/place/56.02875478, 29.92263978 "Показать на карте")
 
 :::
 ::::

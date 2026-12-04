@@ -1,6 +1,9 @@
 ---
 title: "NVL0225"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "МИНЦ Роман Григорьевич"
 name-he: ""
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0225_0.jpg")
+knitr::include_graphics("../images/NVL0225_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +222,7 @@ tibble(`Оригинал` = "Минц
   - фото, звезда Давида
 
 - - Координаты
-  - [56.02875817, 29.92264317 "Показать на карте"](https://www.google.com/maps/place/56.02875817, 29.92264317)
+  - [56.02875817, 29.92264317](https://www.google.com/maps/place/56.02875817, 29.92264317 "Показать на карте")
 
 :::
 ::::

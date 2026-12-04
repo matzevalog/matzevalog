@@ -1,6 +1,9 @@
 ---
 title: "QBA0125"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ГУРШУМОВ Данил Шабатаевич"
 name-he: ""
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0125
+[NA](../cemeteries/QBA.html) > QBA0125
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0125_0.JPG")
 knitr::include_graphics("../images/QBA0125_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ _B_
   - двойной портрет
 
 - - Координаты
-  - [41.36974871, 48.50659482 "Показать на карте"](https://www.google.com/maps/place/41.36974871, 48.50659482)
+  - [41.36974871, 48.50659482](https://www.google.com/maps/place/41.36974871, 48.50659482 "Показать на карте")
 
 :::
 ::::

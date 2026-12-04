@@ -1,6 +1,9 @@
 ---
 title: "QBA0928"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ДАВИДОВА Шифра, дочь Иптха (Шифро Ифтаховна)"
 name-he: "שפרה בת יפתח"
@@ -86,7 +89,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0928
+[NA](../cemeteries/QBA.html) > QBA0928
 :::
 
 ```{r}
@@ -97,7 +100,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0928_2.JPG")
 knitr::include_graphics("../images/QBA0928_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - архитектурное завершение с бутоном, стрельчатые арки на витых полуколоннах, портрет и Звезда Давида на табличке
 
 - - Координаты
-  - [41.37127852, 48.50926179 "Показать на карте"](https://www.google.com/maps/place/41.37127852, 48.50926179)
+  - [41.37127852, 48.50926179](https://www.google.com/maps/place/41.37127852, 48.50926179 "Показать на карте")
 
 :::
 ::::

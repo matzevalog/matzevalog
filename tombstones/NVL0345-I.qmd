@@ -1,6 +1,9 @@
 ---
 title: "NVL0345"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "РЫКМАН Шломо Хаим, сын Мордехая"
 name-he: "ריקמאן שלמה חיים בן מרדכי"
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0345_0.jpg")
+knitr::include_graphics("../images/NVL0345_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -216,7 +219,7 @@ tibble(`Оригинал` = "פנ
   - текст эпитафии в фигурной рамке
 
 - - Координаты
-  - [56.0287615, 29.9226465 "Показать на карте"](https://www.google.com/maps/place/56.0287615, 29.9226465)
+  - [56.0287615, 29.9226465](https://www.google.com/maps/place/56.0287615, 29.9226465 "Показать на карте")
 
 :::
 ::::

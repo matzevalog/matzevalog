@@ -1,14 +1,17 @@
 ---
 title: "NVL0596"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "Зеев Хаима Ноте"
-name-he: "זאב חײם נטע"
+name-ru: "Зеев, сын Хаима Ноте"
+name-he: "זאב בן חײם נטע"
 year-gr: 2020
 year-he: 5780
 categories:
   - c:NVL
-  - g: 
+  - g:мужской
   - tt:стела
 
   - l:иврит
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0596_0.jpg")
+knitr::include_graphics("../images/NVL0596_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -110,11 +113,11 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**Зеев Хаима Ноте**
+**Зеев, сын Хаима Ноте**
 :::
 
 ::: {.name-he-style}
-זאב חײם נטע
+זאב בן חײם נטע
 :::
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
@@ -209,7 +212,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.0287685, 29.9226535 "Показать на карте"](https://www.google.com/maps/place/56.0287685, 29.9226535)
+  - [56.0287685, 29.9226535](https://www.google.com/maps/place/56.0287685, 29.9226535 "Показать на карте")
 
 :::
 ::::

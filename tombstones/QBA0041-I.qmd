@@ -1,6 +1,9 @@
 ---
 title: "QBA0041"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Асаф, сын Элиэзера (Эсеф)"
 name-he: "אסף בן אליעזר"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0041
+[NA](../cemeteries/QBA.html) > QBA0041
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ knitr::include_graphics("../images/QBA0041_1.JPG")
 knitr::include_graphics("../images/QBA0041_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -216,7 +218,7 @@ tibble(`Оригинал` = "פה
   - две фигурные нишы для текста
 
 - - Координаты
-  - [41.37077339, 48.50607134 "Показать на карте"](https://www.google.com/maps/place/41.37077339, 48.50607134)
+  - [41.37077339, 48.50607134](https://www.google.com/maps/place/41.37077339, 48.50607134 "Показать на карте")
 
 :::
 ::::

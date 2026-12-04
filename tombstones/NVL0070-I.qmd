@@ -1,21 +1,24 @@
 ---
 title: "NVL0070"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "Неизвестный(-ая)"
-name-he: "אלמוני(ת)"
-year-gr: 0
-year-he: 1942
+name-he: ""
+year-gr: 1942
+year-he: 0
 categories:
   - c:NVL
-  - g:неизвестный
+  - g:мужской
   - tt:L-образный
 
   - l:русский
   - d:архитектурно-орнаментальный
   - d:растительный
   - d:традиционная символика
-
+  - m:бетон
 
 lightbox: true
 format:
@@ -93,16 +96,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0070.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -116,7 +118,7 @@ knitr::include_graphics("../images/No_photo.png")
 :::
 
 ::: {.name-he-style}
-אלמוני(ת)
+
 :::
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
@@ -138,9 +140,9 @@ knitr::include_graphics("../images/No_photo.png")
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
--.-.-1819/-1818* 
+-.-.1941/1942 
 
-[-.-.1941/-.-.1942]{style="color: #929292"}
+[--]{style="color: #929292"}
 :::
 
 ::::
@@ -203,19 +205,19 @@ tibble(`Оригинал` = "Здесь похоронены
   - L-образный
 
 - - Материал
-  -   ( )
+  - бетон (окрашенный бетон)
 
 - - Размеры
-  - 195×105×17  --- стела; ?×180×120  --- саркофаг
+  - 195×105×17  --- стела; ?×180×120  --- плита
 
 - - Тип декора
   - архитектурно-орнаментальный, растительный, традиционная символика
 
 - - Элементы декора
-  - красная пятиконечная звезда; оливковые ветви
+  - красная пятиконечная звезда; лавровые ветви
 
 - - Координаты
-  - [56.02877278, 29.92265778 "Показать на карте"](https://www.google.com/maps/place/56.02877278, 29.92265778)
+  - [56.02877278, 29.92265778](https://www.google.com/maps/place/56.02877278, 29.92265778 "Показать на карте")
 
 :::
 ::::

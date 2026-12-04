@@ -1,6 +1,9 @@
 ---
 title: "NVL0210"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПАССОВ (ПАСОВ) Йехуда, сын Шнеура Залмана Михла (Юра Михаилович)"
 name-he: "פאססאוו יהודה בן שניאור זלמן מיכל"
@@ -95,16 +98,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0210_0.jpg")
+knitr::include_graphics("../images/NVL0210_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -227,7 +230,7 @@ tibble(`Оригинал` = "פנ
   - звезда Давида; фото
 
 - - Координаты
-  - [56.02875775, 29.92264275 "Показать на карте"](https://www.google.com/maps/place/56.02875775, 29.92264275)
+  - [56.02875775, 29.92264275](https://www.google.com/maps/place/56.02875775, 29.92264275 "Показать на карте")
 
 :::
 ::::

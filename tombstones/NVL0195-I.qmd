@@ -1,6 +1,9 @@
 ---
 title: "NVL0195"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ХАНУКОВИЧ Софья Ефимовна"
 name-he: ""
@@ -92,16 +95,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0195.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -206,7 +208,7 @@ tibble(`Оригинал` = "Ханукович
   -  
 
 - - Координаты
-  - [56.02875733, 29.92264233 "Показать на карте"](https://www.google.com/maps/place/56.02875733, 29.92264233)
+  - [56.02875733, 29.92264233](https://www.google.com/maps/place/56.02875733, 29.92264233 "Показать на карте")
 
 :::
 ::::

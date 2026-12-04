@@ -1,8 +1,11 @@
 ---
 title: "NVL0631"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "ОСКОТСКИЙ Яаков Мордехай ., сын Абы (Я)"
+name-ru: "ОСКОТСКИЙ Яаков Мордехай ., сын Абы (Я М.)"
 name-he: "אסקאיסקי יעקב מרדכי בן אבא"
 year-gr: 1933
 year-he: 5693
@@ -92,16 +95,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0631.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,7 +113,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**ОСКОТСКИЙ Яаков Мордехай ., сын Абы (Я)**
+**ОСКОТСКИЙ Яаков Мордехай ., сын Абы (Я М.)**
 :::
 
 ::: {.name-he-style}
@@ -214,7 +216,7 @@ tibble(`Оригинал` = "פ׳נ
   -  
 
 - - Координаты
-  - [56.0287695, 29.9226545 "Показать на карте"](https://www.google.com/maps/place/56.0287695, 29.9226545)
+  - [56.0287695, 29.9226545](https://www.google.com/maps/place/56.0287695, 29.9226545 "Показать на карте")
 
 :::
 ::::

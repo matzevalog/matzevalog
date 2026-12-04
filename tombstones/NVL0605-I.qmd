@@ -1,6 +1,9 @@
 ---
 title: "NVL0605"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "КОНИКОВ Йерухам, сын Манеса (Ерухин Моносович)"
 name-he: "ירוחים בן מאנש"
@@ -13,7 +16,7 @@ categories:
 
   - l:иврит
   - l:русский
-  - d:-
+
   - m:бетон
   - m:дерево
 
@@ -93,16 +96,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0605_0.jpg")
+knitr::include_graphics("../images/NVL0605_1.jpg")
+knitr::include_graphics("../images/NVL0605_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,13 +223,13 @@ _TB_
   - 95×40×8  --- стела 1; 70×53×12  --- стела 2; ?×53×136  --- саркофаг
 
 - - Тип декора
-  - -
+  -  
 
 - - Элементы декора
-  - место для фото
+  -  
 
 - - Координаты
-  - [56.02876875, 29.92265375 "Показать на карте"](https://www.google.com/maps/place/56.02876875, 29.92265375)
+  - [56.02876875, 29.92265375](https://www.google.com/maps/place/56.02876875, 29.92265375 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0875"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АВШАЛУМОВА Йоил Захаряевна"
 name-he: ""
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0875
+[NA](../cemeteries/QBA.html) > QBA0875
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0875_2.JPG")
 knitr::include_graphics("../images/QBA0875_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "Авшалумова
   - фигурное завершение с волютами и растительным мотивом, конек, звезда Давида, пояс из пальметок, витые полуколонны, фотопортрет
 
 - - Координаты
-  - [41.37127919, 48.50904819 "Показать на карте"](https://www.google.com/maps/place/41.37127919, 48.50904819)
+  - [41.37127919, 48.50904819](https://www.google.com/maps/place/41.37127919, 48.50904819 "Показать на карте")
 
 :::
 ::::

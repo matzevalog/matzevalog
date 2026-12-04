@@ -1,6 +1,9 @@
 ---
 title: "QBA0238"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Ривка, дочь Эльканы"
 name-he: "רבקה בת אלקנה"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0238
+[NA](../cemeteries/QBA.html) > QBA0238
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0238_2.JPG")
 knitr::include_graphics("../images/QBA0238_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ tibble(`Оригинал` = "פ״נ הזק[ן]׳
   - звезда Давида с листьями, цветами и подсвечниками с двух сторон, две фигурные ниши для текста, между ними колосья и цветы в основании, фигурно оформленные края
 
 - - Координаты
-  - [41.3702942, 48.50689142 "Показать на карте"](https://www.google.com/maps/place/41.3702942, 48.50689142)
+  - [41.3702942, 48.50689142](https://www.google.com/maps/place/41.3702942, 48.50689142 "Показать на карте")
 
 :::
 ::::

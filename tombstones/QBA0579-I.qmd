@@ -1,6 +1,9 @@
 ---
 title: "QBA0579"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "МАНАШИРОВА Армида, дочь Циона (Эрмида Сионовна)"
 name-he: "ארמידה בת ציון"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0579
+[NA](../cemeteries/QBA.html) > QBA0579
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0579_2.JPG")
 knitr::include_graphics("../images/QBA0579_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +220,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - фигурное навершие со звездой Давида на подставке, звезда Давида на вставке для текста, фотопортрет, портал с полуколоннами
 
 - - Координаты
-  - [41.37123472, 48.50804287 "Показать на карте"](https://www.google.com/maps/place/41.37123472, 48.50804287)
+  - [41.37123472, 48.50804287](https://www.google.com/maps/place/41.37123472, 48.50804287 "Показать на карте")
 
 :::
 ::::

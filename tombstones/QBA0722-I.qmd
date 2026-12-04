@@ -1,6 +1,9 @@
 ---
 title: "QBA0722"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "РАБИНОВИЧ Азарья, сын Рабы (Азаря Рабоевич)"
 name-he: "עזריא בן רבה"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0722
+[NA](../cemeteries/QBA.html) > QBA0722
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0722_0.JPG")
 knitr::include_graphics("../images/QBA0722_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פ נ
   - треугольное завершение с волютами, растительным мотивом и коньком, фотопортрет на медальоне , витые полуколонны, звезда Давида на вставке
 
 - - Координаты
-  - [41.37101604, 48.50867619 "Показать на карте"](https://www.google.com/maps/place/41.37101604, 48.50867619)
+  - [41.37101604, 48.50867619](https://www.google.com/maps/place/41.37101604, 48.50867619 "Показать на карте")
 
 :::
 ::::

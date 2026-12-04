@@ -1,6 +1,9 @@
 ---
 title: "QBA0684"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШАУЛОВА Лиса, дочь Баруха (Элисо Борисовна)"
 name-he: "אליסה בת ברוך"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0684
+[NA](../cemeteries/QBA.html) > QBA0684
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -110,7 +112,7 @@ knitr::include_graphics("../images/QBA0684_4.JPG")
 knitr::include_graphics("../images/QBA0684_5.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -229,7 +231,7 @@ _B_
   - портрет на одной из панелей, звезда Давида, менора на оборотной стороне стелы, рука с двумя розами на плите, по бокам стелы звезды Давида, ваза
 
 - - Координаты
-  - [41.3711924, 48.5084771 "Показать на карте"](https://www.google.com/maps/place/41.3711924, 48.5084771)
+  - [41.3711924, 48.5084771](https://www.google.com/maps/place/41.3711924, 48.5084771 "Показать на карте")
 
 :::
 ::::

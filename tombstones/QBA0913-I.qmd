@@ -1,6 +1,9 @@
 ---
 title: "QBA0913"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЯКУБОВ Нахшон, сын Хануна Шалома (Нахшум Шалумович)"
 name-he: "נחשון בן חנון שלום"
@@ -86,7 +89,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0913
+[NA](../cemeteries/QBA.html) > QBA0913
 :::
 
 ```{r}
@@ -97,7 +100,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0913_2.JPG")
 knitr::include_graphics("../images/QBA0913_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -223,7 +225,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - архитектурное завершение с двумя волютами и растительным элементом, конёк, орнаментальный пояс с пальметками,  портрет на медальоне, звезда Давида на табличке
 
 - - Координаты
-  - [41.37120487, 48.50918485 "Показать на карте"](https://www.google.com/maps/place/41.37120487, 48.50918485)
+  - [41.37120487, 48.50918485](https://www.google.com/maps/place/41.37120487, 48.50918485 "Показать на карте")
 
 :::
 ::::

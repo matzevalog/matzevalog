@@ -1,6 +1,9 @@
 ---
 title: "QBA0704"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИХИИЛОВ Валентин, сын Шмуэля (Валентин Семёнович)"
 name-he: "וולנטן בן שמואל"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0704
+[NA](../cemeteries/QBA.html) > QBA0704
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0704_0.JPG")
 knitr::include_graphics("../images/QBA0704_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -220,7 +222,7 @@ _RV_
   - на лицевой стороне стелы портрет и звезда Давида, на обратной портрет в полный рост
 
 - - Координаты
-  - [41.37124654, 48.5086092 "Показать на карте"](https://www.google.com/maps/place/41.37124654, 48.5086092)
+  - [41.37124654, 48.5086092](https://www.google.com/maps/place/41.37124654, 48.5086092 "Показать на карте")
 
 :::
 ::::

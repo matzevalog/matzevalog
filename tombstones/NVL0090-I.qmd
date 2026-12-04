@@ -1,6 +1,9 @@
 ---
 title: "NVL0090"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПЕРЛОВА Нина Осиповна"
 name-he: ""
@@ -93,16 +96,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0090.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -209,7 +211,7 @@ tibble(`Оригинал` = "Перлова
   - православный крест; фото
 
 - - Координаты
-  - [56.02875442, 29.92263942 "Показать на карте"](https://www.google.com/maps/place/56.02875442, 29.92263942)
+  - [56.02875442, 29.92263942](https://www.google.com/maps/place/56.02875442, 29.92263942 "Показать на карте")
 
 :::
 ::::

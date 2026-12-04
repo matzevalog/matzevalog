@@ -1,6 +1,9 @@
 ---
 title: "NVL0092"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "НЕМИЗАНСКАЯ Татьяна Исааковна"
 name-he: ""
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0092_0.jpg")
+knitr::include_graphics("../images/NVL0092_1.jpg")
+knitr::include_graphics("../images/NVL0092_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -206,7 +210,7 @@ tibble(`Оригинал` = "Немизанская
   - свеча; фото; два тюльпана
 
 - - Координаты
-  - [56.02875447, 29.92263947 "Показать на карте"](https://www.google.com/maps/place/56.02875447, 29.92263947)
+  - [56.02875447, 29.92263947](https://www.google.com/maps/place/56.02875447, 29.92263947 "Показать на карте")
 
 :::
 ::::

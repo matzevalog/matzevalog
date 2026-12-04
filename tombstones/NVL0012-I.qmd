@@ -1,6 +1,9 @@
 ---
 title: "NVL0012"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЗАБОЛОТНИКОВ Анатолий Михайлович"
 name-he: ""
@@ -92,16 +95,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0012.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -206,7 +208,7 @@ tibble(`Оригинал` = "Заболотников
   - памятник в форме православного креста; фото
 
 - - Координаты
-  - [56.02875231, 29.92263731 "Показать на карте"](https://www.google.com/maps/place/56.02875231, 29.92263731)
+  - [56.02875231, 29.92263731](https://www.google.com/maps/place/56.02875231, 29.92263731 "Показать на карте")
 
 :::
 ::::

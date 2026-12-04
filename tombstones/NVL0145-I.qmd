@@ -1,6 +1,9 @@
 ---
 title: "NVL0145"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "КУЗНЕЦОВА Мария Борисовна"
 name-he: ""
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0145_0.jpg")
+knitr::include_graphics("../images/NVL0145_1.jpg")
+knitr::include_graphics("../images/NVL0145_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -155,7 +159,7 @@ tibble(`Оригинал` = "Кузнецова
 Мария
 Борисовна
 22.09.1920 - 14.01.1999",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 ") |>
@@ -206,7 +210,7 @@ tibble(`Оригинал` = "Кузнецова
   - затертый декор на плите
 
 - - Координаты
-  - [56.02875594, 29.92264094 "Показать на карте"](https://www.google.com/maps/place/56.02875594, 29.92264094)
+  - [56.02875594, 29.92264094](https://www.google.com/maps/place/56.02875594, 29.92264094 "Показать на карте")
 
 :::
 ::::

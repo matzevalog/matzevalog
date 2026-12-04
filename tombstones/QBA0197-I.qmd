@@ -1,6 +1,9 @@
 ---
 title: "QBA0197"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Исраэль, сын Давида (Исроил)"
 name-he: "ישראל בן דוד"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0197
+[NA](../cemeteries/QBA.html) > QBA0197
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -100,7 +102,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0197.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "ציון
   - две фигурные ниши для текста
 
 - - Координаты
-  - [41.37096333, 48.50638874 "Показать на карте"](https://www.google.com/maps/place/41.37096333, 48.50638874)
+  - [41.37096333, 48.50638874](https://www.google.com/maps/place/41.37096333, 48.50638874 "Показать на карте")
 
 :::
 ::::

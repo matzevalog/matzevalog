@@ -1,6 +1,9 @@
 ---
 title: "QBA1012"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Йосеф, сын Шарбата"
 name-he: "יוסף בן שרבת"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1012
+[NA](../cemeteries/QBA.html) > QBA1012
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA1012_3.JPG")
 knitr::include_graphics("../images/QBA1012_4.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -228,7 +230,7 @@ tibble(`Оригинал` = "ציון
   - фигурная рамка для текста в верхней части, рамка для текста с полукруглым завершением посередине
 
 - - Координаты
-  - [41.37074016, 48.50899467 "Показать на карте"](https://www.google.com/maps/place/41.37074016, 48.50899467)
+  - [41.37074016, 48.50899467](https://www.google.com/maps/place/41.37074016, 48.50899467 "Показать на карте")
 
 :::
 ::::

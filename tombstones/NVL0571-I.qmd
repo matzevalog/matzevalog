@@ -1,6 +1,9 @@
 ---
 title: "NVL0571"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЗУСЕВА (ЗУСЬЕВА) Фая, дочь Элиэзера (Фаня Лазаревна Элиазаровна)"
 name-he: "פאניע פאיע בת אליעזר"
@@ -13,7 +16,7 @@ categories:
 
   - l:иврит
   - l:русский
-  - d:-
+
   - m:бетон
   - m:металл
 
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0571_0.jpg")
+knitr::include_graphics("../images/NVL0571_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -229,13 +232,13 @@ _TB_
   - ?×50×136  --- саркофаг; 50×40×8  --- табличка 1; 36×25×1  --- табличка 2
 
 - - Тип декора
-  - -
+  -  
 
 - - Элементы декора
-  - место для фото
+  -  
 
 - - Координаты
-  - [56.02876781, 29.92265281 "Показать на карте"](https://www.google.com/maps/place/56.02876781, 29.92265281)
+  - [56.02876781, 29.92265281](https://www.google.com/maps/place/56.02876781, 29.92265281 "Показать на карте")
 
 :::
 ::::

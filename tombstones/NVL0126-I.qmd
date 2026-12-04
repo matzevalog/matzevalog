@@ -1,6 +1,9 @@
 ---
 title: "NVL0126"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БЛИНЕР Геня Лейбавна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0126_0.jpg")
+knitr::include_graphics("../images/NVL0126_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -155,7 +158,7 @@ tibble(`Оригинал` = "Блинер
 Геня 
 Лейбавна
 31/XII 1902 - 3/VIII 1984",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 ") |>
@@ -206,7 +209,7 @@ tibble(`Оригинал` = "Блинер
   - фотография и изображение оливковой ветви
 
 - - Координаты
-  - [56.02875542, 29.92264042 "Показать на карте"](https://www.google.com/maps/place/56.02875542, 29.92264042)
+  - [56.02875542, 29.92264042](https://www.google.com/maps/place/56.02875542, 29.92264042 "Показать на карте")
 
 :::
 ::::

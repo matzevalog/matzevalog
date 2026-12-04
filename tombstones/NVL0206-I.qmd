@@ -1,8 +1,11 @@
 ---
 title: "NVL0206"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "ЧЕРНОМОРДИК Гися, дочь Х."
+name-ru: "ЧЕРНОМОРДИК Гися Х."
 name-he: ""
 year-gr: 1971
 year-he: 5731
@@ -93,16 +96,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0206.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -112,7 +114,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**ЧЕРНОМОРДИК Гися, дочь Х.**
+**ЧЕРНОМОРДИК Гися Х.**
 :::
 
 ::: {.name-he-style}
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "...
   -  
 
 - - Координаты
-  - [56.02875764, 29.92264264 "Показать на карте"](https://www.google.com/maps/place/56.02875764, 29.92264264)
+  - [56.02875764, 29.92264264](https://www.google.com/maps/place/56.02875764, 29.92264264 "Показать на карте")
 
 :::
 ::::

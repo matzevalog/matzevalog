@@ -1,6 +1,9 @@
 ---
 title: "NVL0081"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "АРШАНСКАЯ Cофья Наумовна"
 name-he: ""
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0081_0.jpg")
+knitr::include_graphics("../images/NVL0081_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -207,7 +210,7 @@ tibble(`Оригинал` = "Аршанская
   - оливковые ветви
 
 - - Координаты
-  - [56.02875417, 29.92263917 "Показать на карте"](https://www.google.com/maps/place/56.02875417, 29.92263917)
+  - [56.02875417, 29.92263917](https://www.google.com/maps/place/56.02875417, 29.92263917 "Показать на карте")
 
 :::
 ::::

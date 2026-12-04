@@ -1,6 +1,9 @@
 ---
 title: "QBA0398"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "РАФАИЛОВА Хувар, дочь Эвьятара"
 name-he: "כובאר בת אביתר"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0398
+[NA](../cemeteries/QBA.html) > QBA0398
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0398.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +220,7 @@ tibble(`Оригинал` = "פה נטמנה אשה
   - треугольное завершение с волютами и растительными мотивами, ниже звезда Давида
 
 - - Координаты
-  - [41.37076506, 48.50761287 "Показать на карте"](https://www.google.com/maps/place/41.37076506, 48.50761287)
+  - [41.37076506, 48.50761287](https://www.google.com/maps/place/41.37076506, 48.50761287 "Показать на карте")
 
 :::
 ::::

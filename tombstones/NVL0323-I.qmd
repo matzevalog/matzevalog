@@ -1,6 +1,9 @@
 ---
 title: "NVL0323"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПЕРЛОВ Кадус Анкелевич"
 name-he: ""
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0323_0.jpg")
+knitr::include_graphics("../images/NVL0323_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -205,7 +208,7 @@ tibble(`Оригинал` = "Перлов
   -  
 
 - - Координаты
-  - [56.02876089, 29.92264589 "Показать на карте"](https://www.google.com/maps/place/56.02876089, 29.92264589)
+  - [56.02876089, 29.92264589](https://www.google.com/maps/place/56.02876089, 29.92264589 "Показать на карте")
 
 :::
 ::::

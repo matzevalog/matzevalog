@@ -1,6 +1,9 @@
 ---
 title: "QBA0569"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "МИШИЕВ Цион, сын Аарона (Сион Агарунович)"
 name-he: "ציון בן אהרן"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0569
+[NA](../cemeteries/QBA.html) > QBA0569
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0569_0.JPG")
 knitr::include_graphics("../images/QBA0569_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פ נ
   - архитектурное завершение с волютами и коньком; орнаментальный пояс с растительными элементами; фотопортрет в керамическом медальоне; звезда Давида над текстом
 
 - - Координаты
-  - [41.37109773, 48.50800466 "Показать на карте"](https://www.google.com/maps/place/41.37109773, 48.50800466)
+  - [41.37109773, 48.50800466](https://www.google.com/maps/place/41.37109773, 48.50800466 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0194"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "БЕНЬЯМИНОВА Мирьям, дочь Ашера (Мирям Ашировна)"
 name-he: "מירים בת אשר"
@@ -88,7 +91,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0194
+[NA](../cemeteries/QBA.html) > QBA0194
 :::
 
 ```{r}
@@ -99,7 +102,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -114,7 +116,7 @@ knitr::include_graphics("../images/QBA0194_5.JPG")
 knitr::include_graphics("../images/QBA0194_6.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -305,7 +307,7 @@ _RV_
   - навершие со звездой Давида, фотопортреты на темных вставках с двух сторон, размещенные в порталах, образованных фрагментами витых полуколонн и полуциркульным сводом, края плиты украшены полосой орнамента с листьями
 
 - - Координаты
-  - [41.36983747, 48.50680466 "Показать на карте"](https://www.google.com/maps/place/41.36983747, 48.50680466)
+  - [41.36983747, 48.50680466](https://www.google.com/maps/place/41.36983747, 48.50680466 "Показать на карте")
 
 :::
 ::::

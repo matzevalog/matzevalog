@@ -1,6 +1,9 @@
 ---
 title: "QBA0323"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Эстер, дочь Амирджо"
 name-he: "אסתר בת אמירגו"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0323
+[NA](../cemeteries/QBA.html) > QBA0323
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0323_1.JPG")
 knitr::include_graphics("../images/QBA0323_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +220,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - полукруглое завершение; наверху звезда Давида с двумя примыкающими ветвями по краям; две фигурные ниши для текста
 
 - - Координаты
-  - [41.37079526, 48.50722798 "Показать на карте"](https://www.google.com/maps/place/41.37079526, 48.50722798)
+  - [41.37079526, 48.50722798](https://www.google.com/maps/place/41.37079526, 48.50722798 "Показать на карте")
 
 :::
 ::::

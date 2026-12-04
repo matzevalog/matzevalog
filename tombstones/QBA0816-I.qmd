@@ -1,6 +1,9 @@
 ---
 title: "QBA0816"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЯКУБОВА Михаль, дочь Шмуэля (Михал Шамаиловна)"
 name-he: "מיכל בת שמואל"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0816
+[NA](../cemeteries/QBA.html) > QBA0816
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0816_0.JPG")
 knitr::include_graphics("../images/QBA0816_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +220,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - килевидное завершение со звездой Давида в центре; витые полуколонны; листик в рамке; звезда Давида
 
 - - Координаты
-  - [41.37120435, 48.50893782 "Показать на карте"](https://www.google.com/maps/place/41.37120435, 48.50893782)
+  - [41.37120435, 48.50893782](https://www.google.com/maps/place/41.37120435, 48.50893782 "Показать на карте")
 
 :::
 ::::

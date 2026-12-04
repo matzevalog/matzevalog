@@ -1,6 +1,9 @@
 ---
 title: "QBA0572"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "СОЛОМОНОВА Билха, дочь Симан-Това (Билга Симондуевна)"
 name-he: "בלהה בת סימן טוב"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0572
+[NA](../cemeteries/QBA.html) > QBA0572
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0572_1.JPG")
 knitr::include_graphics("../images/QBA0572_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - архитектурное завершение с бутоном; полукруглые арки на полуколоннах; звезда Давида на табличке; медальон с фотопортретом
 
 - - Координаты
-  - [41.37105772, 48.50800865 "Показать на карте"](https://www.google.com/maps/place/41.37105772, 48.50800865)
+  - [41.37105772, 48.50800865](https://www.google.com/maps/place/41.37105772, 48.50800865 "Показать на карте")
 
 :::
 ::::

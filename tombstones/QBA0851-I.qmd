@@ -1,6 +1,9 @@
 ---
 title: "QBA0851"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИФРАИМОВА Двора, дочь Шумшума (Довро Шумшумовна)"
 name-he: "דברה בת שומשום"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0851
+[NA](../cemeteries/QBA.html) > QBA0851
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0851_2.JPG")
 knitr::include_graphics("../images/QBA0851_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ _B_
   - ваза, фотопортрет, два цветка на плите, один сломан, звезда Давида на стеле
 
 - - Координаты
-  - [41.37135395, 48.50899837 "Показать на карте"](https://www.google.com/maps/place/41.37135395, 48.50899837)
+  - [41.37135395, 48.50899837](https://www.google.com/maps/place/41.37135395, 48.50899837 "Показать на карте")
 
 :::
 ::::

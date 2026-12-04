@@ -1,6 +1,9 @@
 ---
 title: "NVL0114"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ИГДАЛОВ Исаак Самуйлович"
 name-he: ""
@@ -91,16 +94,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0114_0.jpg")
+knitr::include_graphics("../images/NVL0114_1.jpg")
+knitr::include_graphics("../images/NVL0114_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -205,7 +209,7 @@ tibble(`Оригинал` = "Игдалов
   - вечный огонь
 
 - - Координаты
-  - [56.02875508, 29.92264008 "Показать на карте"](https://www.google.com/maps/place/56.02875508, 29.92264008)
+  - [56.02875508, 29.92264008](https://www.google.com/maps/place/56.02875508, 29.92264008 "Показать на карте")
 
 :::
 ::::

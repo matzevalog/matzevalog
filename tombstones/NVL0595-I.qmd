@@ -1,6 +1,9 @@
 ---
 title: "NVL0595"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ДОРФМАН Ида, дочь Моше Давида (Моисеевна)"
 name-he: "דארפמאן אידא בת משה דוד"
@@ -95,16 +98,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0595_0.jpg")
+knitr::include_graphics("../images/NVL0595_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -215,7 +218,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - звезда Давида
 
 - - Координаты
-  - [56.02876847, 29.92265347 "Показать на карте"](https://www.google.com/maps/place/56.02876847, 29.92265347)
+  - [56.02876847, 29.92265347](https://www.google.com/maps/place/56.02876847, 29.92265347 "Показать на карте")
 
 :::
 ::::

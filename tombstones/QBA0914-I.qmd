@@ -1,6 +1,9 @@
 ---
 title: "QBA0914"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "БИНЬЯМИНОВ Гад, сын Ханины (Год Ханиноевич)"
 name-he: "גד בן חנינה"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0914
+[NA](../cemeteries/QBA.html) > QBA0914
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0914_2.JPG")
 knitr::include_graphics("../images/QBA0914_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ _B_
   - портрет и звезда Давида на стеле, две розы на плите, скошенный край стелы
 
 - - Координаты
-  - [41.37133747, 48.5091778 "Показать на карте"](https://www.google.com/maps/place/41.37133747, 48.5091778)
+  - [41.37133747, 48.5091778](https://www.google.com/maps/place/41.37133747, 48.5091778 "Показать на карте")
 
 :::
 ::::

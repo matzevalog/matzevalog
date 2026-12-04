@@ -1,6 +1,9 @@
 ---
 title: "QBA0133"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Элия, сын Леви (Илия)"
 name-he: "אליה בן לוי"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0133
+[NA](../cemeteries/QBA.html) > QBA0133
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0133_2.JPG")
 knitr::include_graphics("../images/QBA0133_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -223,7 +225,7 @@ tibble(`Оригинал` = "פה נקבר
   - навершие стелы в виде книги соединяет этот памятник с соседним 469 памятником. Звезда Давида на мраморной вставке, фотопортрет на медальоне.
 
 - - Координаты
-  - [41.37088617, 48.50607698 "Показать на карте"](https://www.google.com/maps/place/41.37088617, 48.50607698)
+  - [41.37088617, 48.50607698](https://www.google.com/maps/place/41.37088617, 48.50607698 "Показать на карте")
 
 :::
 ::::

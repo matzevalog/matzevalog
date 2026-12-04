@@ -1,6 +1,9 @@
 ---
 title: "QBA0642"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АВШАЛУМОВ Барух, сын Сасона (Борис Сасунович)"
 name-he: "ברוך בן ששון"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0642
+[NA](../cemeteries/QBA.html) > QBA0642
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0642_1.JPG")
 knitr::include_graphics("../images/QBA0642_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פ״נ״
   - фигурное завершение с волютами и растительным мотивом, конек, цветок-звезда Давида, звезда Давида в нише, венок со звездой Давида, витые полуколонны, цветочный орнамент в нише, звезда Давида на табличке и фотопортрет
 
 - - Координаты
-  - [41.37106144, 48.50829365 "Показать на карте"](https://www.google.com/maps/place/41.37106144, 48.50829365)
+  - [41.37106144, 48.50829365](https://www.google.com/maps/place/41.37106144, 48.50829365 "Показать на карте")
 
 :::
 ::::

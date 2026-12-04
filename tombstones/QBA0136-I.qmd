@@ -1,6 +1,9 @@
 ---
 title: "QBA0136"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Гад, сын Рафаэля (Год)"
 name-he: "גד בן רפאל"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0136
+[NA](../cemeteries/QBA.html) > QBA0136
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0136_0.JPG")
 knitr::include_graphics("../images/QBA0136_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פה נטמן
   - звезда Давида на текстовой вставке, медальон с портретом
 
 - - Координаты
-  - [41.37080467, 48.50620606 "Показать на карте"](https://www.google.com/maps/place/41.37080467, 48.50620606)
+  - [41.37080467, 48.50620606](https://www.google.com/maps/place/41.37080467, 48.50620606 "Показать на карте")
 
 :::
 ::::

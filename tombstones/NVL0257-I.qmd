@@ -1,6 +1,9 @@
 ---
 title: "NVL0257"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "КРЕСЛАВСКАЯ Хана Иосилевна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0257_0.jpg")
+knitr::include_graphics("../images/NVL0257_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -206,7 +209,7 @@ tibble(`Оригинал` = "Креславская
   - оливковая ветвь
 
 - - Координаты
-  - [56.02875906, 29.92264406 "Показать на карте"](https://www.google.com/maps/place/56.02875906, 29.92264406)
+  - [56.02875906, 29.92264406](https://www.google.com/maps/place/56.02875906, 29.92264406 "Показать на карте")
 
 :::
 ::::

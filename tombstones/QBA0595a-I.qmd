@@ -1,6 +1,9 @@
 ---
 title: "QBA0595a"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИСАКОВ Талхум, сын Ханании (Талхум Хананьяевич)"
 name-he: "תלחום בן חנניה"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0595a
+[NA](../cemeteries/QBA.html) > QBA0595a
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0595a_1.JPG")
 knitr::include_graphics("../images/QBA0595a_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -232,7 +234,7 @@ _RV_
   - звезда Давида, фотопортрет с лицевой и оборотной стороны
 
 - - Координаты
-  - [41.37106534, 48.50809941 "Показать на карте"](https://www.google.com/maps/place/41.37106534, 48.50809941)
+  - [41.37106534, 48.50809941](https://www.google.com/maps/place/41.37106534, 48.50809941 "Показать на карте")
 
 :::
 ::::

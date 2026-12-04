@@ -1,6 +1,9 @@
 ---
 title: "NVL0059"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "КОНИКОВА Рива Хаимовна"
 name-he: ""
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0059_0.jpg")
+knitr::include_graphics("../images/NVL0059_1.jpg")
+knitr::include_graphics("../images/NVL0059_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -226,7 +230,7 @@ tibble(`Оригинал` = "лицевая сторона
   - фото; оливковая ветвь
 
 - - Координаты
-  - [56.02875361, 29.92263861 "Показать на карте"](https://www.google.com/maps/place/56.02875361, 29.92263861)
+  - [56.02875361, 29.92263861](https://www.google.com/maps/place/56.02875361, 29.92263861 "Показать на карте")
 
 :::
 ::::

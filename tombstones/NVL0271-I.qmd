@@ -1,6 +1,9 @@
 ---
 title: "NVL0271"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ВИГДЕРХОЙЗ Хая Мейне, дочь Дов-Бера Лейба"
 name-he: "וויגדערהויז חייה מיינע בת דוב בער ליב"
@@ -91,16 +94,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0271.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -136,9 +138,9 @@ knitr::include_graphics("../images/No_photo.png")
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
-30.ti.- 
+-- 
 
-[--]{style="color: #929292"}
+[30.Ti.-]{style="color: #929292"}
 :::
 
 ::::
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "פ״נ
   -  
 
 - - Координаты
-  - [56.02875944, 29.92264444 "Показать на карте"](https://www.google.com/maps/place/56.02875944, 29.92264444)
+  - [56.02875944, 29.92264444](https://www.google.com/maps/place/56.02875944, 29.92264444 "Показать на карте")
 
 :::
 ::::

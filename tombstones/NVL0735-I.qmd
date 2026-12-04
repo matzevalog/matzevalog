@@ -1,6 +1,9 @@
 ---
 title: "NVL0735"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ОСИПОВА Ася Хаимовна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0735_0.jpg")
+knitr::include_graphics("../images/NVL0735_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -206,7 +209,7 @@ tibble(`Оригинал` = "Осипова
   - фотография
 
 - - Координаты
-  - [56.02877236, 29.92265736 "Показать на карте"](https://www.google.com/maps/place/56.02877236, 29.92265736)
+  - [56.02877236, 29.92265736](https://www.google.com/maps/place/56.02877236, 29.92265736 "Показать на карте")
 
 :::
 ::::

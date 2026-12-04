@@ -1,6 +1,9 @@
 ---
 title: "QBA0206"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИСАКОВ Хаим-Моше, сын Йосефа (Хаим-Миши Юсуфович)"
 name-he: "חיים משה בן יוסף"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0206
+[NA](../cemeteries/QBA.html) > QBA0206
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0206_1.JPG")
 knitr::include_graphics("../images/QBA0206_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -227,7 +229,7 @@ tibble(`Оригинал` = "פ֗ נ֗
   - треугольное завершение с силуэтами волют, портрет на медальоне, звезда Давида на вставке
 
 - - Координаты
-  - [41.37032068, 48.50680919 "Показать на карте"](https://www.google.com/maps/place/41.37032068, 48.50680919)
+  - [41.37032068, 48.50680919](https://www.google.com/maps/place/41.37032068, 48.50680919 "Показать на карте")
 
 :::
 ::::

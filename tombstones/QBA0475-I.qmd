@@ -1,6 +1,9 @@
 ---
 title: "QBA0475"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АБРАМОВА Шунамит, дочь Хануки (Ханукаевна)"
 name-he: "שונמית בת חנוכה"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0475
+[NA](../cemeteries/QBA.html) > QBA0475
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0475_0.JPG")
 knitr::include_graphics("../images/QBA0475_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +220,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - архитектурное завершение с волютами и растительным элементом, пояс с пальметками, звезда Давида на текстовой вставке.
 
 - - Координаты
-  - [41.37076283, 48.50781619 "Показать на карте"](https://www.google.com/maps/place/41.37076283, 48.50781619)
+  - [41.37076283, 48.50781619](https://www.google.com/maps/place/41.37076283, 48.50781619 "Показать на карте")
 
 :::
 ::::

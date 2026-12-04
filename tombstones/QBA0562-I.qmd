@@ -1,6 +1,9 @@
 ---
 title: "QBA0562"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "МИШИЕВЫ Йалта, дочь Рахамима (Яльта Рахамимовна)"
 name-he: "ילתא בת רחמים"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0562
+[NA](../cemeteries/QBA.html) > QBA0562
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0562_2.JPG")
 knitr::include_graphics("../images/QBA0562_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ tibble(`Оригинал` = "פנ
   - архитектурное завершение с бутоном; три орнаментальных пояса;  гирлянда из лент и цветка; два цветка по обеим сторонам от таблички с текстом; рамы с вогнутыми углами по обеим сторонам стелы; звезда Давида на текстовой вставке и портрет
 
 - - Координаты
-  - [41.37106223, 48.50795032 "Показать на карте"](https://www.google.com/maps/place/41.37106223, 48.50795032)
+  - [41.37106223, 48.50795032](https://www.google.com/maps/place/41.37106223, 48.50795032 "Показать на карте")
 
 :::
 ::::

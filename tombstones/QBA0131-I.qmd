@@ -1,6 +1,9 @@
 ---
 title: "QBA0131"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИСААКОВА Сара, дочь Яковлевны"
 name-he: ""
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0131
+[NA](../cemeteries/QBA.html) > QBA0131
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0131_1.JPG")
 knitr::include_graphics("../images/QBA0131_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -210,7 +212,7 @@ tibble(`Оригинал` = "Исакова
   - архитектурное навершие со звездой Давида. Стрельчатые арки на витых полуколоннах. Две звезды Давида на мраморной вставке с текстом.
 
 - - Координаты
-  - [41.36971042, 48.50665081 "Показать на карте"](https://www.google.com/maps/place/41.36971042, 48.50665081)
+  - [41.36971042, 48.50665081](https://www.google.com/maps/place/41.36971042, 48.50665081 "Показать на карте")
 
 :::
 ::::

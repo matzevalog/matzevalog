@@ -1,8 +1,11 @@
 ---
 title: "NVL0370"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "ЛЕХТШАНГОФ (ЛИСТМАНГОФ) Йекутиэль, сын Ицхака Авраама (К.)"
+name-ru: "ЛЕХТШАНГОФ (ЛИСТМАНГОФ) Йекутиэль, сын Ицхака Авраама (К. А.)"
 name-he: "לעחטשאנגוף יקותיאל בן יצחק אברהם"
 year-gr: 1938
 year-he: 5698
@@ -92,16 +95,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0370.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,7 +113,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**ЛЕХТШАНГОФ (ЛИСТМАНГОФ) Йекутиэль, сын Ицхака Авраама (К.)**
+**ЛЕХТШАНГОФ (ЛИСТМАНГОФ) Йекутиэль, сын Ицхака Авраама (К. А.)**
 :::
 
 ::: {.name-he-style}
@@ -212,7 +214,7 @@ tibble(`Оригинал` = "פˇנ
   -  
 
 - - Координаты
-  - [56.02876219, 29.92264719 "Показать на карте"](https://www.google.com/maps/place/56.02876219, 29.92264719)
+  - [56.02876219, 29.92264719](https://www.google.com/maps/place/56.02876219, 29.92264719 "Показать на карте")
 
 :::
 ::::

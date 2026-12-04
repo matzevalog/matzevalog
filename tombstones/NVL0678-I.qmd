@@ -1,6 +1,9 @@
 ---
 title: "NVL0678"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПЕРЛИН Ноах, сын Йосефа (Наум Иосифович)"
 name-he: "פערלין נח בן יוסף"
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0678_0.jpg")
+knitr::include_graphics("../images/NVL0678_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -211,7 +214,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.02877081, 29.92265581 "Показать на карте"](https://www.google.com/maps/place/56.02877081, 29.92265581)
+  - [56.02877081, 29.92265581](https://www.google.com/maps/place/56.02877081, 29.92265581 "Показать на карте")
 
 :::
 ::::

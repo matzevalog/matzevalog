@@ -1,6 +1,9 @@
 ---
 title: "NVL0304"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "Липман, сын Меира Давида"
 name-he: "ליפמאן בן מאיר דוד"
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0304_0.jpg")
+knitr::include_graphics("../images/NVL0304_1.jpg")
+knitr::include_graphics("../images/NVL0304_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -216,7 +220,7 @@ tibble(`Оригинал` = "פ״נ
   -  
 
 - - Координаты
-  - [56.02876036, 29.92264536 "Показать на карте"](https://www.google.com/maps/place/56.02876036, 29.92264536)
+  - [56.02876036, 29.92264536](https://www.google.com/maps/place/56.02876036, 29.92264536 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA1061"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Боаз, сын Элиэзера"
 name-he: "בעז בן אליעזר"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1061
+[NA](../cemeteries/QBA.html) > QBA1061
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA1061_3.JPG")
 knitr::include_graphics("../images/QBA1061_4.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ tibble(`Оригинал` = "עדה המצבה
   - звезда Давида в окружении цветов, две фигурные ниши для текста, растительный орнамент
 
 - - Координаты
-  - [41.37044285, 48.50882262 "Показать на карте"](https://www.google.com/maps/place/41.37044285, 48.50882262)
+  - [41.37044285, 48.50882262](https://www.google.com/maps/place/41.37044285, 48.50882262 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0680"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШАУЛОВ Ицхак, сын Акивы (Исак Агиваевич)"
 name-he: "יצחק בן עקיבא"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0680
+[NA](../cemeteries/QBA.html) > QBA0680
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0680_3.JPG")
 knitr::include_graphics("../images/QBA0680_4.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -224,7 +226,7 @@ tibble(`Оригинал` = "פ״נ״
   - архитектурное навершие со звездой Давида в венке. орнаментальный пояс с растительным и геометрическим мотивами, палтметки; по бокам стелы орнаментальные цветв , над вставкой - гирлянда из лент, листьев с цветком; звезда Давида на вставке у основания гирлянды из лент и листьев
 
 - - Координаты
-  - [41.37109873, 48.50846885 "Показать на карте"](https://www.google.com/maps/place/41.37109873, 48.50846885)
+  - [41.37109873, 48.50846885](https://www.google.com/maps/place/41.37109873, 48.50846885 "Показать на карте")
 
 :::
 ::::

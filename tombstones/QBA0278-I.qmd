@@ -1,6 +1,9 @@
 ---
 title: "QBA0278"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Йехонатан, сын Захарьи"
 name-he: "יהונתן בן זכריה"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0278
+[NA](../cemeteries/QBA.html) > QBA0278
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0278_1.JPG")
 knitr::include_graphics("../images/QBA0278_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ _RV_
   - лицевая сторона: три фигурные ниши для текста в форме порталов с полуколоннами. полукруглое навершие со звездой Давида с исходящими из нее ветвями в верхней части, образующими полукруг. звезда Давида и медальоны между нишами. полукруглое написание текста. звезда Давида в нижней нише. оборотная сторона: звезда Давида в верхней части, гравировка текста полукругом
 
 - - Координаты
-  - [41.37073808, 48.50686036 "Показать на карте"](https://www.google.com/maps/place/41.37073808, 48.50686036)
+  - [41.37073808, 48.50686036](https://www.google.com/maps/place/41.37073808, 48.50686036 "Показать на карте")
 
 :::
 ::::

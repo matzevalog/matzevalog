@@ -1,6 +1,9 @@
 ---
 title: "QBA0925"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "БЕНЬЯМИНОВ Шимон, сын Симантова (Симон Симандуевич)"
 name-he: "שמעון בן סינמטוב"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0925
+[NA](../cemeteries/QBA.html) > QBA0925
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0925_2.JPG")
 knitr::include_graphics("../images/QBA0925_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -266,7 +268,7 @@ tibble(`Оригинал` = "פ״ נ״
   - навершие со звездой Давида, полукруглая арка на витых полуколоннах, два портрета и звезда Давида на темной вставке
 
 - - Координаты
-  - [41.37133152, 48.50925147 "Показать на карте"](https://www.google.com/maps/place/41.37133152, 48.50925147)
+  - [41.37133152, 48.50925147](https://www.google.com/maps/place/41.37133152, 48.50925147 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0932"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШАБАТАЕВ Менаше Цион, сын Хаима (Хаимович)"
 name-he: "מנשה ציון בן חיים"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0932
+[NA](../cemeteries/QBA.html) > QBA0932
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0932_1.JPG")
 knitr::include_graphics("../images/QBA0932_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - архитектурное завершение с двумя волютами, конёк, фотопортреты в медальонах, витые полуколонны, звезда Давида на табличке
 
 - - Координаты
-  - [41.37128469, 48.5092848 "Показать на карте"](https://www.google.com/maps/place/41.37128469, 48.5092848)
+  - [41.37128469, 48.5092848](https://www.google.com/maps/place/41.37128469, 48.5092848 "Показать на карте")
 
 :::
 ::::

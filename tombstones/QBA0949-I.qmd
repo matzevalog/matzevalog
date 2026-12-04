@@ -1,6 +1,9 @@
 ---
 title: "QBA0949"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ДАВИДОВА Хая, дочь Элиэзера (Хая Илизировна)"
 name-he: "חיה בת אליעזר"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0949
+[NA](../cemeteries/QBA.html) > QBA0949
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0949_2.JPG")
 knitr::include_graphics("../images/QBA0949_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -223,7 +225,7 @@ _B_
   - портрет и звезда Давида на стеле, менора на оборотной стороне стелы
 
 - - Координаты
-  - [41.37124517, 48.50941088 "Показать на карте"](https://www.google.com/maps/place/41.37124517, 48.50941088)
+  - [41.37124517, 48.50941088](https://www.google.com/maps/place/41.37124517, 48.50941088 "Показать на карте")
 
 :::
 ::::

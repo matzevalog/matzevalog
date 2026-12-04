@@ -1,6 +1,9 @@
 ---
 title: "QBA0528"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИСАКОВА Хадасса, дочь Элиэзера (Адасо Илазаровна)"
 name-he: "הדסא בת אלעזר"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0528
+[NA](../cemeteries/QBA.html) > QBA0528
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0528_0.JPG")
 knitr::include_graphics("../images/QBA0528_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -216,7 +218,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - звезда Давида на вставке
 
 - - Координаты
-  - [41.37097655, 48.50784038 "Показать на карте"](https://www.google.com/maps/place/41.37097655, 48.50784038)
+  - [41.37097655, 48.50784038](https://www.google.com/maps/place/41.37097655, 48.50784038 "Показать на карте")
 
 :::
 ::::

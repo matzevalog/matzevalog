@@ -1,6 +1,9 @@
 ---
 title: "QBA0231"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Мирьям, дочь Абая"
 name-he: "מרים בת אביי"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0231
+[NA](../cemeteries/QBA.html) > QBA0231
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0231_0.JPG")
 knitr::include_graphics("../images/QBA0231_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -211,7 +213,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - звезда Давида на вставке с золотыми буквами, на плите в углу круглое углубление
 
 - - Координаты
-  - [41.3698474, 48.50694115 "Показать на карте"](https://www.google.com/maps/place/41.3698474, 48.50694115)
+  - [41.3698474, 48.50694115](https://www.google.com/maps/place/41.3698474, 48.50694115 "Показать на карте")
 
 :::
 ::::

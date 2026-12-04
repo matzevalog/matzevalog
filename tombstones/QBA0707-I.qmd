@@ -1,6 +1,9 @@
 ---
 title: "QBA0707"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЕЛИЗАРОВ Нафтали, сын Йосефа (Нофтоли Юсифович)"
 name-he: "נפתלי בן יוסף"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0707
+[NA](../cemeteries/QBA.html) > QBA0707
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0707_1.JPG")
 knitr::include_graphics("../images/QBA0707_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -216,7 +218,7 @@ I.III.1950 - 1988.I.II") |>
   - архитектурное навершие с бутоном, полукруглая арка на витых полуколоннах, звезда Давида на вставке с портретом на стеле, рядом ваза из светлого камня
 
 - - Координаты
-  - [41.37119738, 48.50861935 "Показать на карте"](https://www.google.com/maps/place/41.37119738, 48.50861935)
+  - [41.37119738, 48.50861935](https://www.google.com/maps/place/41.37119738, 48.50861935 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0839"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Танхум, сын Йосефа (Толик)"
 name-he: "תנחום בן יוסף"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0839
+[NA](../cemeteries/QBA.html) > QBA0839
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0839_1.JPG")
 knitr::include_graphics("../images/QBA0839_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -274,7 +276,7 @@ _RV_
   - две розы на плите, портрет в полный рост на лицевой стороне, на обратной пейзаж с крутым берегом моря и одиноким деревом, птицы, звезда Давида
 
 - - Координаты
-  - [41.37126057, 48.50897176 "Показать на карте"](https://www.google.com/maps/place/41.37126057, 48.50897176)
+  - [41.37126057, 48.50897176](https://www.google.com/maps/place/41.37126057, 48.50897176 "Показать на карте")
 
 :::
 ::::

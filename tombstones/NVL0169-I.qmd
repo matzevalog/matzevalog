@@ -1,6 +1,9 @@
 ---
 title: "NVL0169"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "МИНИН Матвей Евелевич"
 name-he: ""
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0169_0.jpg")
+knitr::include_graphics("../images/NVL0169_1.jpg")
+knitr::include_graphics("../images/NVL0169_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -206,7 +210,7 @@ tibble(`Оригинал` = "1912 12/VI - 7/IX 1984
   - пятиконечная красная звезда на табличке
 
 - - Координаты
-  - [56.02875661, 29.92264161 "Показать на карте"](https://www.google.com/maps/place/56.02875661, 29.92264161)
+  - [56.02875661, 29.92264161](https://www.google.com/maps/place/56.02875661, 29.92264161 "Показать на карте")
 
 :::
 ::::

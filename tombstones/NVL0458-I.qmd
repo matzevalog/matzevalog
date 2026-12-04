@@ -1,9 +1,12 @@
 ---
 title: "NVL0458"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "РОЗИНКИНА Хана; Авраам Аба Розинкин"
-name-he: "ריזינקין חנה; אברהם אבא ריזינקין"
+name-ru: "РОЗИНКИНА Хана"
+name-he: "ריזינקין חנה"
 year-gr: 1934
 year-he: 5695
 categories:
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0458_0.jpg")
+knitr::include_graphics("../images/NVL0458_1.jpg")
+knitr::include_graphics("../images/NVL0458_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,11 +115,11 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**РОЗИНКИНА Хана; Авраам Аба Розинкин**
+**РОЗИНКИНА Хана**
 :::
 
 ::: {.name-he-style}
-ריזינקין חנה; אברהם אבא ריזינקין
+ריזינקין חנה
 :::
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
@@ -212,7 +216,7 @@ tibble(`Оригинал` = "פ״נ
   -  
 
 - - Координаты
-  - [56.02876464, 29.92264964 "Показать на карте"](https://www.google.com/maps/place/56.02876464, 29.92264964)
+  - [56.02876464, 29.92264964](https://www.google.com/maps/place/56.02876464, 29.92264964 "Показать на карте")
 
 :::
 ::::

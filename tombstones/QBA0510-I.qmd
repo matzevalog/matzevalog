@@ -1,6 +1,9 @@
 ---
 title: "QBA0510"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АГАРУНОВ Абром, сын Иякова"
 name-he: "אברהם בן יעקב"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0510
+[NA](../cemeteries/QBA.html) > QBA0510
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0510_2.JPG")
 knitr::include_graphics("../images/QBA0510_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -223,7 +225,7 @@ tibble(`Оригинал` = "פנ״ איש נאמן
   - фигурное завершение; два керамических медальона с фотопортретами: верхний с мужчиной и ребенком, нижний с двумя мужчинами; мраморная табличка: текст эпитафии в фигурной раме, в верхней части звезда Давида
 
 - - Координаты
-  - [41.37071541, 48.50794494 "Показать на карте"](https://www.google.com/maps/place/41.37071541, 48.50794494)
+  - [41.37071541, 48.50794494](https://www.google.com/maps/place/41.37071541, 48.50794494 "Показать на карте")
 
 :::
 ::::

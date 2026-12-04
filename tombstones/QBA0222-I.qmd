@@ -1,6 +1,9 @@
 ---
 title: "QBA0222"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АБРАМОВ Йехуда, сын Йосефа (Евдо Юсуфович)"
 name-he: "יהודה בן יוסף"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0222
+[NA](../cemeteries/QBA.html) > QBA0222
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0222_2.JPG")
 knitr::include_graphics("../images/QBA0222_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -240,7 +242,7 @@ _B_
 архитектурное навершие с волютами и растительными мотивами, портрет на медальоне, звезда Давида на вставке
 
 - - Координаты
-  - [41.37007653, 48.50686327 "Показать на карте"](https://www.google.com/maps/place/41.37007653, 48.50686327)
+  - [41.37007653, 48.50686327](https://www.google.com/maps/place/41.37007653, 48.50686327 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "NVL0611"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "КУБЛАНОВ Арон Керпелевич"
 name-he: ""
@@ -93,16 +96,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0611_0.jpg")
+knitr::include_graphics("../images/NVL0611_1.jpg")
+knitr::include_graphics("../images/NVL0611_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -211,7 +215,7 @@ tibble(`Оригинал` = "פנ
   - звезда Давида
 
 - - Координаты
-  - [56.02876892, 29.92265392 "Показать на карте"](https://www.google.com/maps/place/56.02876892, 29.92265392)
+  - [56.02876892, 29.92265392](https://www.google.com/maps/place/56.02876892, 29.92265392 "Показать на карте")
 
 :::
 ::::

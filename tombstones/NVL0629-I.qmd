@@ -1,6 +1,9 @@
 ---
 title: "NVL0629"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "СИНДАЛОВСКИЙ Элиэзер Элияху, сын Шнеура Залмана"
 name-he: "אליעזר אלייהו בן שניאור זלמן"
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0629_0.jpg")
+knitr::include_graphics("../images/NVL0629_1.jpg")
+knitr::include_graphics("../images/NVL0629_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -210,7 +214,7 @@ tibble(`Оригинал` = "[אליעזר/אלייהו]
   -  
 
 - - Координаты
-  - [56.02876944, 29.92265444 "Показать на карте"](https://www.google.com/maps/place/56.02876944, 29.92265444)
+  - [56.02876944, 29.92265444](https://www.google.com/maps/place/56.02876944, 29.92265444 "Показать на карте")
 
 :::
 ::::

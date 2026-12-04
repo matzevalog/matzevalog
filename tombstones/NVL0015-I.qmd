@@ -1,6 +1,9 @@
 ---
 title: "NVL0015"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЭЙДЕЛЬМАН Гита Абрамовна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0015_0.jpg")
+knitr::include_graphics("../images/NVL0015_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -204,7 +207,7 @@ tibble(`Оригинал` = "ЭЙДЕЛЬМАН
   - звезда Давида
 
 - - Координаты
-  - [56.02875239, 29.92263739 "Показать на карте"](https://www.google.com/maps/place/56.02875239, 29.92263739)
+  - [56.02875239, 29.92263739](https://www.google.com/maps/place/56.02875239, 29.92263739 "Показать на карте")
 
 :::
 ::::

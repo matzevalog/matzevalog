@@ -1,6 +1,9 @@
 ---
 title: "NVL0212"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "РАХМАН Эйдле, дочь Моше (Эдя Моисеевна)"
 name-he: "ראכמאן איידלע בת משה החיים"
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0212_0.jpg")
+knitr::include_graphics("../images/NVL0212_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +217,7 @@ tibble(`Оригинал` = "פˇנ
   -  
 
 - - Координаты
-  - [56.02875781, 29.92264281 "Показать на карте"](https://www.google.com/maps/place/56.02875781, 29.92264281)
+  - [56.02875781, 29.92264281](https://www.google.com/maps/place/56.02875781, 29.92264281 "Показать на карте")
 
 :::
 ::::

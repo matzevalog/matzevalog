@@ -1,6 +1,9 @@
 ---
 title: "QBA0006"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЮШВАЕВА Нори, дочь Хаима (Х.)"
 name-he: "נרי בת חיים"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0006
+[NA](../cemeteries/QBA.html) > QBA0006
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0006.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "פנ
   - полукруглое навершие, в центре звезда Давида в круге
 
 - - Координаты
-  - [41.37034695, 48.50605009 "Показать на карте"](https://www.google.com/maps/place/41.37034695, 48.50605009)
+  - [41.37034695, 48.50605009](https://www.google.com/maps/place/41.37034695, 48.50605009 "Показать на карте")
 
 :::
 ::::

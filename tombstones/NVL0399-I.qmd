@@ -1,6 +1,9 @@
 ---
 title: "NVL0399"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЗЕЛИКСОН Моше, сын Залмана Зелика (Моисей Соломонович)"
 name-he: "משה בן זלמן זעליק"
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0399_0.jpg")
+knitr::include_graphics("../images/NVL0399_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +224,7 @@ tibble(`Оригинал` = "פ׳נ
   - круг вокруг букв פנ
 
 - - Координаты
-  - [56.028763, 29.922648 "Показать на карте"](https://www.google.com/maps/place/56.028763, 29.922648)
+  - [56.028763, 29.922648](https://www.google.com/maps/place/56.028763, 29.922648 "Показать на карте")
 
 :::
 ::::

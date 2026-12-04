@@ -1,6 +1,9 @@
 ---
 title: "NVL0324"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "СУКЕНИК Авраам Ицхак, сын Хаима (Абрам Хаимович)"
 name-he: "סוקעניק אברהם יצחק בן חיים"
@@ -94,16 +97,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0324_0.jpg")
+knitr::include_graphics("../images/NVL0324_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +217,7 @@ tibble(`Оригинал` = "פּ נ
   - фотография
 
 - - Координаты
-  - [56.02876092, 29.92264592 "Показать на карте"](https://www.google.com/maps/place/56.02876092, 29.92264592)
+  - [56.02876092, 29.92264592](https://www.google.com/maps/place/56.02876092, 29.92264592 "Показать на карте")
 
 :::
 ::::

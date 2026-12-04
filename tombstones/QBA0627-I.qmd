@@ -1,6 +1,9 @@
 ---
 title: "QBA0627"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ПИНХАСОВА Сара, дочь Бенциона (Сара Бинсионовна)"
 name-he: "שרה בת בנציון"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0627
+[NA](../cemeteries/QBA.html) > QBA0627
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0627_1.JPG")
 knitr::include_graphics("../images/QBA0627_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ _B_
   - звезда Давида и портрет на стеле, две гвоздики на плите
 
 - - Координаты
-  - [41.3711592, 48.50819848 "Показать на карте"](https://www.google.com/maps/place/41.3711592, 48.50819848)
+  - [41.3711592, 48.50819848](https://www.google.com/maps/place/41.3711592, 48.50819848 "Показать на карте")
 
 :::
 ::::

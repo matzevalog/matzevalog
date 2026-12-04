@@ -1,6 +1,9 @@
 ---
 title: "QBA0626"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШУМУНОВ Авнер, сын Симана (Авнил Семенович)"
 name-he: "אבנר בן סימן"
@@ -86,7 +89,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0626
+[NA](../cemeteries/QBA.html) > QBA0626
 :::
 
 ```{r}
@@ -97,7 +100,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0626_1.JPG")
 knitr::include_graphics("../images/QBA0626_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ tibble(`Оригинал` = "פ״נ״
   - две тумбы с изображением орнамента, навершие со звездой Давида на подставке и геометрическим орнаментом, полукруглая арка с витыми полуколоннами, звезда Давида и портрет на вставке для текста, в центре и по краям плиты растительный орнамент
 
 - - Координаты
-  - [41.37119687, 48.50820213 "Показать на карте"](https://www.google.com/maps/place/41.37119687, 48.50820213)
+  - [41.37119687, 48.50820213](https://www.google.com/maps/place/41.37119687, 48.50820213 "Показать на карте")
 
 :::
 ::::

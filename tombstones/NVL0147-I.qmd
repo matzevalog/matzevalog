@@ -1,6 +1,9 @@
 ---
 title: "NVL0147"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЧЕРТКОВА Хая Менделевна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0147_0.jpg")
+knitr::include_graphics("../images/NVL0147_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -154,7 +157,7 @@ knitr::include_graphics("../images/No_photo.png")
 tibble(`Оригинал` = "Черткова
 Хая Менделевна
 20.04.1924 - 21.09.2010",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 ") |>
   mutate(`Оригинал` = str_split(`Оригинал`, "
@@ -204,7 +207,7 @@ tibble(`Оригинал` = "Черткова
   - изображение двух гвоздик
 
 - - Координаты
-  - [56.028756, 29.922641 "Показать на карте"](https://www.google.com/maps/place/56.028756, 29.922641)
+  - [56.028756, 29.922641](https://www.google.com/maps/place/56.028756, 29.922641 "Показать на карте")
 
 :::
 ::::

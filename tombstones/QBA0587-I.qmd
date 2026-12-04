@@ -1,6 +1,9 @@
 ---
 title: "QBA0587"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АЗАРИЯЕВА Яфа, дочь Рахамима (Яфо Рахамимовна)"
 name-he: "יפה בת רחמים"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0587
+[NA](../cemeteries/QBA.html) > QBA0587
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0587_0.JPG")
 knitr::include_graphics("../images/QBA0587_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -223,7 +225,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - фигурное завершение с волютами и растительными мотивами, конек, фотопортрет на медальоне, медальон с фото, звезда Давида на вставке, витые полуколонны
 
 - - Координаты
-  - [41.37104375, 48.5080511 "Показать на карте"](https://www.google.com/maps/place/41.37104375, 48.5080511)
+  - [41.37104375, 48.5080511](https://www.google.com/maps/place/41.37104375, 48.5080511 "Показать на карте")
 
 :::
 ::::

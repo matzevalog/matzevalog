@@ -1,6 +1,9 @@
 ---
 title: "NVL0234"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "АВЦИНА Рахель Геля, дочь Гилеля Гильмана"
 name-he: "אבצין רחל געלי בת הלל הילמאן"
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0234_0.jpg")
+knitr::include_graphics("../images/NVL0234_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -211,7 +214,7 @@ tibble(`Оригинал` = "פˇנ
   -  
 
 - - Координаты
-  - [56.02875842, 29.92264342 "Показать на карте"](https://www.google.com/maps/place/56.02875842, 29.92264342)
+  - [56.02875842, 29.92264342](https://www.google.com/maps/place/56.02875842, 29.92264342 "Показать на карте")
 
 :::
 ::::

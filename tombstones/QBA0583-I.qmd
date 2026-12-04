@@ -1,6 +1,9 @@
 ---
 title: "QBA0583"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "СОЛОМОНОВ Раман, сын Даниэля (Роман Данилович)"
 name-he: "רמן בן דניאל"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0583
+[NA](../cemeteries/QBA.html) > QBA0583
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0583_2.JPG")
 knitr::include_graphics("../images/QBA0583_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -229,7 +231,7 @@ _B_
   - портрет на оборотной и на лицевой сторонах, звезда Давида, две розы на плите
 
 - - Координаты
-  - [41.37111665, 48.50805572 "Показать на карте"](https://www.google.com/maps/place/41.37111665, 48.50805572)
+  - [41.37111665, 48.50805572](https://www.google.com/maps/place/41.37111665, 48.50805572 "Показать на карте")
 
 :::
 ::::

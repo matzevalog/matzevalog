@@ -1,6 +1,9 @@
 ---
 title: "QBA0385"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АВШАЛУМОВА Хавва, дочь Авнера (Хава Авниловна)"
 name-he: "חוה בת אבנר"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0385
+[NA](../cemeteries/QBA.html) > QBA0385
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0385_0.JPG")
 knitr::include_graphics("../images/QBA0385_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - архитектурное завершение с волютами и растительными элементами, звезда Давида на вставке, витые полуколонны
 
 - - Координаты
-  - [41.37101355, 48.50745697 "Показать на карте"](https://www.google.com/maps/place/41.37101355, 48.50745697)
+  - [41.37101355, 48.50745697](https://www.google.com/maps/place/41.37101355, 48.50745697 "Показать на карте")
 
 :::
 ::::

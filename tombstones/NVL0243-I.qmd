@@ -1,6 +1,9 @@
 ---
 title: "NVL0243"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БУРАКОВА Гута Рахель, дочь Шнеура Залмана"
 name-he: "בוראקוו גוטע רחל בת שניאור זלמן"
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0243_0.jpg")
+knitr::include_graphics("../images/NVL0243_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +221,7 @@ cкромная женщина
   -  
 
 - - Координаты
-  - [56.02875867, 29.92264367 "Показать на карте"](https://www.google.com/maps/place/56.02875867, 29.92264367)
+  - [56.02875867, 29.92264367](https://www.google.com/maps/place/56.02875867, 29.92264367 "Показать на карте")
 
 :::
 ::::

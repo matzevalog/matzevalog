@@ -1,6 +1,9 @@
 ---
 title: "NVL0527"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "СИМУНИН Вульф Израилевич"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0527_0.jpg")
+knitr::include_graphics("../images/NVL0527_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -154,7 +157,7 @@ knitr::include_graphics("../images/No_photo.png")
 tibble(`Оригинал` = "Симунин
 Вульф Израилевич
 1885-1949",
-       `Перевод` = "см. оригинал
+       `Перевод` = "См. оригинал
 
 ") |>
   mutate(`Оригинал` = str_split(`Оригинал`, "
@@ -204,7 +207,7 @@ tibble(`Оригинал` = "Симунин
   -  
 
 - - Координаты
-  - [56.02876658, 29.92265158 "Показать на карте"](https://www.google.com/maps/place/56.02876658, 29.92265158)
+  - [56.02876658, 29.92265158](https://www.google.com/maps/place/56.02876658, 29.92265158 "Показать на карте")
 
 :::
 ::::

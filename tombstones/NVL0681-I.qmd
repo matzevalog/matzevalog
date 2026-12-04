@@ -1,6 +1,9 @@
 ---
 title: "NVL0681"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "НАУМОВСКИЙ Менахем Мендель, сын Дов-Бера (Беркович)"
 name-he: "נאומאווסקי מנחם מענדל בן דובער"
@@ -92,16 +95,18 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0681_0.jpg")
+knitr::include_graphics("../images/NVL0681_1.jpg")
+knitr::include_graphics("../images/NVL0681_2.jpg")
+knitr::include_graphics("../images/NVL0681_3.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +219,7 @@ tibble(`Оригинал` = "פˇנ
   - звезда Давида
 
 - - Координаты
-  - [56.02877089, 29.92265589 "Показать на карте"](https://www.google.com/maps/place/56.02877089, 29.92265589)
+  - [56.02877089, 29.92265589](https://www.google.com/maps/place/56.02877089, 29.92265589 "Показать на карте")
 
 :::
 ::::

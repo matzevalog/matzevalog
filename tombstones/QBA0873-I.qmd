@@ -1,6 +1,9 @@
 ---
 title: "QBA0873"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АГИВАЕВ Симха, сын Акивы (Симха Агиваевич)"
 name-he: "שמחה בן עקיבה"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0873
+[NA](../cemeteries/QBA.html) > QBA0873
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0873_2.JPG")
 knitr::include_graphics("../images/QBA0873_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -226,7 +228,7 @@ _B_
   - звезда Давида и фотопортрет на лицевой стороне,менора на оборотной стороне,ваза
 
 - - Координаты
-  - [41.37131728, 48.50904912 "Показать на карте"](https://www.google.com/maps/place/41.37131728, 48.50904912)
+  - [41.37131728, 48.50904912](https://www.google.com/maps/place/41.37131728, 48.50904912 "Показать на карте")
 
 :::
 ::::

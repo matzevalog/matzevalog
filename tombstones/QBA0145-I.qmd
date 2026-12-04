@@ -1,6 +1,9 @@
 ---
 title: "QBA0145"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АГАРУНОВА Серах Пурим, дочь Ицхака (Исаковна)"
 name-he: "שרח פורים בת יצחק"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0145
+[NA](../cemeteries/QBA.html) > QBA0145
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0145_3.JPG")
 knitr::include_graphics("../images/QBA0145_4.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -228,7 +230,7 @@ _B_
   - две фигурные ниши для текста, наверху звезда Давида в обрамлении цветочных композиций, два цветочных композиций между нишами, у основания изображения подсвечников
 
 - - Координаты
-  - [41.37030733, 48.50643408 "Показать на карте"](https://www.google.com/maps/place/41.37030733, 48.50643408)
+  - [41.37030733, 48.50643408](https://www.google.com/maps/place/41.37030733, 48.50643408 "Показать на карте")
 
 :::
 ::::

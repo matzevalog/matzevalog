@@ -1,6 +1,9 @@
 ---
 title: "QBA0793"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "САСУНОВА Бильго, дочь Захарьи (Захарьяевна)"
 name-he: "בלהה בת זכריה"
@@ -86,7 +89,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0793
+[NA](../cemeteries/QBA.html) > QBA0793
 :::
 
 ```{r}
@@ -97,7 +100,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0793_0.JPG")
 knitr::include_graphics("../images/QBA0793_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -222,7 +224,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - навершие в форме бутона, портал с полуколоннами, звезда Давида и фотопортрет на вставке
 
 - - Координаты
-  - [41.37124518, 48.50885928 "Показать на карте"](https://www.google.com/maps/place/41.37124518, 48.50885928)
+  - [41.37124518, 48.50885928](https://www.google.com/maps/place/41.37124518, 48.50885928 "Показать на карте")
 
 :::
 ::::

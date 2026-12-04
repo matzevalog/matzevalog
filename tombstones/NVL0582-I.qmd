@@ -1,6 +1,9 @@
 ---
 title: "NVL0582"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "МОРДХИНА Роза Яковлевна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0582_0.jpg")
+knitr::include_graphics("../images/NVL0582_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -210,7 +213,7 @@ tibble(`Оригинал` = "Мордхина
   -  
 
 - - Координаты
-  - [56.02876811, 29.92265311 "Показать на карте"](https://www.google.com/maps/place/56.02876811, 29.92265311)
+  - [56.02876811, 29.92265311](https://www.google.com/maps/place/56.02876811, 29.92265311 "Показать на карте")
 
 :::
 ::::

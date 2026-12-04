@@ -1,6 +1,9 @@
 ---
 title: "QBA0854"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ХАИМОВ Гевель, сын Шмуэля (Ивил Шамаилович)"
 name-he: "הבל בן שמואל"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0854
+[NA](../cemeteries/QBA.html) > QBA0854
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0854_2.JPG")
 knitr::include_graphics("../images/QBA0854_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -240,7 +242,7 @@ _L_
   - архитектурное навершие в виде звезды Давида на подставке, две звезды Давида, орнаментальный пояс ся растительными геометрическими мотивами и пальметками, витые полуколонны, гирлянды из лент и листьев с цветком посередине, рельефное изображение книги, фотопортрет на медальоне, звезда Давида на вставке для текста
 
 - - Координаты
-  - [41.37130374, 48.50900274 "Показать на карте"](https://www.google.com/maps/place/41.37130374, 48.50900274)
+  - [41.37130374, 48.50900274](https://www.google.com/maps/place/41.37130374, 48.50900274 "Показать на карте")
 
 :::
 ::::

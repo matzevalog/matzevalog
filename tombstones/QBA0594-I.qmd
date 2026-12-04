@@ -1,6 +1,9 @@
 ---
 title: "QBA0594"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШУМИНОВ Яаков, сын Михаэля (Яагу Михайлович)"
 name-he: "יעקב בן מיכאל"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0594
+[NA](../cemeteries/QBA.html) > QBA0594
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0594_1.JPG")
 knitr::include_graphics("../images/QBA0594_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -232,7 +234,7 @@ _B_
   - фигурное завершение с волютами и растительным мотивом и коньком, два фотопортрета на медальонах, пояс из розеток, витые полуколонны, звезда Давида на вставке
 
 - - Координаты
-  - [41.37108489, 48.50812666 "Показать на карте"](https://www.google.com/maps/place/41.37108489, 48.50812666)
+  - [41.37108489, 48.50812666](https://www.google.com/maps/place/41.37108489, 48.50812666 "Показать на карте")
 
 :::
 ::::

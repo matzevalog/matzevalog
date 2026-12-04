@@ -1,6 +1,9 @@
 ---
 title: "QBA0060"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЛИВИЕВ Шимон, сын Гилада (Симон Гиладович)"
 name-he: "שמעון בן גלעד"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0060
+[NA](../cemeteries/QBA.html) > QBA0060
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -109,7 +111,7 @@ knitr::include_graphics("../images/QBA0060_4.JPG")
 knitr::include_graphics("../images/QBA0060_5.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -244,7 +246,7 @@ _RS_
   - архитектурное навершие, увенчанное пирамидой из сглаженных конусов, звезда Давида на навершии и на табличке с текстом, цветы в фигурных нишах по бокам, ветви , изображение автомобиля на табличке
 
 - - Координаты
-  - [41.3697783, 48.50633348 "Показать на карте"](https://www.google.com/maps/place/41.3697783, 48.50633348)
+  - [41.3697783, 48.50633348](https://www.google.com/maps/place/41.3697783, 48.50633348 "Показать на карте")
 
 :::
 ::::

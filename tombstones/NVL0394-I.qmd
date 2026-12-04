@@ -1,6 +1,9 @@
 ---
 title: "NVL0394"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БЕЙЛИС Меер Яковлевич"
 name-he: ""
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0394_0.jpg")
+knitr::include_graphics("../images/NVL0394_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -207,7 +210,7 @@ tibble(`Оригинал` = "פנ
   - звезда Давида с буквами פנ внутри
 
 - - Координаты
-  - [56.02876286, 29.92264786 "Показать на карте"](https://www.google.com/maps/place/56.02876286, 29.92264786)
+  - [56.02876286, 29.92264786](https://www.google.com/maps/place/56.02876286, 29.92264786 "Показать на карте")
 
 :::
 ::::

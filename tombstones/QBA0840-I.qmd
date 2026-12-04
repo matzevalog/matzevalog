@@ -1,6 +1,9 @@
 ---
 title: "QBA0840"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "НУРИЛОВА Ципора, дочь Захарьи (Сипро Захаряевна)"
 name-he: "צפרה בת זכריה"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0840
+[NA](../cemeteries/QBA.html) > QBA0840
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0840_1.JPG")
 knitr::include_graphics("../images/QBA0840_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פ״ נ״
   - архитектурное навершие со звездой Давида на подставке с шестиконечной звездой внутри, полукруглая арка с витыми полуколоннами, портрет на медальоне с позолотой и орнаментом, звезда Давида на вставке
 
 - - Координаты
-  - [41.3712482, 48.50897746 "Показать на карте"](https://www.google.com/maps/place/41.3712482, 48.50897746)
+  - [41.3712482, 48.50897746](https://www.google.com/maps/place/41.3712482, 48.50897746 "Показать на карте")
 
 :::
 ::::

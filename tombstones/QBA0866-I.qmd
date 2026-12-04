@@ -1,6 +1,9 @@
 ---
 title: "QBA0866"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИЗРАИЛОВ Йехуда, сын Авраама (Евда Абрамович)"
 name-he: "יהודה בן אברהם"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0866
+[NA](../cemeteries/QBA.html) > QBA0866
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0866_2.JPG")
 knitr::include_graphics("../images/QBA0866_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ _B_
   - фигурное навершие со звездой Давида, стрельчатый портал с полуколоннами, фотопортрет со звездой Давида на вставке
 
 - - Координаты
-  - [41.37112981, 48.50906897 "Показать на карте"](https://www.google.com/maps/place/41.37112981, 48.50906897)
+  - [41.37112981, 48.50906897](https://www.google.com/maps/place/41.37112981, 48.50906897 "Показать на карте")
 
 :::
 ::::

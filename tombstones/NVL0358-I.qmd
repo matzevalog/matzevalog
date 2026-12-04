@@ -1,6 +1,9 @@
 ---
 title: "NVL0358"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "Шалом, сын Шнеура Залмана"
 name-he: "שלום בן שניאור זלמן"
@@ -11,7 +14,7 @@ categories:
   - g:мужской
   - tt:стела
 
-
+  - l:иврит
 
   - m:гранит
 
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0358_0.jpg")
+knitr::include_graphics("../images/NVL0358_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -181,7 +184,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Язык
-  -  
+  - иврит
 
 - - Метки
   - 
@@ -209,7 +212,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.02876186, 29.92264686 "Показать на карте"](https://www.google.com/maps/place/56.02876186, 29.92264686)
+  - [56.02876186, 29.92264686](https://www.google.com/maps/place/56.02876186, 29.92264686 "Показать на карте")
 
 :::
 ::::

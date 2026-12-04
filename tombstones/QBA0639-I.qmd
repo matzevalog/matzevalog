@@ -1,6 +1,9 @@
 ---
 title: "QBA0639"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "МИЗРАХИЕВА Яфа, дочь Шамая (Яфо Шамаевна)"
 name-he: "יפה בת שמאי"
@@ -89,7 +92,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0639
+[NA](../cemeteries/QBA.html) > QBA0639
 :::
 
 ```{r}
@@ -100,7 +103,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -113,7 +115,7 @@ knitr::include_graphics("../images/QBA0639_3.JPG")
 knitr::include_graphics("../images/QBA0639_4.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -307,7 +309,7 @@ _B_
   - навершие со звездой Давида, полукруглая арка на витых полуколоннах, портрет и звезда Давида на вставке на стеле, растительный орнамент по краям плиты, рельефная книга
 
 - - Координаты
-  - [41.37110239, 48.50826201 "Показать на карте"](https://www.google.com/maps/place/41.37110239, 48.50826201)
+  - [41.37110239, 48.50826201](https://www.google.com/maps/place/41.37110239, 48.50826201 "Показать на карте")
 
 :::
 ::::

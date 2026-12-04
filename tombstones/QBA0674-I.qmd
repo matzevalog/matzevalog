@@ -1,6 +1,9 @@
 ---
 title: "QBA0674"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ПИНХАСОВА Сария, дочь Ицхака (Исаковна)"
 name-he: "סאריה בת יצחק"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0674
+[NA](../cemeteries/QBA.html) > QBA0674
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0674_3.JPG")
 knitr::include_graphics("../images/QBA0674_4.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -230,7 +232,7 @@ _B_
   - две розы на плите, ваза, звезда Давида и фотопортрет женщины с подвеской в виде звезды Давида на стеле, менора с обратной стороны
 
 - - Координаты
-  - [41.37121215, 48.50841462 "Показать на карте"](https://www.google.com/maps/place/41.37121215, 48.50841462)
+  - [41.37121215, 48.50841462](https://www.google.com/maps/place/41.37121215, 48.50841462 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA1025"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Захарья, сын Йосефа"
 name-he: "זכריה בן יוסף"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1025
+[NA](../cemeteries/QBA.html) > QBA1025
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA1025_1.JPG")
 knitr::include_graphics("../images/QBA1025_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -224,7 +226,7 @@ tibble(`Оригинал` = "פנ
   - звезда Давида в прямоугольной раме; по бокам от нее две розетки с цветами; две фигурные ниши для текста в обрамлении цветочной композиции; у основания стелы две ветви по обеим сторонам от которых две свечи
 
 - - Координаты
-  - [41.37057157, 48.5089852 "Показать на карте"](https://www.google.com/maps/place/41.37057157, 48.5089852)
+  - [41.37057157, 48.5089852](https://www.google.com/maps/place/41.37057157, 48.5089852 "Показать на карте")
 
 :::
 ::::

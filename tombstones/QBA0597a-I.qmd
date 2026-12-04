@@ -1,6 +1,9 @@
 ---
 title: "QBA0597a"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИСАКОВА Рая, дочь Цахалома (Рая Соломоновна)"
 name-he: "רעיה בת צהלום"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0597a
+[NA](../cemeteries/QBA.html) > QBA0597a
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0597a_0.JPG")
 knitr::include_graphics("../images/QBA0597a_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -222,7 +224,7 @@ _B_
   - фотопортрет, звезда Давида
 
 - - Координаты
-  - [41.37103974, 48.50810456 "Показать на карте"](https://www.google.com/maps/place/41.37103974, 48.50810456)
+  - [41.37103974, 48.50810456](https://www.google.com/maps/place/41.37103974, 48.50810456 "Показать на карте")
 
 :::
 ::::

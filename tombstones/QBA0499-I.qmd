@@ -1,6 +1,9 @@
 ---
 title: "QBA0499"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "РАФАИЛОВ Герман, сын Бориса"
 name-he: "גרמו בן בוריס"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0499
+[NA](../cemeteries/QBA.html) > QBA0499
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0499_0.JPG")
 knitr::include_graphics("../images/QBA0499_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "נ״פ
   - в завершении волюты с растительным орнаментом и геометрическим узором; по бокам витые полуколонны; гранитная табличка с портретом
 
 - - Координаты
-  - [41.37101887, 48.50775043 "Показать на карте"](https://www.google.com/maps/place/41.37101887, 48.50775043)
+  - [41.37101887, 48.50775043](https://www.google.com/maps/place/41.37101887, 48.50775043 "Показать на карте")
 
 :::
 ::::

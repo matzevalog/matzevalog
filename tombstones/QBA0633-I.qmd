@@ -1,6 +1,9 @@
 ---
 title: "QBA0633"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "МАНАШИРОВ Барух, сын Цви (Борух)"
 name-he: "ברוך בן צבי"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0633
+[NA](../cemeteries/QBA.html) > QBA0633
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0633_0.JPG")
 knitr::include_graphics("../images/QBA0633_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ _RV_
   - две вазы, портрет и звезда Давида на стеле, сидячий портрет с обратной стороны
 
 - - Координаты
-  - [41.37104441, 48.50824665 "Показать на карте"](https://www.google.com/maps/place/41.37104441, 48.50824665)
+  - [41.37104441, 48.50824665](https://www.google.com/maps/place/41.37104441, 48.50824665 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA1010"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Авшалом, сын Йедидьи"
 name-he: "אבשלום בן ידידיה"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1010
+[NA](../cemeteries/QBA.html) > QBA1010
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ knitr::include_graphics("../images/QBA1010_0.JPG")
 knitr::include_graphics("../images/QBA1010_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ tibble(`Оригинал` = "פה איש
   - полукруглое завершение с плечиками; звезда Давида в розетке; фигурное обрамление текста
 
 - - Координаты
-  - [41.37068731, 48.50913568 "Показать на карте"](https://www.google.com/maps/place/41.37068731, 48.50913568)
+  - [41.37068731, 48.50913568](https://www.google.com/maps/place/41.37068731, 48.50913568 "Показать на карте")
 
 :::
 ::::

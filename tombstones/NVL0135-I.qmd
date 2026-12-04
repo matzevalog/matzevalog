@@ -1,6 +1,9 @@
 ---
 title: "NVL0135"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЗИНГАРЕВИЧ Роза Ицыковна"
 name-he: ""
@@ -8,7 +11,7 @@ year-gr: 1983
 year-he: 0
 categories:
   - c:NVL
-  - g:F
+  - g:женский
   - tt:L-образный
 
   - l:русский
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0135_0.jpg")
+knitr::include_graphics("../images/NVL0135_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -155,7 +158,7 @@ tibble(`Оригинал` = "Зингаревич
 Роза
 Ицыковна
 12/III 1912 - 17/XII 1983",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 ") |>
@@ -206,7 +209,7 @@ tibble(`Оригинал` = "Зингаревич
   - фотография и изображение оливковой ветви
 
 - - Координаты
-  - [56.02875567, 29.92264067 "Показать на карте"](https://www.google.com/maps/place/56.02875567, 29.92264067)
+  - [56.02875567, 29.92264067](https://www.google.com/maps/place/56.02875567, 29.92264067 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "NVL0341"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЛЕБЕДЕВ Менахем Мендель, сын Меира Яакова (Меерович)"
 name-he: "מנחם מנדעל בן מאיר יעקוב"
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0341_0.jpg")
+knitr::include_graphics("../images/NVL0341_1.jpg")
+knitr::include_graphics("../images/NVL0341_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -220,7 +224,7 @@ tibble(`Оригинал` = "פ׳נ
   -  
 
 - - Координаты
-  - [56.02876139, 29.92264639 "Показать на карте"](https://www.google.com/maps/place/56.02876139, 29.92264639)
+  - [56.02876139, 29.92264639](https://www.google.com/maps/place/56.02876139, 29.92264639 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0059"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АБРАМОВ Йоав, сын Рахамима (Юов Рахамимович)"
 name-he: "יואב בן רחמים"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0059
+[NA](../cemeteries/QBA.html) > QBA0059
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0059_3.JPG")
 knitr::include_graphics("../images/QBA0059_4.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -223,7 +225,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - звезда Давида на табличке, архитектурное навершие со скосами
 
 - - Координаты
-  - [41.3697923, 48.50632105 "Показать на карте"](https://www.google.com/maps/place/41.3697923, 48.50632105)
+  - [41.3697923, 48.50632105](https://www.google.com/maps/place/41.3697923, 48.50632105 "Показать на карте")
 
 :::
 ::::

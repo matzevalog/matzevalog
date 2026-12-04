@@ -1,6 +1,9 @@
 ---
 title: "NVL0658"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ГЕНДЕЛЕВА Раечка"
 name-he: ""
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0658_0.jpg")
+knitr::include_graphics("../images/NVL0658_1.jpg")
+knitr::include_graphics("../images/NVL0658_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -204,7 +208,7 @@ tibble(`Оригинал` = "Генделева
   -  
 
 - - Координаты
-  - [56.02877025, 29.92265525 "Показать на карте"](https://www.google.com/maps/place/56.02877025, 29.92265525)
+  - [56.02877025, 29.92265525](https://www.google.com/maps/place/56.02877025, 29.92265525 "Показать на карте")
 
 :::
 ::::

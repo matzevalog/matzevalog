@@ -1,6 +1,9 @@
 ---
 title: "NVL0731"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ГУЗБАНД Голда Лейбовна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0731_0.jpg")
+knitr::include_graphics("../images/NVL0731_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -212,7 +215,7 @@ tibble(`Оригинал` = "Гузбанд
   - фотография
 
 - - Координаты
-  - [56.02877225, 29.92265725 "Показать на карте"](https://www.google.com/maps/place/56.02877225, 29.92265725)
+  - [56.02877225, 29.92265725](https://www.google.com/maps/place/56.02877225, 29.92265725 "Показать на карте")
 
 :::
 ::::

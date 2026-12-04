@@ -1,11 +1,14 @@
 ---
 title: "NVL0687"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ШАВХИН Перец, сын Менахема Менделя"
 name-he: "שאבחין פרץ בן מנחם מנדל"
-year-gr: 5719
-year-he: 0
+year-gr: 1959
+year-he: 5719
 categories:
   - c:NVL
   - g:мужской
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0687_0.jpg")
+knitr::include_graphics("../images/NVL0687_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -124,7 +127,7 @@ knitr::include_graphics("../images/No_photo.png")
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
-28.05.1959 
+-- 
 
 [--]{style="color: #929292"}
 :::
@@ -137,9 +140,9 @@ knitr::include_graphics("../images/No_photo.png")
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
-20.iy.5719 
+28.05.1959 
 
-[--]{style="color: #929292"}
+[20.Iy.5719]{style="color: #929292"}
 :::
 
 ::::
@@ -212,7 +215,7 @@ tibble(`Оригинал` = "פנ
   - звезда Давида
 
 - - Координаты
-  - [56.02877106, 29.92265606 "Показать на карте"](https://www.google.com/maps/place/56.02877106, 29.92265606)
+  - [56.02877106, 29.92265606](https://www.google.com/maps/place/56.02877106, 29.92265606 "Показать на карте")
 
 :::
 ::::

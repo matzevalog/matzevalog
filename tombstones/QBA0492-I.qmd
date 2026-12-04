@@ -1,6 +1,9 @@
 ---
 title: "QBA0492"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЕЛИЗАРОВ Авраам, сын Беньямина (Абрам Беняминович)"
 name-he: "אברהם בן בנימין"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0492
+[NA](../cemeteries/QBA.html) > QBA0492
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0492_1.JPG")
 knitr::include_graphics("../images/QBA0492_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -231,7 +233,7 @@ _B_
   - портрет мужчины; золотая гравировка текста эпитафии; две скрещенных гвоздики на плите; звезда Давида на лицевой стороне стелы; на оборотной стороне золотая менора с огнями; прикрепленный светильник справа на плите
 
 - - Координаты
-  - [41.37116252, 48.50774725 "Показать на карте"](https://www.google.com/maps/place/41.37116252, 48.50774725)
+  - [41.37116252, 48.50774725](https://www.google.com/maps/place/41.37116252, 48.50774725 "Показать на карте")
 
 :::
 ::::

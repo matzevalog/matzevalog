@@ -1,8 +1,11 @@
 ---
 title: "NVL0718"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "МАКСИМОВСКИЙ Д., сын М."
+name-ru: "МАКСИМОВСКИЙ Д. М."
 name-he: ""
 year-gr: 1933
 year-he: 0
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0718_0.jpg")
+knitr::include_graphics("../images/NVL0718_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,7 +114,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**МАКСИМОВСКИЙ Д., сын М.**
+**МАКСИМОВСКИЙ Д. М.**
 :::
 
 ::: {.name-he-style}
@@ -202,7 +205,7 @@ tibble(`Оригинал` = "Максимовский Д. М.
   - 2 оливковые ветви на металлической табличке
 
 - - Координаты
-  - [56.02877189, 29.92265689 "Показать на карте"](https://www.google.com/maps/place/56.02877189, 29.92265689)
+  - [56.02877189, 29.92265689](https://www.google.com/maps/place/56.02877189, 29.92265689 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0046"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИХИИЛОВА Тахала, дочь Эзры (Тайло Израевна)"
 name-he: "תהלה בת עזרה"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0046
+[NA](../cemeteries/QBA.html) > QBA0046
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0046_1.JPG")
 knitr::include_graphics("../images/QBA0046_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -234,7 +236,7 @@ _B_
   - стела: портал с витыми колоннами, навершием в виде звезды Давида с растительным орнаментом в основании, звезда Давида над портретом, под ним - два цветка, по краям нижней надписи - гирлянды в виде лент; плита: края оформлены растительным орнаментом в виде листьев
 
 - - Координаты
-  - [41.36977879, 48.50620691 "Показать на карте"](https://www.google.com/maps/place/41.36977879, 48.50620691)
+  - [41.36977879, 48.50620691](https://www.google.com/maps/place/41.36977879, 48.50620691 "Показать на карте")
 
 :::
 ::::

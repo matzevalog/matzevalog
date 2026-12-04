@@ -1,6 +1,9 @@
 ---
 title: "NVL0020"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЗАЙДМАН Борис"
 name-he: ""
@@ -12,7 +15,7 @@ categories:
   - tt:неизвестен
 
   - l:русский
-  - d:-
+
   - m:другое
 
 lightbox: true
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0020_0.jpg")
+knitr::include_graphics("../images/NVL0020_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -150,8 +153,12 @@ knitr::include_graphics("../images/No_photo.png")
 #### Эпитафия
 
 ```{r}
-tibble(`Оригинал` = "-",
-       `Перевод` = "-") |>
+tibble(`Оригинал` = "Дорогому Борису от родных
+Борису от семьи Зайдман
+Борису от Симы и Яши",
+       `Перевод` = "См. оригинал*
+
+") |>
   mutate(`Оригинал` = str_split(`Оригинал`, "
 "),
          `Перевод` = str_split(`Перевод`, "
@@ -168,11 +175,9 @@ tibble(`Оригинал` = "-",
 :::: {.custom-table-wrap}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
 - - Примечания
-  - Нет камня, надписи на венках:
+  - Надписи на венках
 
-Дорогому Борису от родных
-Борису от семьи Зайдман
-Борису от Симы и Яши
+
 
 - - Язык
   - русский
@@ -197,13 +202,13 @@ tibble(`Оригинал` = "-",
   -  
 
 - - Тип декора
-  - -
+  -  
 
 - - Элементы декора
-  - могильный холм в ограде
+  -  
 
 - - Координаты
-  - [56.02875253, 29.92263753 "Показать на карте"](https://www.google.com/maps/place/56.02875253, 29.92263753)
+  - [56.02875253, 29.92263753](https://www.google.com/maps/place/56.02875253, 29.92263753 "Показать на карте")
 
 :::
 ::::

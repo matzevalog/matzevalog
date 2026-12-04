@@ -1,6 +1,9 @@
 ---
 title: "NVL0222"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПОДПАЛКИНА Анна Абрамовна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0222_0.jpg")
+knitr::include_graphics("../images/NVL0222_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +217,7 @@ tibble(`Оригинал` = "Подпалкина
   - фото, звезда Давида
 
 - - Координаты
-  - [56.02875808, 29.92264308 "Показать на карте"](https://www.google.com/maps/place/56.02875808, 29.92264308)
+  - [56.02875808, 29.92264308](https://www.google.com/maps/place/56.02875808, 29.92264308 "Показать на карте")
 
 :::
 ::::

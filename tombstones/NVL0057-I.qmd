@@ -1,6 +1,9 @@
 ---
 title: "NVL0057"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ФРЕЙМАН Дмитрий Адикович"
 name-he: ""
@@ -94,16 +97,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0057_0.jpg")
+knitr::include_graphics("../images/NVL0057_1.jpg")
+knitr::include_graphics("../images/NVL0057_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -212,7 +216,7 @@ tibble(`Оригинал` = "Дмитрий Адикович
   - ствол берёзы с листьями; фото; православный крест
 
 - - Координаты
-  - [56.02875356, 29.92263856 "Показать на карте"](https://www.google.com/maps/place/56.02875356, 29.92263856)
+  - [56.02875356, 29.92263856](https://www.google.com/maps/place/56.02875356, 29.92263856 "Показать на карте")
 
 :::
 ::::

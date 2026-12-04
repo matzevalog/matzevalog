@@ -1,6 +1,9 @@
 ---
 title: "NVL0723"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЗАРАГАЦКИЙ Давид Лейб, сын Авраама Моше (Абрамович)"
 name-he: "זאראגארצקי דוד לייב בן אברהם משה"
@@ -94,16 +97,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0723_0.jpg")
+knitr::include_graphics("../images/NVL0723_1.jpg")
+knitr::include_graphics("../images/NVL0723_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -212,7 +216,7 @@ tibble(`Оригинал` = "פ׳נ
   - звезда Давида, и три бетонных столбика, вокруг памятника
 
 - - Координаты
-  - [56.02877203, 29.92265703 "Показать на карте"](https://www.google.com/maps/place/56.02877203, 29.92265703)
+  - [56.02877203, 29.92265703](https://www.google.com/maps/place/56.02877203, 29.92265703 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0298"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Шмуэль, сын Цви"
 name-he: "שמואל בן צבי"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0298
+[NA](../cemeteries/QBA.html) > QBA0298
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0298_1.JPG")
 knitr::include_graphics("../images/QBA0298_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ tibble(`Оригинал` = "פ״ נ״
   - навершие с шестиконечной звездой  на двойном постаменте,портал с полукруглым навершием и витыми полуколоннами с обеих сторон,фотопортрет на медальоне, звезда Давида на табличке
 
 - - Координаты
-  - [41.37050567, 48.50714472 "Показать на карте"](https://www.google.com/maps/place/41.37050567, 48.50714472)
+  - [41.37050567, 48.50714472](https://www.google.com/maps/place/41.37050567, 48.50714472 "Показать на карте")
 
 :::
 ::::

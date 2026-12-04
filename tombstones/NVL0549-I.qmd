@@ -1,6 +1,9 @@
 ---
 title: "NVL0549"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БУРАКОВА Берта Борисовна"
 name-he: ""
@@ -12,7 +15,7 @@ categories:
   - tt:стела
 
   - l:русский
-  - d:-
+
   - m:мрамор
   - m:бетон
 
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0549_0.jpg")
+knitr::include_graphics("../images/NVL0549_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -216,13 +219,13 @@ tibble(`Оригинал` = "лицевая сторона
   - 90×43×9  --- стела
 
 - - Тип декора
-  - -
+  -  
 
 - - Элементы декора
-  - место для фото
+  -  
 
 - - Координаты
-  - [56.02876719, 29.92265219 "Показать на карте"](https://www.google.com/maps/place/56.02876719, 29.92265219)
+  - [56.02876719, 29.92265219](https://www.google.com/maps/place/56.02876719, 29.92265219 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0545"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЯКУБОВ Бенягу, сын Шуми (Шуминович)"
 name-he: "בניהו בן שועמי"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0545
+[NA](../cemeteries/QBA.html) > QBA0545
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0545_1.JPG")
 knitr::include_graphics("../images/QBA0545_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -237,7 +239,7 @@ _B_
   - фотопортрет, звезда Давида, два цветка на плите, менора на оборотной стороне стелы
 
 - - Координаты
-  - [41.37109708, 48.50789481 "Показать на карте"](https://www.google.com/maps/place/41.37109708, 48.50789481)
+  - [41.37109708, 48.50789481](https://www.google.com/maps/place/41.37109708, 48.50789481 "Показать на карте")
 
 :::
 ::::

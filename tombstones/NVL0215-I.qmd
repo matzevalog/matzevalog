@@ -1,10 +1,13 @@
 ---
 title: "NVL0215"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ШВЕР Гитля, дочь Лейба Яакова"
 name-he: "שווער גיטלי בת לייב יעקב"
-year-gr: 1935
+year-gr: 0
 year-he: 5695
 categories:
   - c:NVL
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0215_0.jpg")
+knitr::include_graphics("../images/NVL0215_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -137,9 +140,9 @@ knitr::include_graphics("../images/No_photo.png")
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
--.-.1934/1935* 
+-- 
 
-[11.Sh.5692/11.Sh.5695]{style="color: #929292"}
+[11.Sh.5692/5695]{style="color: #929292"}
 :::
 
 ::::
@@ -206,7 +209,7 @@ tibble(`Оригинал` = "האשה
   -  
 
 - - Координаты
-  - [56.02875789, 29.92264289 "Показать на карте"](https://www.google.com/maps/place/56.02875789, 29.92264289)
+  - [56.02875789, 29.92264289](https://www.google.com/maps/place/56.02875789, 29.92264289 "Показать на карте")
 
 :::
 ::::

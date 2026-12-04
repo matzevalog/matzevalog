@@ -152,6 +152,7 @@ map(codes, function(code){
          Lang = str_replace_all(Lang, "PL", "польский"),
          Lang = str_replace_all(Lang, "EN", "английский"),
          Lang = str_replace_all(Lang, "DE", "немецкий"),
+         Lang = str_replace_all(Lang, "FI", "финский"),
          Lang = str_replace_all(Lang, "RO", "румынский"),
          Lang = str_replace_all(Lang, "LZ", "лезгинский"),
          Lang = str_replace_all(Lang, "AZ", "азербайджанский"),
@@ -331,7 +332,11 @@ map(codes, function(code){
          country_code = case_when(str_detect(Number, "QBA") ~ 'AZ',
                                   str_detect(Number, "SDB") ~ 'RU',
                                   str_detect(Number, "NVL") ~ 'RU',
-                                  TRUE ~ NA)) |> 
+                                  TRUE ~ NA),
+         country = case_when(str_detect(Number, "QBA") ~ 'Азербайджан',
+                             str_detect(Number, "SDB") ~ 'Россия',
+                             str_detect(Number, "NVL") ~ 'Россия',
+                             TRUE ~ NA)) |> 
   ungroup() ->
   res
 

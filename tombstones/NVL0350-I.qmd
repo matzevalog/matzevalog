@@ -1,14 +1,17 @@
 ---
 title: "NVL0350"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "ЗАРАГОЦКИЙ Авраам Моше Пинхаса"
-name-he: "זאראגאצקי אברהם משה פינחס"
+name-ru: "ЗАРАГОЦКИЙ Авраам Моше, сын Пинхаса"
+name-he: "זאראגאצקי אברהם משה בן פינחס"
 year-gr: 1933
 year-he: 5693
 categories:
   - c:NVL
-  - g:M
+  - g:мужской
   - tt:стела
 
   - l:иврит
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0350_0.jpg")
+knitr::include_graphics("../images/NVL0350_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -110,11 +113,11 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**ЗАРАГОЦКИЙ Авраам Моше Пинхаса**
+**ЗАРАГОЦКИЙ Авраам Моше, сын Пинхаса**
 :::
 
 ::: {.name-he-style}
-זאראגאצקי אברהם משה פינחס
+זאראגאצקי אברהם משה בן פינחס
 :::
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
@@ -211,7 +214,7 @@ tibble(`Оригинал` = "פ׳נ׳
   -  
 
 - - Координаты
-  - [56.02876164, 29.92264664 "Показать на карте"](https://www.google.com/maps/place/56.02876164, 29.92264664)
+  - [56.02876164, 29.92264664](https://www.google.com/maps/place/56.02876164, 29.92264664 "Показать на карте")
 
 :::
 ::::

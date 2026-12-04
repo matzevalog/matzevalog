@@ -1,6 +1,9 @@
 ---
 title: "QBA1047"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Йехуда, сын Йешайаху"
 name-he: "יהודה בן ישעיה"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1047
+[NA](../cemeteries/QBA.html) > QBA1047
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA1047.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -232,7 +234,7 @@ tibble(`Оригинал` = "ציו׳
   - звезда Давида в обрамлении цветочной композиции; две фигурные ниши для текста, разделенные растительными элементами; у основания стелы две ветви; скошенные грани;
 
 - - Координаты
-  - [41.37056821, 48.50883341 "Показать на карте"](https://www.google.com/maps/place/41.37056821, 48.50883341)
+  - [41.37056821, 48.50883341](https://www.google.com/maps/place/41.37056821, 48.50883341 "Показать на карте")
 
 :::
 ::::

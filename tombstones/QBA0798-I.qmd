@@ -1,6 +1,9 @@
 ---
 title: "QBA0798"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШАЛМЫЕВА Батвил, дочь Исраэля (Бативил Исраиловна)"
 name-he: "בתיבל בת ישראל"
@@ -87,7 +90,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0798
+[NA](../cemeteries/QBA.html) > QBA0798
 :::
 
 ```{r}
@@ -98,7 +101,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0798_0.JPG")
 knitr::include_graphics("../images/QBA0798_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ tibble(`Оригинал` = "פ נ
   - фигурное навершие со звездой Давида, портал с витыми полуколоннами, фотопортрет со звездой Давида на вставке, вазы, фигурный орнамент на плите
 
 - - Координаты
-  - [41.37099092, 48.50892836 "Показать на карте"](https://www.google.com/maps/place/41.37099092, 48.50892836)
+  - [41.37099092, 48.50892836](https://www.google.com/maps/place/41.37099092, 48.50892836 "Показать на карте")
 
 :::
 ::::

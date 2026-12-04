@@ -1,6 +1,9 @@
 ---
 title: "QBA0939"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЮСУФОВА Пурим, дочь Беньямина (Пурим Биняминовна)"
 name-he: "פורים בת בנימן"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0939
+[NA](../cemeteries/QBA.html) > QBA0939
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0939_2.JPG")
 knitr::include_graphics("../images/QBA0939_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פ״ נ״
   - треугольное завершение с волютами и растительными мотивами, конек, медальон с фото, витые полуколонны, звезда Давида на вставке
 
 - - Координаты
-  - [41.37127195, 48.50932879 "Показать на карте"](https://www.google.com/maps/place/41.37127195, 48.50932879)
+  - [41.37127195, 48.50932879](https://www.google.com/maps/place/41.37127195, 48.50932879 "Показать на карте")
 
 :::
 ::::

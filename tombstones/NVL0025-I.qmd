@@ -1,6 +1,9 @@
 ---
 title: "NVL0025"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "АРШАНСКИЙ Моисей Менделеевич"
 name-he: ""
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0025_0.jpg")
+knitr::include_graphics("../images/NVL0025_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -205,7 +208,7 @@ tibble(`Оригинал` = "Аршанский
   -  
 
 - - Координаты
-  - [56.02875267, 29.92263767 "Показать на карте"](https://www.google.com/maps/place/56.02875267, 29.92263767)
+  - [56.02875267, 29.92263767](https://www.google.com/maps/place/56.02875267, 29.92263767 "Показать на карте")
 
 :::
 ::::

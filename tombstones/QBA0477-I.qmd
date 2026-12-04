@@ -1,6 +1,9 @@
 ---
 title: "QBA0477"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АГАРУНОВ Даниэль, сын Яакова"
 name-he: "דניאל בן יעקוב"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0477
+[NA](../cemeteries/QBA.html) > QBA0477
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0477_1.JPG")
 knitr::include_graphics("../images/QBA0477_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +220,7 @@ tibble(`Оригинал` = "פה נטמן
   - полукруглое завершение, звезда Давида в обрамлении ветвей с листьями, фигурная ниша для текста,
 
 - - Координаты
-  - [41.3707606, 48.50784233 "Показать на карте"](https://www.google.com/maps/place/41.3707606, 48.50784233)
+  - [41.3707606, 48.50784233](https://www.google.com/maps/place/41.3707606, 48.50784233 "Показать на карте")
 
 :::
 ::::

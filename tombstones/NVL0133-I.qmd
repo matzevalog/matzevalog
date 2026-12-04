@@ -1,6 +1,9 @@
 ---
 title: "NVL0133"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "МОЧКИНА Раиса Ароновна"
 name-he: ""
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0133_0.jpg")
+knitr::include_graphics("../images/NVL0133_1.jpg")
+knitr::include_graphics("../images/NVL0133_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -159,7 +163,7 @@ tibble(`Оригинал` = "лицевая сторона
 Раиса
 Ароновна
 Ум. 23. [08]. 87",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 
@@ -214,7 +218,7 @@ tibble(`Оригинал` = "лицевая сторона
   - фотография
 
 - - Координаты
-  - [56.02875561, 29.92264061 "Показать на карте"](https://www.google.com/maps/place/56.02875561, 29.92264061)
+  - [56.02875561, 29.92264061](https://www.google.com/maps/place/56.02875561, 29.92264061 "Показать на карте")
 
 :::
 ::::

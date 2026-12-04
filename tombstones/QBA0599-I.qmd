@@ -1,6 +1,9 @@
 ---
 title: "QBA0599"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "МИШИЕВ Цион, сын Шамая (Сион Шамаевич)"
 name-he: "ציון בן שמאי"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0599
+[NA](../cemeteries/QBA.html) > QBA0599
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0599_1.JPG")
 knitr::include_graphics("../images/QBA0599_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -220,7 +222,7 @@ tibble(`Оригинал` = "פ״נ״
   - фигурное навершие со звездой Давида на подставке, портал с полуколоннами двумя, портрет на медальоне, звезда Давида
 
 - - Координаты
-  - [41.37086388, 48.50822058 "Показать на карте"](https://www.google.com/maps/place/41.37086388, 48.50822058)
+  - [41.37086388, 48.50822058](https://www.google.com/maps/place/41.37086388, 48.50822058 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "NVL0198"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ФИШМАН Аркадий Абрамович"
 name-he: ""
@@ -94,16 +97,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0198_0.jpg")
+knitr::include_graphics("../images/NVL0198_1.jpg")
+knitr::include_graphics("../images/NVL0198_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -206,7 +210,7 @@ tibble(`Оригинал` = "Аркадий Абрамович
   - фотография, оливковая ветвь, два ландыша и вечный огонь
 
 - - Координаты
-  - [56.02875742, 29.92264242 "Показать на карте"](https://www.google.com/maps/place/56.02875742, 29.92264242)
+  - [56.02875742, 29.92264242](https://www.google.com/maps/place/56.02875742, 29.92264242 "Показать на карте")
 
 :::
 ::::

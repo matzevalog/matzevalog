@@ -1,6 +1,9 @@
 ---
 title: "QBA0478"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "МАРДАХАЕВА Дина, дочь Авшалома (Динор Авшалумовна)"
 name-he: "דינה בת אבשלום"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0478
+[NA](../cemeteries/QBA.html) > QBA0478
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0478_1.JPG")
 knitr::include_graphics("../images/QBA0478_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -222,7 +224,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - треугольное завершение с волютами и растительным элементом, керамический медальон с фотопортретом в обрамлении листьев. Звезда Давида на текстовой вставке, витые шнуры по лицевым граням
 
 - - Координаты
-  - [41.37070936, 48.50787819 "Показать на карте"](https://www.google.com/maps/place/41.37070936, 48.50787819)
+  - [41.37070936, 48.50787819](https://www.google.com/maps/place/41.37070936, 48.50787819 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "NVL0306"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ШУЛЬМАН Александр Сендер, сын Аарона"
 name-he: "שולמן אלכסנדר סנדר בן אהרן"
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0306_0.jpg")
+knitr::include_graphics("../images/NVL0306_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -206,7 +209,7 @@ tibble(`Оригинал` = "אלכסנדר סנדר
   -  
 
 - - Координаты
-  - [56.02876042, 29.92264542 "Показать на карте"](https://www.google.com/maps/place/56.02876042, 29.92264542)
+  - [56.02876042, 29.92264542](https://www.google.com/maps/place/56.02876042, 29.92264542 "Показать на карте")
 
 :::
 ::::

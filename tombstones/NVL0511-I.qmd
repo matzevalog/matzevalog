@@ -1,6 +1,9 @@
 ---
 title: "NVL0511"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ТУМАНСКАЯ Стеся Гиршевна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0511_0.jpg")
+knitr::include_graphics("../images/NVL0511_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -204,7 +207,7 @@ tibble(`Оригинал` = "Туманская
   -  
 
 - - Координаты
-  - [56.02876614, 29.92265114 "Показать на карте"](https://www.google.com/maps/place/56.02876614, 29.92265114)
+  - [56.02876614, 29.92265114](https://www.google.com/maps/place/56.02876614, 29.92265114 "Показать на карте")
 
 :::
 ::::

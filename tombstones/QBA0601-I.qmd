@@ -1,6 +1,9 @@
 ---
 title: "QBA0601"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Яаков, сын Баны"
 name-he: "יעקב בן בנאה"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0601
+[NA](../cemeteries/QBA.html) > QBA0601
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0601.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -220,7 +222,7 @@ tibble(`Оригинал` = "פה הונח
   - три фигурные ниши для текста
 
 - - Координаты
-  - [41.37081696, 48.50827226 "Показать на карте"](https://www.google.com/maps/place/41.37081696, 48.50827226)
+  - [41.37081696, 48.50827226](https://www.google.com/maps/place/41.37081696, 48.50827226 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0890"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИЛИЗАРОВ Ильханан Давудович"
 name-he: ""
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0890
+[NA](../cemeteries/QBA.html) > QBA0890
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0890_1.JPG")
 knitr::include_graphics("../images/QBA0890_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "Илизаров
   - навершие с бутоном, орнаментальный пояс с растительным и геометрическим мотивами, пальметками, фотопортрет на медальоне, гирлянда из лент, листьев и цветка
 
 - - Координаты
-  - [41.37122274, 48.50910069 "Показать на карте"](https://www.google.com/maps/place/41.37122274, 48.50910069)
+  - [41.37122274, 48.50910069](https://www.google.com/maps/place/41.37122274, 48.50910069 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0172"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "НИСОНОВА (НЕСОНОВА) Малка, дочь Йехоше"
 name-he: "מלכה בת יהושע"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0172
+[NA](../cemeteries/QBA.html) > QBA0172
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0172_1.JPG")
 knitr::include_graphics("../images/QBA0172_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -224,7 +226,7 @@ tibble(`Оригинал` = "פה נטמנה
   - куполообразное навершие, стороны стелы оформлены в виде стрельчатых арок, стоящих на витых полуколоннах с растительным мотивом на капителях
 
 - - Координаты
-  - [41.36972865, 48.50673681 "Показать на карте"](https://www.google.com/maps/place/41.36972865, 48.50673681)
+  - [41.36972865, 48.50673681](https://www.google.com/maps/place/41.36972865, 48.50673681 "Показать на карте")
 
 :::
 ::::

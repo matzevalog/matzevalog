@@ -1,6 +1,9 @@
 ---
 title: "NVL0089"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "МОНОСОВ Яков Моисеевич"
 name-he: ""
@@ -94,16 +97,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0089_0.jpg")
+knitr::include_graphics("../images/NVL0089_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -206,7 +209,7 @@ tibble(`Оригинал` = "лицевая сторона
   - L-образный
 
 - - Материал
-  - габбро-диорит, другое (габбро-диоритные стелла и саркофаг с включением кафельной плитки)
+  - габбро-диорит, другое (габбро-диоритные стела и саркофаг с включением кафельной плитки)
 
 - - Размеры
   - 110×50×7  --- стела; ?×60×140  --- саркофаг
@@ -218,7 +221,7 @@ tibble(`Оригинал` = "лицевая сторона
   - звезда Давида; две розы; свеча
 
 - - Координаты
-  - [56.02875439, 29.92263939 "Показать на карте"](https://www.google.com/maps/place/56.02875439, 29.92263939)
+  - [56.02875439, 29.92263939](https://www.google.com/maps/place/56.02875439, 29.92263939 "Показать на карте")
 
 :::
 ::::

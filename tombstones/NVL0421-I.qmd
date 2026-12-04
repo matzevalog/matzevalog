@@ -1,6 +1,9 @@
 ---
 title: "NVL0421"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БЕРКОВСКАЯ Хая Шифре, сын Менахема Менделя (Менделевна)"
 name-he: "חיי שפרע בן מנחם מענדעל"
@@ -94,16 +97,21 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0421_0.jpg")
+knitr::include_graphics("../images/NVL0421_1.jpg")
+knitr::include_graphics("../images/NVL0421_2.jpg")
+knitr::include_graphics("../images/NVL0421_3.jpg")
+knitr::include_graphics("../images/NVL0421_4.jpg")
+knitr::include_graphics("../images/NVL0421_5.jpg")
+knitr::include_graphics("../images/NVL0421_6.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +222,7 @@ tibble(`Оригинал` = "פנ
   - разделитель в виде ромба
 
 - - Координаты
-  - [56.02876361, 29.92264861 "Показать на карте"](https://www.google.com/maps/place/56.02876361, 29.92264861)
+  - [56.02876361, 29.92264861](https://www.google.com/maps/place/56.02876361, 29.92264861 "Показать на карте")
 
 :::
 ::::

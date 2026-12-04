@@ -1,6 +1,9 @@
 ---
 title: "QBA0584"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШАУЛОВА Пнина, дочь Аарона (Панино Агаруновна)"
 name-he: "פנינה בת אהרן"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0584
+[NA](../cemeteries/QBA.html) > QBA0584
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0584_1.JPG")
 knitr::include_graphics("../images/QBA0584_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +220,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - фигурное завершение с волютами и растительными мотивами, конек, фотопортрет на вставке, звезда Давида на вставке, витые полуколонны
 
 - - Координаты
-  - [41.37109214, 48.50805429 "Показать на карте"](https://www.google.com/maps/place/41.37109214, 48.50805429)
+  - [41.37109214, 48.50805429](https://www.google.com/maps/place/41.37109214, 48.50805429 "Показать на карте")
 
 :::
 ::::

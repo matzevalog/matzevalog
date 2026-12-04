@@ -1,6 +1,9 @@
 ---
 title: "NVL0230"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "РУТЕНБУРГ Песя, дочь Хаима Залмана"
 name-he: "פנסי בת חיים זלמן"
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0230_0.jpg")
+knitr::include_graphics("../images/NVL0230_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -139,7 +142,7 @@ knitr::include_graphics("../images/No_photo.png")
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
 15.04.1927 
 
-[28.Ad2.5687/28.Ad1.5687]{style="color: #929292"}
+[28.Ad1/Ad2.5687]{style="color: #929292"}
 :::
 
 ::::
@@ -212,7 +215,7 @@ tibble(`Оригинал` = "פ׳נ
   -  
 
 - - Координаты
-  - [56.02875831, 29.92264331 "Показать на карте"](https://www.google.com/maps/place/56.02875831, 29.92264331)
+  - [56.02875831, 29.92264331](https://www.google.com/maps/place/56.02875831, 29.92264331 "Показать на карте")
 
 :::
 ::::

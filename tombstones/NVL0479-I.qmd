@@ -1,6 +1,9 @@
 ---
 title: "NVL0479"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ОЛЬХОВСКИЙ Сендер Мордехай, сын Менахема Менделя Йосефа"
 name-he: "אלחאווסקי סענדר מרדכי בן מנחם מענדל יוסף"
@@ -91,16 +94,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0479_0.jpg")
+knitr::include_graphics("../images/NVL0479_1.jpg")
+knitr::include_graphics("../images/NVL0479_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -211,7 +215,7 @@ tibble(`Оригинал` = "פ'נ'
   -  
 
 - - Координаты
-  - [56.02876525, 29.92265025 "Показать на карте"](https://www.google.com/maps/place/56.02876525, 29.92265025)
+  - [56.02876525, 29.92265025](https://www.google.com/maps/place/56.02876525, 29.92265025 "Показать на карте")
 
 :::
 ::::

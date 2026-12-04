@@ -1,6 +1,9 @@
 ---
 title: "QBA1048"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Манбат Дина, дочь Йехезкеля"
 name-he: "מנבת דינה בת יחזקאל"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1048
+[NA](../cemeteries/QBA.html) > QBA1048
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA1048.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -215,7 +217,7 @@ tibble(`Оригинал` = "פ׳נ
   - звезда Давида, две фигурные ниши для текста, цветочный орнамент
 
 - - Координаты
-  - [41.37049141, 48.50889828 "Показать на карте"](https://www.google.com/maps/place/41.37049141, 48.50889828)
+  - [41.37049141, 48.50889828](https://www.google.com/maps/place/41.37049141, 48.50889828 "Показать на карте")
 
 :::
 ::::

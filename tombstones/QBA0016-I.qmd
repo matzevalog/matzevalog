@@ -1,6 +1,9 @@
 ---
 title: "QBA0016"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Нисим, сын Аарона"
 name-he: "נסים בן אהרן"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0016
+[NA](../cemeteries/QBA.html) > QBA0016
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ knitr::include_graphics("../images/QBA0016_1.JPG")
 knitr::include_graphics("../images/QBA0016_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - лицевые края фигурно оформлены, две фигурные ниши для текста, объемная звезда Давида
 
 - - Координаты
-  - [41.37074756, 48.50592326 "Показать на карте"](https://www.google.com/maps/place/41.37074756, 48.50592326)
+  - [41.37074756, 48.50592326](https://www.google.com/maps/place/41.37074756, 48.50592326 "Показать на карте")
 
 :::
 ::::

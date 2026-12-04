@@ -1,6 +1,9 @@
 ---
 title: "QBA0603"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИФРАИМОВ Йехошуа Тов, сын Бенциона"
 name-he: "יהושע טוב בן בן ציון"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0603
+[NA](../cemeteries/QBA.html) > QBA0603
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0603_1.JPG")
 knitr::include_graphics("../images/QBA0603_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -224,7 +226,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - навершие со звездой Давида, стрельчатый портал с витыми полуколоннами, фотопортрет в медальоне
 
 - - Координаты
-  - [41.37078929, 48.50826729 "Показать на карте"](https://www.google.com/maps/place/41.37078929, 48.50826729)
+  - [41.37078929, 48.50826729](https://www.google.com/maps/place/41.37078929, 48.50826729 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0155a"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Азарья, сын Хананьи"
 name-he: "עזריה בן חנניה"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0155a
+[NA](../cemeteries/QBA.html) > QBA0155a
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0155a_1.JPG")
 knitr::include_graphics("../images/QBA0155a_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -216,7 +218,7 @@ tibble(`Оригинал` = "[פ]ה נקבר
   - две фигурные ниши для текста
 
 - - Координаты
-  - [41.37058478, 48.50643941 "Показать на карте"](https://www.google.com/maps/place/41.37058478, 48.50643941)
+  - [41.37058478, 48.50643941](https://www.google.com/maps/place/41.37058478, 48.50643941 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0981"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Неизвестный(-ая)"
 name-he: "אלמוני(ת)"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0981
+[NA](../cemeteries/QBA.html) > QBA0981
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ knitr::include_graphics("../images/QBA0981_0.JPG")
 knitr::include_graphics("../images/QBA0981_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -200,7 +202,7 @@ tibble(`Оригинал` = "–",
   -  
 
 - - Координаты
-  - [41.37092457, 48.50967272 "Показать на карте"](https://www.google.com/maps/place/41.37092457, 48.50967272)
+  - [41.37092457, 48.50967272](https://www.google.com/maps/place/41.37092457, 48.50967272 "Показать на карте")
 
 :::
 ::::

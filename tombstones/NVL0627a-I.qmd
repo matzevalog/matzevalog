@@ -1,6 +1,9 @@
 ---
 title: "NVL0627a"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "Цви, сын Лейба Мордехая"
 name-he: "צבי בן לייב מרדכי"
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/No_photo.png")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -210,7 +212,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.02877264, 29.92265764 "Показать на карте"](https://www.google.com/maps/place/56.02877264, 29.92265764)
+  - [56.02877264, 29.92265764](https://www.google.com/maps/place/56.02877264, 29.92265764 "Показать на карте")
 
 :::
 ::::

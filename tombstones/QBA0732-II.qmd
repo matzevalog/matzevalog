@@ -1,6 +1,9 @@
 ---
 title: "QBA0732"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АГАРУНОВ А. Израилович"
 name-he: ""
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0732
+[NA](../cemeteries/QBA.html) > QBA0732
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0732_1.JPG")
 knitr::include_graphics("../images/QBA0732_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -280,7 +282,7 @@ _B_
   - две звезды Давида и два портрета на стеле, два тюльпана и геометрический орнамент на плите
 
 - - Координаты
-  - [41.37110237, 48.50869575 "Показать на карте"](https://www.google.com/maps/place/41.37110237, 48.50869575)
+  - [41.37110237, 48.50869575](https://www.google.com/maps/place/41.37110237, 48.50869575 "Показать на карте")
 
 :::
 ::::

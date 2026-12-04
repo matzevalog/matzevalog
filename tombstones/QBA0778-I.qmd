@@ -1,6 +1,9 @@
 ---
 title: "QBA0778"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "МАШИЯХОВА Нина, дочь Йесая (Нина Исаевна)"
 name-he: "נינא בת יסאי"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0778
+[NA](../cemeteries/QBA.html) > QBA0778
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0778_1.JPG")
 knitr::include_graphics("../images/QBA0778_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ tibble(`Оригинал` = "פה נקבר
   - навершие с бутоном, гирляндой из лент и листьев, полукруглая арка на витых полуколоннах, портрет, две розы, одна из которых сломана, и звезда Давида на вставке, цветочный орнамент по бокам стелы, на плите цветочный орнамент и окантовка с мотивом листьев, две вазы с рельефом цветов по сторонам от стелы
 
 - - Координаты
-  - [41.37126553, 48.508818 "Показать на карте"](https://www.google.com/maps/place/41.37126553, 48.508818)
+  - [41.37126553, 48.508818](https://www.google.com/maps/place/41.37126553, 48.508818 "Показать на карте")
 
 :::
 ::::

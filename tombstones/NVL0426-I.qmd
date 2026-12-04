@@ -1,17 +1,21 @@
 ---
 title: "NVL0426"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "МИНЦ Дися Давида Йосефа (Дыся Давидовна)"
-name-he: "דישע דוד יוסף"
+name-ru: "МИНЦ Дися, дочь Давида Йосефа (Дыся Давидовна)"
+name-he: "דישע בת דוד יוסף"
 year-gr: 1960
 year-he: 5721
 categories:
   - c:NVL
-  - g: 
+  - g:женский
   - tt:плита/саркофаг
 
-
+  - l:иврит
+  - l:русский
   - d:архитектурно-орнаментальный
   - m:мрамор
   - m:бетон
@@ -93,16 +97,18 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0426_0.jpg")
+knitr::include_graphics("../images/NVL0426_1.jpg")
+knitr::include_graphics("../images/NVL0426_2.jpg")
+knitr::include_graphics("../images/NVL0426_3.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -112,11 +118,11 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**МИНЦ Дися Давида Йосефа (Дыся Давидовна)**
+**МИНЦ Дися, дочь Давида Йосефа (Дыся Давидовна)**
 :::
 
 ::: {.name-he-style}
-דישע דוד יוסף
+דישע בת דוד יוסף
 :::
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
@@ -197,7 +203,7 @@ _TB_
   -  
 
 - - Язык
-  -  
+  - иврит, русский
 
 - - Метки
   - 
@@ -225,7 +231,7 @@ _TB_
   - круг вокруг פנ
 
 - - Координаты
-  - [56.02876375, 29.92264875 "Показать на карте"](https://www.google.com/maps/place/56.02876375, 29.92264875)
+  - [56.02876375, 29.92264875](https://www.google.com/maps/place/56.02876375, 29.92264875 "Показать на карте")
 
 :::
 ::::

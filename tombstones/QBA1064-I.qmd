@@ -1,6 +1,9 @@
 ---
 title: "QBA1064"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Эстер, дочь Йехиэля Цви"
 name-he: "אסתר בת יחיאל צבי"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1064
+[NA](../cemeteries/QBA.html) > QBA1064
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA1064_0.JPG")
 knitr::include_graphics("../images/QBA1064_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -224,7 +226,7 @@ tibble(`Оригинал` = "פנ
   - две звезды Давида; две розетки с цветами; прямоугольная ниша между розетками; две фигурные ниши для текста;
 
 - - Координаты
-  - [41.37050542, 48.50871535 "Показать на карте"](https://www.google.com/maps/place/41.37050542, 48.50871535)
+  - [41.37050542, 48.50871535](https://www.google.com/maps/place/41.37050542, 48.50871535 "Показать на карте")
 
 :::
 ::::

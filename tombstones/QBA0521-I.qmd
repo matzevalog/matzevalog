@@ -1,6 +1,9 @@
 ---
 title: "QBA0521"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ГУРШУМОВ Пинхас, сын Аарона (Агарунович)"
 name-he: "פינחס בן אהרן"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0521
+[NA](../cemeteries/QBA.html) > QBA0521
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0521_1.JPG")
 knitr::include_graphics("../images/QBA0521_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -257,7 +259,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - треугольное завершение с волютами и коньком в форме листка; пять пальметкок по периметру; звезда Давида над текстом эпитафии
 
 - - Координаты
-  - [41.3710281, 48.50778624 "Показать на карте"](https://www.google.com/maps/place/41.3710281, 48.50778624)
+  - [41.3710281, 48.50778624](https://www.google.com/maps/place/41.3710281, 48.50778624 "Показать на карте")
 
 :::
 ::::

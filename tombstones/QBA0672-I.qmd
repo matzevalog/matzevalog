@@ -1,6 +1,9 @@
 ---
 title: "QBA0672"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИЛЬЯГУЕВА Мазалтов, дочь Цви (Мазанто Савевна)"
 name-he: "מזלטוב בת צבי"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0672
+[NA](../cemeteries/QBA.html) > QBA0672
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0672_4.JPG")
 knitr::include_graphics("../images/QBA0672_6.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -224,7 +226,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - треугольное завершение с волютами, растительным мотивом, конёк, пояс с пальметками, звезда Давида на вставке, медальон с фотопортретом, оформленным листьями
 
 - - Координаты
-  - [41.37107617, 48.50840678 "Показать на карте"](https://www.google.com/maps/place/41.37107617, 48.50840678)
+  - [41.37107617, 48.50840678](https://www.google.com/maps/place/41.37107617, 48.50840678 "Показать на карте")
 
 :::
 ::::

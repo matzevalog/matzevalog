@@ -1,6 +1,9 @@
 ---
 title: "NVL0369"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "СОЛОМОНИК Моше, сын Зеева Вольфа (Моисей Вульфович)"
 name-he: "סאלאמאניק משה בן זאב וואלף"
@@ -93,16 +96,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0369.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -215,7 +217,7 @@ tibble(`Оригинал` = "פ֘נ
   -  
 
 - - Координаты
-  - [56.02876217, 29.92264717 "Показать на карте"](https://www.google.com/maps/place/56.02876217, 29.92264717)
+  - [56.02876217, 29.92264717](https://www.google.com/maps/place/56.02876217, 29.92264717 "Показать на карте")
 
 :::
 ::::

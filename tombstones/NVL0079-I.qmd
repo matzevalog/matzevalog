@@ -1,6 +1,9 @@
 ---
 title: "NVL0079"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "РЫВКИН Шевтель Аронович"
 name-he: ""
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0079_0.jpg")
+knitr::include_graphics("../images/NVL0079_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -209,7 +212,7 @@ tibble(`Оригинал` = "Рывкин
   - фото; звезда Давида
 
 - - Координаты
-  - [56.02875411, 29.92263911 "Показать на карте"](https://www.google.com/maps/place/56.02875411, 29.92263911)
+  - [56.02875411, 29.92263911](https://www.google.com/maps/place/56.02875411, 29.92263911 "Показать на карте")
 
 :::
 ::::

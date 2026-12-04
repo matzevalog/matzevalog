@@ -1,6 +1,9 @@
 ---
 title: "QBA0057"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АГАШЯЕВА Рахель, дочь Натаниэля (Рахил Натаниловна)"
 name-he: "רחל בת נתנאל"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0057
+[NA](../cemeteries/QBA.html) > QBA0057
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0057_4.JPG")
 knitr::include_graphics("../images/QBA0057_5.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -227,7 +229,7 @@ _B_
   - звезда Давида на вставке, навершие в виде бутона, гирлянды в виде лент и цветка, витые полуколонны, симметричные цветы по краям таблички
 
 - - Координаты
-  - [41.36994064, 48.50633653 "Показать на карте"](https://www.google.com/maps/place/41.36994064, 48.50633653)
+  - [41.36994064, 48.50633653](https://www.google.com/maps/place/41.36994064, 48.50633653 "Показать на карте")
 
 :::
 ::::

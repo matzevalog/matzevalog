@@ -1,6 +1,9 @@
 ---
 title: "QBA0855"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИЗРАИЛОВА Мазал Тов, дочь Бенциона (Мазанту Бинсионовна)"
 name-he: "מזל טוב בת בנציון"
@@ -86,7 +89,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0855
+[NA](../cemeteries/QBA.html) > QBA0855
 :::
 
 ```{r}
@@ -97,7 +100,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -109,7 +111,7 @@ knitr::include_graphics("../images/QBA0855_4.JPG")
 knitr::include_graphics("../images/QBA0855_5.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -222,7 +224,7 @@ tibble(`Оригинал` = "פנ
   - навершие в виде бутона, стрельчатые арки, витые полуколонны, фотопортрет на медальоне с растительным орнаментом, звезда Давида на вставке для текста
 
 - - Координаты
-  - [41.3712876, 48.50900759 "Показать на карте"](https://www.google.com/maps/place/41.3712876, 48.50900759)
+  - [41.3712876, 48.50900759](https://www.google.com/maps/place/41.3712876, 48.50900759 "Показать на карте")
 
 :::
 ::::

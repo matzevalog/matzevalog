@@ -1,6 +1,9 @@
 ---
 title: "QBA0411"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "НАФТАЛИЕВ Марик, сын Нафтали (Нафталиевич)"
 name-he: "מריכּ בן נפתלי"
@@ -86,7 +89,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0411
+[NA](../cemeteries/QBA.html) > QBA0411
 :::
 
 ```{r}
@@ -97,7 +100,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0411_0.JPG")
 knitr::include_graphics("../images/QBA0411_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -226,7 +228,7 @@ _RV_
   - стела со скошенным верхним краем, на лицевой стороне – портрет и звезда Давида, на обратной стороне – портрет в полный рост. На плите орнаментальная лента с двумя гвоздиками.
 
 - - Координаты
-  - [41.37080845, 48.50764327 "Показать на карте"](https://www.google.com/maps/place/41.37080845, 48.50764327)
+  - [41.37080845, 48.50764327](https://www.google.com/maps/place/41.37080845, 48.50764327 "Показать на карте")
 
 :::
 ::::

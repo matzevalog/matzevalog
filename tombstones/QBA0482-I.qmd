@@ -1,6 +1,9 @@
 ---
 title: "QBA0482"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "НАФТАЛИЕВА Маргалит, дочь Мататьи (Морголут Мататьяевна)"
 name-he: "מרגלית בת מתתיא"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0482
+[NA](../cemeteries/QBA.html) > QBA0482
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0482_1.JPG")
 knitr::include_graphics("../images/QBA0482_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ tibble(`Оригинал` = "פ״נ״
   - навершие со звездой Давида, портал с полуколоннами, фотопортрет на гранитной вставке, звезда Давида на вставке
 
 - - Координаты
-  - [41.37106514, 48.50770442 "Показать на карте"](https://www.google.com/maps/place/41.37106514, 48.50770442)
+  - [41.37106514, 48.50770442](https://www.google.com/maps/place/41.37106514, 48.50770442 "Показать на карте")
 
 :::
 ::::

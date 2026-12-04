@@ -1,6 +1,9 @@
 ---
 title: "QBA0384"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "МАРДАХАЕВ Гаврил Шуминович"
 name-he: ""
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0384
+[NA](../cemeteries/QBA.html) > QBA0384
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0384_1.JPG")
 knitr::include_graphics("../images/QBA0384_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -269,7 +271,7 @@ _RV_
   - звезда Давида, женский портрет на лицевой стороне, на обратной стороне портрет мужчины в буденовке с пятиконечной звездой с серпом и молотом
 
 - - Координаты
-  - [41.3710268, 48.50743286 "Показать на карте"](https://www.google.com/maps/place/41.3710268, 48.50743286)
+  - [41.3710268, 48.50743286](https://www.google.com/maps/place/41.3710268, 48.50743286 "Показать на карте")
 
 :::
 ::::

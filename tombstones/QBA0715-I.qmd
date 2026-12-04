@@ -1,6 +1,9 @@
 ---
 title: "QBA0715"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЕЛИЗАРОВА Техила, дочь Урии (Тейло Уриловна)"
 name-he: "תהלה בת אוריה"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0715
+[NA](../cemeteries/QBA.html) > QBA0715
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0715_1.JPG")
 knitr::include_graphics("../images/QBA0715_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -300,7 +302,7 @@ tibble(`Оригинал` = "פ נ
   - звезда Давида, два портрета на медальонах, один портрет на вставке, по бокам памятника две вазы
 
 - - Координаты
-  - [41.37106812, 48.5086142 "Показать на карте"](https://www.google.com/maps/place/41.37106812, 48.5086142)
+  - [41.37106812, 48.5086142](https://www.google.com/maps/place/41.37106812, 48.5086142 "Показать на карте")
 
 :::
 ::::

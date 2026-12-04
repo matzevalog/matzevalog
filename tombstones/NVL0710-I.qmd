@@ -1,6 +1,9 @@
 ---
 title: "NVL0710"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ЛИВШИЦ Доба Абрамовна"
 name-he: ""
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0710_0.jpg")
+knitr::include_graphics("../images/NVL0710_1.jpg")
+knitr::include_graphics("../images/NVL0710_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -208,7 +212,7 @@ tibble(`Оригинал` = "Лившиц
   -  
 
 - - Координаты
-  - [56.02877167, 29.92265667 "Показать на карте"](https://www.google.com/maps/place/56.02877167, 29.92265667)
+  - [56.02877167, 29.92265667](https://www.google.com/maps/place/56.02877167, 29.92265667 "Показать на карте")
 
 :::
 ::::

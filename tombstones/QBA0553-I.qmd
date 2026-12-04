@@ -1,6 +1,9 @@
 ---
 title: "QBA0553"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШАМАИЛОВА Бести, дочь Йедидии (Едидяевна)"
 name-he: "בסטי בת ידידיה"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0553
+[NA](../cemeteries/QBA.html) > QBA0553
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0553_2.JPG")
 knitr::include_graphics("../images/QBA0553_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -234,7 +236,7 @@ _B_
   - фотопортрет, звезда Давида на вставке, менора на оборотной стороне
 
 - - Координаты
-  - [41.37124851, 48.50793521 "Показать на карте"](https://www.google.com/maps/place/41.37124851, 48.50793521)
+  - [41.37124851, 48.50793521](https://www.google.com/maps/place/41.37124851, 48.50793521 "Показать на карте")
 
 :::
 ::::

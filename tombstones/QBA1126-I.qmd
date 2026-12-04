@@ -1,6 +1,9 @@
 ---
 title: "QBA1126"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Песах, сын Яакова"
 name-he: "פסח בן יעקב"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1126
+[NA](../cemeteries/QBA.html) > QBA1126
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ knitr::include_graphics("../images/QBA1126_0.JPG")
 knitr::include_graphics("../images/QBA1126_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +216,7 @@ tibble(`Оригинал` = "יום שנפטר
   - рамка для текста
 
 - - Координаты
-  - [41.3695829, 48.50729719 "Показать на карте"](https://www.google.com/maps/place/41.3695829, 48.50729719)
+  - [41.3695829, 48.50729719](https://www.google.com/maps/place/41.3695829, 48.50729719 "Показать на карте")
 
 :::
 ::::

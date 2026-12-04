@@ -1,6 +1,9 @@
 ---
 title: "QBA0289"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Песах, сын Мордехая"
 name-he: "פסח בן מרדכי"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0289
+[NA](../cemeteries/QBA.html) > QBA0289
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0289_0.JPG")
 knitr::include_graphics("../images/QBA0289_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -228,7 +230,7 @@ _C_
   - наверху звезда Давида в окружении растительного орнамента; две фигурные ниши для текста; округлое завершение
 
 - - Координаты
-  - [41.37101337, 48.50685792 "Показать на карте"](https://www.google.com/maps/place/41.37101337, 48.50685792)
+  - [41.37101337, 48.50685792](https://www.google.com/maps/place/41.37101337, 48.50685792 "Показать на карте")
 
 :::
 ::::

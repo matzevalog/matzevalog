@@ -1,6 +1,9 @@
 ---
 title: "NVL0146"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "СИГАЛОВ Захар Ефимович"
 name-he: ""
@@ -91,16 +94,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0146_0.jpg")
+knitr::include_graphics("../images/NVL0146_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -156,7 +159,7 @@ tibble(`Оригинал` = "Сигалов
 8/II 1914 - 4/IV 1993
 Помним скорбим
 Жена дети внуки",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 
@@ -209,7 +212,7 @@ tibble(`Оригинал` = "Сигалов
   - оливковая ветвь
 
 - - Координаты
-  - [56.02875597, 29.92264097 "Показать на карте"](https://www.google.com/maps/place/56.02875597, 29.92264097)
+  - [56.02875597, 29.92264097](https://www.google.com/maps/place/56.02875597, 29.92264097 "Показать на карте")
 
 :::
 ::::

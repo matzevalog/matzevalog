@@ -1,6 +1,9 @@
 ---
 title: "QBA0916"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ДАВИДОВ Мордехай, сын Хизкила (Мардахай Хизгилович)"
 name-he: "מרדכי בן חזקיל"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0916
+[NA](../cemeteries/QBA.html) > QBA0916
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0916_3.JPG")
 knitr::include_graphics("../images/QBA0916_4.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פ״ נ״
   - портрет и звезда Давида на лицевой стороне, ростовой портрет на обратной стороне
 
 - - Координаты
-  - [41.37122005, 48.50921596 "Показать на карте"](https://www.google.com/maps/place/41.37122005, 48.50921596)
+  - [41.37122005, 48.50921596](https://www.google.com/maps/place/41.37122005, 48.50921596 "Показать на карте")
 
 :::
 ::::

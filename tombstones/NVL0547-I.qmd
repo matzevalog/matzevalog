@@ -1,6 +1,9 @@
 ---
 title: "NVL0547"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БУТМАН Эстер Мордуховна"
 name-he: ""
@@ -91,16 +94,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0547.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -203,7 +205,7 @@ tibble(`Оригинал` = "Бутман
   -  
 
 - - Координаты
-  - [56.02876714, 29.92265214 "Показать на карте"](https://www.google.com/maps/place/56.02876714, 29.92265214)
+  - [56.02876714, 29.92265214](https://www.google.com/maps/place/56.02876714, 29.92265214 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0783"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИЛЬЯГУЕВ Ильягу Хаимович"
 name-he: ""
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0783
+[NA](../cemeteries/QBA.html) > QBA0783
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0783_1.JPG")
 knitr::include_graphics("../images/QBA0783_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -215,7 +217,7 @@ tibble(`Оригинал` = "Ильягуев
   - треугольное завершение с волютами и растительными мотивами, витые полуколонны, двойной портрет на медальоне
 
 - - Координаты
-  - [41.37118657, 48.50884354 "Показать на карте"](https://www.google.com/maps/place/41.37118657, 48.50884354)
+  - [41.37118657, 48.50884354](https://www.google.com/maps/place/41.37118657, 48.50884354 "Показать на карте")
 
 :::
 ::::

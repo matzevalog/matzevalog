@@ -1,6 +1,9 @@
 ---
 title: "QBA1051"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Гершон, сын Реувена"
 name-he: "גרשון בן ראובן"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1051
+[NA](../cemeteries/QBA.html) > QBA1051
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA1051_2.JPG")
 knitr::include_graphics("../images/QBA1051_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -250,7 +252,7 @@ _C_
   - три фигурные ниши для текста, две фигурные ниши по боковым сторонам памятника
 
 - - Координаты
-  - [41.37054456, 48.50880774 "Показать на карте"](https://www.google.com/maps/place/41.37054456, 48.50880774)
+  - [41.37054456, 48.50880774](https://www.google.com/maps/place/41.37054456, 48.50880774 "Показать на карте")
 
 :::
 ::::

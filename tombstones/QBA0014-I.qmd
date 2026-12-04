@@ -1,6 +1,9 @@
 ---
 title: "QBA0014"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Серах, дочь Эфраима"
 name-he: "שרח בת אפרים"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0014
+[NA](../cemeteries/QBA.html) > QBA0014
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0014.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -236,7 +238,7 @@ _C_
   - три фигурные ниши для текста, две из них наверху - в форме скрижалей, звезда Давида наверху, верхние углы дугообразно скошены вовнутрь
 
 - - Координаты
-  - [41.37073307, 48.50589668 "Показать на карте"](https://www.google.com/maps/place/41.37073307, 48.50589668)
+  - [41.37073307, 48.50589668](https://www.google.com/maps/place/41.37073307, 48.50589668 "Показать на карте")
 
 :::
 ::::

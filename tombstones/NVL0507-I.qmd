@@ -1,6 +1,9 @@
 ---
 title: "NVL0507"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПЕЙСАХОВСКАЯ (ПИСОХОВСКАЯ) Сара Хъене, дочь Исраэля Гирша (Сора Хъена Израилевна)"
 name-he: "שרה כיענע בת ישראל הירש"
@@ -93,16 +96,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0507_0.jpg")
+knitr::include_graphics("../images/NVL0507_1.jpg")
+knitr::include_graphics("../images/NVL0507_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +223,7 @@ _TB_
   -  
 
 - - Координаты
-  - [56.02876603, 29.92265103 "Показать на карте"](https://www.google.com/maps/place/56.02876603, 29.92265103)
+  - [56.02876603, 29.92265103](https://www.google.com/maps/place/56.02876603, 29.92265103 "Показать на карте")
 
 :::
 ::::

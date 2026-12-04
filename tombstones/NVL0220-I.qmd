@@ -1,6 +1,9 @@
 ---
 title: "NVL0220"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "УРИНА Эсфирь Абрамовна"
 name-he: ""
@@ -94,16 +97,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0220_0.jpg")
+knitr::include_graphics("../images/NVL0220_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -194,7 +197,7 @@ tibble(`Оригинал` = "Урина
   - L-образный
 
 - - Материал
-  - габбро-диорит, бетон (бетонный саркофаг, габбро-диоритная стелла)
+  - габбро-диорит, бетон (бетонный саркофаг, габбро-диоритная стела)
 
 - - Размеры
   - 63×90×11  --- стела; ?×50×127  --- саркофаг
@@ -206,7 +209,7 @@ tibble(`Оригинал` = "Урина
   - звезда Давида, рисунок дубовых листьев
 
 - - Координаты
-  - [56.02875803, 29.92264303 "Показать на карте"](https://www.google.com/maps/place/56.02875803, 29.92264303)
+  - [56.02875803, 29.92264303](https://www.google.com/maps/place/56.02875803, 29.92264303 "Показать на карте")
 
 :::
 ::::

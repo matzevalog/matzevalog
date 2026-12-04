@@ -1,6 +1,9 @@
 ---
 title: "QBA0292"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Авшалом, сын Симантова"
 name-he: "אבשלום בן סמנטוב"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0292
+[NA](../cemeteries/QBA.html) > QBA0292
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0292_0.JPG")
 knitr::include_graphics("../images/QBA0292_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -220,7 +222,7 @@ tibble(`Оригинал` = "פ֗נ֗
   - в верхней части звезда Давида с двумя примыкающими ветвями; две фигурные ниши для текста; между ними композиция с двумя медальонами с лепестками и ромбом между ними; в нижней части букет цветов и двумя розетками с факелами по краям
 
 - - Координаты
-  - [41.37080394, 48.50698988 "Показать на карте"](https://www.google.com/maps/place/41.37080394, 48.50698988)
+  - [41.37080394, 48.50698988](https://www.google.com/maps/place/41.37080394, 48.50698988 "Показать на карте")
 
 :::
 ::::

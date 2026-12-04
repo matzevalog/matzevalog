@@ -1,8 +1,11 @@
 ---
 title: "NVL0694"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "КАЧТОВ С., сын Ш."
+name-ru: "КАЧТОВ С. Ш."
 name-he: ""
 year-gr: 1972
 year-he: 0
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0694_0.jpg")
+knitr::include_graphics("../images/NVL0694_1.jpg")
+knitr::include_graphics("../images/NVL0694_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,7 +115,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**КАЧТОВ С., сын Ш.**
+**КАЧТОВ С. Ш.**
 :::
 
 ::: {.name-he-style}
@@ -204,7 +208,7 @@ tibble(`Оригинал` = "Качтов
   -  
 
 - - Координаты
-  - [56.02877125, 29.92265625 "Показать на карте"](https://www.google.com/maps/place/56.02877125, 29.92265625)
+  - [56.02877125, 29.92265625](https://www.google.com/maps/place/56.02877125, 29.92265625 "Показать на карте")
 
 :::
 ::::

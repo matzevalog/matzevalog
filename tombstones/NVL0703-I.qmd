@@ -1,8 +1,11 @@
 ---
 title: "NVL0703"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "ПЕРЛОВА Х., дочь Е."
+name-ru: "ПЕРЛОВА Х. Е."
 name-he: ""
 year-gr: 1988
 year-he: 0
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0703_0.jpg")
+knitr::include_graphics("../images/NVL0703_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,7 +114,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**ПЕРЛОВА Х., дочь Е.**
+**ПЕРЛОВА Х. Е.**
 :::
 
 ::: {.name-he-style}
@@ -204,7 +207,7 @@ tibble(`Оригинал` = "Перлова
   - звезда Давида
 
 - - Координаты
-  - [56.02877147, 29.92265647 "Показать на карте"](https://www.google.com/maps/place/56.02877147, 29.92265647)
+  - [56.02877147, 29.92265647](https://www.google.com/maps/place/56.02877147, 29.92265647 "Показать на карте")
 
 :::
 ::::

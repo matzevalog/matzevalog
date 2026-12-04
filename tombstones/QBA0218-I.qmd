@@ -1,6 +1,9 @@
 ---
 title: "QBA0218"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИЗЯГУЕВ Гад, сын Песаха (Год Писахович)"
 name-he: "גד בן פסח"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0218
+[NA](../cemeteries/QBA.html) > QBA0218
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0218_4.JPG")
 knitr::include_graphics("../images/QBA0218_5.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פ״ נ״
   - стела: архитектурное навершие увенчанное звездой Давида, два портала с полукруглым завершением, опирающемся на витые полуколонны, по бокам орнамент в виде цветов, звезда Давида и портрет на вставке. плита:орнамент из листьев по краю, растительный мотив повторенный три раза в центре
 
 - - Координаты
-  - [41.37019522, 48.50686178 "Показать на карте"](https://www.google.com/maps/place/41.37019522, 48.50686178)
+  - [41.37019522, 48.50686178](https://www.google.com/maps/place/41.37019522, 48.50686178 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0676"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЯКУБОВА Гизюль, дочь Ицхака (Гызыл Исаковна)"
 name-he: "גיזול בת יצחק"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0676
+[NA](../cemeteries/QBA.html) > QBA0676
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0676_2.JPG")
 knitr::include_graphics("../images/QBA0676_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ _B_
   - две вазы, два цветка на плите, фотопортрет женщины с подвеской в виде звезды Давида, на стеле и еще одна звезда Давида, менора на обратной стороне
 
 - - Координаты
-  - [41.37117392, 48.50842835 "Показать на карте"](https://www.google.com/maps/place/41.37117392, 48.50842835)
+  - [41.37117392, 48.50842835](https://www.google.com/maps/place/41.37117392, 48.50842835 "Показать на карте")
 
 :::
 ::::

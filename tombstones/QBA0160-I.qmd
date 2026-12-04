@@ -1,6 +1,9 @@
 ---
 title: "QBA0160"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Беньямин, сын Йосефа (Бинямин)"
 name-he: "בנימין בן יוסף"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0160
+[NA](../cemeteries/QBA.html) > QBA0160
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -100,7 +102,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0160.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -211,7 +213,7 @@ tibble(`Оригинал` = "פ״נ הבחור היקר
   - полукруглое завершение, рамка
 
 - - Координаты
-  - [41.37029046, 48.50650345 "Показать на карте"](https://www.google.com/maps/place/41.37029046, 48.50650345)
+  - [41.37029046, 48.50650345](https://www.google.com/maps/place/41.37029046, 48.50650345 "Показать на карте")
 
 :::
 ::::

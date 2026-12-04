@@ -1,8 +1,11 @@
 ---
 title: "NVL0376"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "ДОНСКАЯ Р., дочь Б."
+name-ru: "ДОНСКАЯ Р. Б."
 name-he: ""
 year-gr: 1965
 year-he: 0
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0376_0.jpg")
+knitr::include_graphics("../images/NVL0376_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,7 +114,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**ДОНСКАЯ Р., дочь Б.**
+**ДОНСКАЯ Р. Б.**
 :::
 
 ::: {.name-he-style}
@@ -202,7 +205,7 @@ tibble(`Оригинал` = "Донская Р.Б.
   - фотография
 
 - - Координаты
-  - [56.02876236, 29.92264736 "Показать на карте"](https://www.google.com/maps/place/56.02876236, 29.92264736)
+  - [56.02876236, 29.92264736](https://www.google.com/maps/place/56.02876236, 29.92264736 "Показать на карте")
 
 :::
 ::::

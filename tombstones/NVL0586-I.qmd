@@ -1,8 +1,11 @@
 ---
 title: "NVL0586"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "ЛИОЗНОВА Х., дочь Ю."
+name-ru: "ЛИОЗНОВА Х. Ю."
 name-he: ""
 year-gr: 1959
 year-he: 0
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0586_0.jpg")
+knitr::include_graphics("../images/NVL0586_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,7 +114,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**ЛИОЗНОВА Х., дочь Ю.**
+**ЛИОЗНОВА Х. Ю.**
 :::
 
 ::: {.name-he-style}
@@ -204,7 +207,7 @@ tibble(`Оригинал` = "Лиознова
   - звезда Давида
 
 - - Координаты
-  - [56.02876822, 29.92265322 "Показать на карте"](https://www.google.com/maps/place/56.02876822, 29.92265322)
+  - [56.02876822, 29.92265322](https://www.google.com/maps/place/56.02876822, 29.92265322 "Показать на карте")
 
 :::
 ::::

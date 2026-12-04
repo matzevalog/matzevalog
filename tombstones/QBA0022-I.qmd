@@ -1,6 +1,9 @@
 ---
 title: "QBA0022"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Беньямин, сын Ицхака (Бинямин)"
 name-he: "בנימין בן יצחק"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0022
+[NA](../cemeteries/QBA.html) > QBA0022
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0022.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +220,7 @@ tibble(`Оригинал` = "פנ נקבר
   - три ниши для текста, две верхние - в форме скрижалей, рамка по краю, в верхней части - звезда Давида
 
 - - Координаты
-  - [41.37080009, 48.50592374 "Показать на карте"](https://www.google.com/maps/place/41.37080009, 48.50592374)
+  - [41.37080009, 48.50592374](https://www.google.com/maps/place/41.37080009, 48.50592374 "Показать на карте")
 
 :::
 ::::

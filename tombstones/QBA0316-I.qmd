@@ -1,6 +1,9 @@
 ---
 title: "QBA0316"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШАМАИЛОВА Ципора, дочь Цви (Сипуро Савиевна)"
 name-he: "צפורה בת צבי"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0316
+[NA](../cemeteries/QBA.html) > QBA0316
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0316_2.JPG")
 knitr::include_graphics("../images/QBA0316_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -226,7 +228,7 @@ tibble(`Оригинал` = "צפרה בת צבי
   - навершие с волютами с растительными орнаментами и звездой Давиду наверху; керамический медальон с фотопортретом женщины с золотой окантовкой и растительным орнаментом
 
 - - Координаты
-  - [41.37062431, 48.50723637 "Показать на карте"](https://www.google.com/maps/place/41.37062431, 48.50723637)
+  - [41.37062431, 48.50723637](https://www.google.com/maps/place/41.37062431, 48.50723637 "Показать на карте")
 
 :::
 ::::

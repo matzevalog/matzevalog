@@ -1,6 +1,9 @@
 ---
 title: "NVL0382"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "АЗЕРНИКОВА Рахель, дочь Хаима Шмуэля (Рахиль Самуиловна)"
 name-he: "רחל בת חיים שמואל"
@@ -95,16 +98,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0382_0.jpg")
+knitr::include_graphics("../images/NVL0382_1.jpg")
+knitr::include_graphics("../images/NVL0382_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +221,7 @@ tibble(`Оригинал` = "פנ
   - магендовид, фотография, две оливковые ветви
 
 - - Координаты
-  - [56.02876253, 29.92264753 "Показать на карте"](https://www.google.com/maps/place/56.02876253, 29.92264753)
+  - [56.02876253, 29.92264753](https://www.google.com/maps/place/56.02876253, 29.92264753 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA1059"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Шмуэль, сын Имануэля"
 name-he: "שמואל בן עימנואל"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1059
+[NA](../cemeteries/QBA.html) > QBA1059
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA1059_0.jpg")
 knitr::include_graphics("../images/QBA1059_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -227,7 +229,7 @@ tibble(`Оригинал` = "פה נטמן
   - две фигурные ниши для текста, звезда Давида, растительные розетки, растительный орнамент между нишами
 
 - - Координаты
-  - [41.37049682, 48.50878445 "Показать на карте"](https://www.google.com/maps/place/41.37049682, 48.50878445)
+  - [41.37049682, 48.50878445](https://www.google.com/maps/place/41.37049682, 48.50878445 "Показать на карте")
 
 :::
 ::::

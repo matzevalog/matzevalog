@@ -1,6 +1,9 @@
 ---
 title: "QBA0343"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИЗРАЕВ Шимон, сын Мордехая (Шумун Мардахаевич)"
 name-he: "שמעון בן מרדכי"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0343
+[NA](../cemeteries/QBA.html) > QBA0343
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0343_1.JPG")
 knitr::include_graphics("../images/QBA0343_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -222,7 +224,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - треугольное завершение с коньком и растительным орнаментом и плечиками, витыми полуколоннами, мраморная вставка с текстом м звездой Давида
 
 - - Координаты
-  - [41.37070124, 48.50739478 "Показать на карте"](https://www.google.com/maps/place/41.37070124, 48.50739478)
+  - [41.37070124, 48.50739478](https://www.google.com/maps/place/41.37070124, 48.50739478 "Показать на карте")
 
 :::
 ::::

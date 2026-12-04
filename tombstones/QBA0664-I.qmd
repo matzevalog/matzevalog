@@ -1,6 +1,9 @@
 ---
 title: "QBA0664"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АВШАЛУМОВА Бария, дочь Уриэля (Бария Уриловна)"
 name-he: "בריה בת אוריאל"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0664
+[NA](../cemeteries/QBA.html) > QBA0664
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0664_1.JPG")
 knitr::include_graphics("../images/QBA0664_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ tibble(`Оригинал` = "פ״ נ
   - навершие со звездой Давида на постаменте; портал со звездой Давида внутри; четыре витые полуколонны; по бокам с справа и слева, а также с обратной стороны портал; гранитная вставка с портретом и текстом эпитафии; звезда Давида в правом верхнем углу
 
 - - Координаты
-  - [41.37100315, 48.50840566 "Показать на карте"](https://www.google.com/maps/place/41.37100315, 48.50840566)
+  - [41.37100315, 48.50840566](https://www.google.com/maps/place/41.37100315, 48.50840566 "Показать на карте")
 
 :::
 ::::

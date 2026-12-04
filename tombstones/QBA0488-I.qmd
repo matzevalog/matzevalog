@@ -1,6 +1,9 @@
 ---
 title: "QBA0488"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Ханания, сын Азарии"
 name-he: "חנניה בן עזריה"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0488
+[NA](../cemeteries/QBA.html) > QBA0488
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ knitr::include_graphics("../images/QBA0488_1.JPG")
 knitr::include_graphics("../images/QBA0488_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -222,7 +224,7 @@ tibble(`Оригинал` = "פ״נ
   - округлое завершение, звезда Давида, две фигурные ниши для текста, три звезды Давида между ними
 
 - - Координаты
-  - [41.37090741, 48.50772828 "Показать на карте"](https://www.google.com/maps/place/41.37090741, 48.50772828)
+  - [41.37090741, 48.50772828](https://www.google.com/maps/place/41.37090741, 48.50772828 "Показать на карте")
 
 :::
 ::::

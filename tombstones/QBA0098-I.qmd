@@ -1,6 +1,9 @@
 ---
 title: "QBA0098"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ГИЛИЛОВА Рахель, дочь Шломо (Рахил Шальмиевна)"
 name-he: "רחל בת שלמה"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0098
+[NA](../cemeteries/QBA.html) > QBA0098
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0098_1.JPG")
 knitr::include_graphics("../images/QBA0098_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -257,7 +259,7 @@ tibble(`Оригинал` = "רחל בת שלמה נ״ע
   - трегульное завершение, оформленное растительным орнаментом, пальметки по периметру в верхней части стелы, звезда Давида, окрашенная золотым
 
 - - Координаты
-  - [41.37017802, 48.50648105 "Показать на карте"](https://www.google.com/maps/place/41.37017802, 48.50648105)
+  - [41.37017802, 48.50648105](https://www.google.com/maps/place/41.37017802, 48.50648105 "Показать на карте")
 
 :::
 ::::

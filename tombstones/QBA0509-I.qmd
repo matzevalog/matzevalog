@@ -1,6 +1,9 @@
 ---
 title: "QBA0509"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Михаэль, сын Иакова"
 name-he: "מיכאל בן יעקב"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0509
+[NA](../cemeteries/QBA.html) > QBA0509
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ knitr::include_graphics("../images/QBA0509_1.JPG")
 knitr::include_graphics("../images/QBA0509_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -233,7 +235,7 @@ _C_
   - полукруглое завершение; портал со звездой Давида в нем; два портала с началом текста эпитафии.
 
 - - Координаты
-  - [41.37070918, 48.50791005 "Показать на карте"](https://www.google.com/maps/place/41.37070918, 48.50791005)
+  - [41.37070918, 48.50791005](https://www.google.com/maps/place/41.37070918, 48.50791005 "Показать на карте")
 
 :::
 ::::

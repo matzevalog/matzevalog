@@ -1,6 +1,9 @@
 ---
 title: "QBA0104"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИЛЯГУЕВ Исраэль, сын Элияху (Исраил Илягуевич)"
 name-he: "ישראל בן אליהו"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0104
+[NA](../cemeteries/QBA.html) > QBA0104
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ knitr::include_graphics("../images/QBA0104_0.JPG")
 knitr::include_graphics("../images/QBA0104_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - звезда Давида на вставке
 
 - - Координаты
-  - [41.37001595, 48.50651296 "Показать на карте"](https://www.google.com/maps/place/41.37001595, 48.50651296)
+  - [41.37001595, 48.50651296](https://www.google.com/maps/place/41.37001595, 48.50651296 "Показать на карте")
 
 :::
 ::::

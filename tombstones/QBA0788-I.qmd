@@ -1,6 +1,9 @@
 ---
 title: "QBA0788"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Менаше Цион, сын Сасона"
 name-he: "מנשה ציון בן ששון"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0788
+[NA](../cemeteries/QBA.html) > QBA0788
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0788_1.JPG")
 knitr::include_graphics("../images/QBA0788_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -225,7 +227,7 @@ tibble(`Оригинал` = "פה נטמנו
   - округлое завершение со звездой Давида и растительным мотивом, две фигурные вставки для текста
 
 - - Координаты
-  - [41.37107656, 48.50886044 "Показать на карте"](https://www.google.com/maps/place/41.37107656, 48.50886044)
+  - [41.37107656, 48.50886044](https://www.google.com/maps/place/41.37107656, 48.50886044 "Показать на карте")
 
 :::
 ::::

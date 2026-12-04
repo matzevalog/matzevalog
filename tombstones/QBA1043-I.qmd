@@ -1,6 +1,9 @@
 ---
 title: "QBA1043"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Мордехай, сын Ноаха (Мардахай Нувахович)"
 name-he: "מרדכי בן נוח"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1043
+[NA](../cemeteries/QBA.html) > QBA1043
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA1043_2.JPG")
 knitr::include_graphics("../images/QBA1043_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -227,7 +229,7 @@ tibble(`Оригинал` = "פ֗ נ֗
   - фигурное навершие со звездой Давида, полукруглый портал на полуколоннах, резные рамки по бокам стелы
 
 - - Координаты
-  - [41.37072459, 48.50875226 "Показать на карте"](https://www.google.com/maps/place/41.37072459, 48.50875226)
+  - [41.37072459, 48.50875226](https://www.google.com/maps/place/41.37072459, 48.50875226 "Показать на карте")
 
 :::
 ::::

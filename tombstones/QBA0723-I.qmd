@@ -1,6 +1,9 @@
 ---
 title: "QBA0723"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Гозоргюль, дочь Гершона Хаима (Гузургул)"
 name-he: "גוזורגול בת גרשון חיים"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0723
+[NA](../cemeteries/QBA.html) > QBA0723
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0723.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -209,7 +211,7 @@ tibble(`Оригинал` = "אשה יקרה
   - звезда Давида, полукруглое завершение с плечиками
 
 - - Координаты
-  - [41.37098764, 48.50865922 "Показать на карте"](https://www.google.com/maps/place/41.37098764, 48.50865922)
+  - [41.37098764, 48.50865922](https://www.google.com/maps/place/41.37098764, 48.50865922 "Показать на карте")
 
 :::
 ::::

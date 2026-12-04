@@ -1,6 +1,9 @@
 ---
 title: "QBA0340"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Йохай, сын Шимона"
 name-he: "יוחאי בן שמעון"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0340
+[NA](../cemeteries/QBA.html) > QBA0340
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -100,7 +102,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0340.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פה
   - треугольное завершение с плечиками и фигурная рамка для текста с орнаментом
 
 - - Координаты
-  - [41.37071295, 48.50735334 "Показать на карте"](https://www.google.com/maps/place/41.37071295, 48.50735334)
+  - [41.37071295, 48.50735334](https://www.google.com/maps/place/41.37071295, 48.50735334 "Показать на карте")
 
 :::
 ::::

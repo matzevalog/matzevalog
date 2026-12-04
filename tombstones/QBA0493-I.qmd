@@ -1,6 +1,9 @@
 ---
 title: "QBA0493"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЕЛИЗАРОВА Мазанту, дочь Цви (Севиевна)"
 name-he: "מזנטוב בת צבי"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0493
+[NA](../cemeteries/QBA.html) > QBA0493
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0493_1.JPG")
 knitr::include_graphics("../images/QBA0493_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -227,7 +229,7 @@ _B_
   - портрет женщины; золотая гравировка эпитафии; две скрещенных гвоздики на плите; звезда Давида на лицевой стороне стелы; на оборотной стороне золотая менора с огнями; металлический светильник (не прикрепленный) на плите слева; гранитная ваза справа от плиты
 
 - - Координаты
-  - [41.37114921, 48.5077486 "Показать на карте"](https://www.google.com/maps/place/41.37114921, 48.5077486)
+  - [41.37114921, 48.5077486](https://www.google.com/maps/place/41.37114921, 48.5077486 "Показать на карте")
 
 :::
 ::::

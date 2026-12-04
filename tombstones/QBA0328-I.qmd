@@ -1,6 +1,9 @@
 ---
 title: "QBA0328"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИСАКОВ Ицхак, сын Исраэля (Исак Исрайлович)"
 name-he: "יצחק בן ישראל"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0328
+[NA](../cemeteries/QBA.html) > QBA0328
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0328_1.JPG")
 knitr::include_graphics("../images/QBA0328_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -224,7 +226,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - фигурное навершие со звездой Давида; фотопортрет с позолоченной окантовкой в многослойном портале; полуколонны; звезда Давида в верхней части мраморной таблички с текстом
 
 - - Координаты
-  - [41.37055226, 48.50741852 "Показать на карте"](https://www.google.com/maps/place/41.37055226, 48.50741852)
+  - [41.37055226, 48.50741852](https://www.google.com/maps/place/41.37055226, 48.50741852 "Показать на карте")
 
 :::
 ::::

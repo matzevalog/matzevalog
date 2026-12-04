@@ -1,6 +1,9 @@
 ---
 title: "QBA0958"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ГУРШУМОВ Авнил, сын Асафа (Асафович)"
 name-he: "אבניל בן אסף"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0958
+[NA](../cemeteries/QBA.html) > QBA0958
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0958_3.JPG")
 knitr::include_graphics("../images/QBA0958_4.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -227,7 +229,7 @@ _B_
   - ваза, портрет и звезда Давида на стеле, менора с обратной стороны
 
 - - Координаты
-  - [41.37130437, 48.50951272 "Показать на карте"](https://www.google.com/maps/place/41.37130437, 48.50951272)
+  - [41.37130437, 48.50951272](https://www.google.com/maps/place/41.37130437, 48.50951272 "Показать на карте")
 
 :::
 ::::

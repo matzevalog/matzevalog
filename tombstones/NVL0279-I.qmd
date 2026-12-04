@@ -1,14 +1,17 @@
 ---
 title: "NVL0279"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "СЛУЦКИТ (СЛУЦКАЯ) Малка Моше Дова (Мария Моисеевна)"
-name-he: "סלוצקית מלכה משה דוד"
+name-ru: "СЛУЦКИТ (СЛУЦКАЯ) Малка, дочь Моше Дова (Мария Моисеевна)"
+name-he: "סלוצקית מלכה בת משה דוד"
 year-gr: 1970
 year-he: 5731
 categories:
   - c:NVL
-  - g: 
+  - g:женский
   - tt:L-образный
 
   - l:русский
@@ -94,16 +97,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0279_0.jpg")
+knitr::include_graphics("../images/NVL0279_1.jpg")
+knitr::include_graphics("../images/NVL0279_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -113,11 +117,11 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**СЛУЦКИТ (СЛУЦКАЯ) Малка Моше Дова (Мария Моисеевна)**
+**СЛУЦКИТ (СЛУЦКАЯ) Малка, дочь Моше Дова (Мария Моисеевна)**
 :::
 
 ::: {.name-he-style}
-סלוצקית מלכה משה דוד
+סלוצקית מלכה בת משה דוד
 :::
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
@@ -218,7 +222,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - звезда Давида
 
 - - Координаты
-  - [56.02875967, 29.92264467 "Показать на карте"](https://www.google.com/maps/place/56.02875967, 29.92264467)
+  - [56.02875967, 29.92264467](https://www.google.com/maps/place/56.02875967, 29.92264467 "Показать на карте")
 
 :::
 ::::

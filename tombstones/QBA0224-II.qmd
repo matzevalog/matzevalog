@@ -1,6 +1,9 @@
 ---
 title: "QBA0224"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АБРАМОВ Абрам Юсуфович"
 name-he: ""
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0224
+[NA](../cemeteries/QBA.html) > QBA0224
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -108,7 +110,7 @@ knitr::include_graphics("../images/QBA0224_2.JPG")
 knitr::include_graphics("../images/QBA0224_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -317,7 +319,7 @@ _B_
   - архитектурное навершие увенчанное бутоном, орнаментальный пояс с пальметками и мотивом листьев, три портрета на медальонах, цветочные гирлянды с лентами, звезда Давида на вставке, витые грани у лицевой стороны стелы, у нижнего текста с двух сторон рельефы цветов, над этой вставкой орнаментальный пояс с мотивом листьев, под вставкой орнаментальный пояс с треугольными мотивами
 
 - - Координаты
-  - [41.37007952, 48.50699315 "Показать на карте"](https://www.google.com/maps/place/41.37007952, 48.50699315)
+  - [41.37007952, 48.50699315](https://www.google.com/maps/place/41.37007952, 48.50699315 "Показать на карте")
 
 :::
 ::::

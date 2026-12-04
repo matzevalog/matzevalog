@@ -1,6 +1,9 @@
 ---
 title: "QBA0112"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "СУРШУМОВА Тамар, дочь Нисана (Томор Нисоновна)"
 name-he: "תמר בת ניסן"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0112
+[NA](../cemeteries/QBA.html) > QBA0112
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0112_0.JPG")
 knitr::include_graphics("../images/QBA0112_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -220,7 +222,7 @@ tibble(`Оригинал` = "פנ האשה
   - фигурная ниша с текстом, две пустые ниши, напоминающие скрижали, полукруглое завершение со звездой Давида
 
 - - Координаты
-  - [41.3697737, 48.50652969 "Показать на карте"](https://www.google.com/maps/place/41.3697737, 48.50652969)
+  - [41.3697737, 48.50652969](https://www.google.com/maps/place/41.3697737, 48.50652969 "Показать на карте")
 
 :::
 ::::

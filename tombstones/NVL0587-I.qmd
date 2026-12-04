@@ -1,6 +1,9 @@
 ---
 title: "NVL0587"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "МИНЦ Марьяся Эта Мовшевна"
 name-he: ""
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0587_0.jpg")
+knitr::include_graphics("../images/NVL0587_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -209,7 +212,7 @@ tibble(`Оригинал` = "פ נ
   - звезда Давида под буквами פנ
 
 - - Координаты
-  - [56.02876825, 29.92265325 "Показать на карте"](https://www.google.com/maps/place/56.02876825, 29.92265325)
+  - [56.02876825, 29.92265325](https://www.google.com/maps/place/56.02876825, 29.92265325 "Показать на карте")
 
 :::
 ::::

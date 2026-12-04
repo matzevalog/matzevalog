@@ -1,6 +1,9 @@
 ---
 title: "QBA0846"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АБРАМОВ Рафаэль, сын Йосефа (Рафоил Юсуфович)"
 name-he: "רפאל בן יוסף"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0846
+[NA](../cemeteries/QBA.html) > QBA0846
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0846_1.JPG")
 knitr::include_graphics("../images/QBA0846_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -216,7 +218,7 @@ tibble(`Оригинал` = "פ נ
   - треугольное завершение с волютами и растительными мотивами, конек, ниже звезда Давида, пояс с пальметками, витые полуколонны, звезда Давида на вставке для текста
 
 - - Координаты
-  - [41.37118536, 48.50899068 "Показать на карте"](https://www.google.com/maps/place/41.37118536, 48.50899068)
+  - [41.37118536, 48.50899068](https://www.google.com/maps/place/41.37118536, 48.50899068 "Показать на карте")
 
 :::
 ::::

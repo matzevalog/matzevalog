@@ -1,6 +1,9 @@
 ---
 title: "QBA1121"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Йосеф, сын Захарила"
 name-he: "יוסף בן זכריל"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1121
+[NA](../cemeteries/QBA.html) > QBA1121
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA1121.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +216,7 @@ tibble(`Оригинал` = "פה נקבר ה׳
   -  
 
 - - Координаты
-  - [41.36978284, 48.50716257 "Показать на карте"](https://www.google.com/maps/place/41.36978284, 48.50716257)
+  - [41.36978284, 48.50716257](https://www.google.com/maps/place/41.36978284, 48.50716257 "Показать на карте")
 
 :::
 ::::

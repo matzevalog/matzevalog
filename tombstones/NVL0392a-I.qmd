@@ -1,6 +1,9 @@
 ---
 title: "NVL0392a"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "Рахель"
 name-he: "רחל"
@@ -11,7 +14,8 @@ categories:
   - g:женский
   - tt:стела
 
-
+  - l:иврит
+  - l:русский
 
   - m:гранит
 
@@ -91,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -100,7 +103,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/No_photo.png")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -185,7 +188,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Язык
-  -  
+  - иврит, русский
 
 - - Метки
   - 
@@ -213,7 +216,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.02876281, 29.92264781 "Показать на карте"](https://www.google.com/maps/place/56.02876281, 29.92264781)
+  - [56.02876281, 29.92264781](https://www.google.com/maps/place/56.02876281, 29.92264781 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "NVL0555"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БРЕСЛОВА Хая, дочь Авраама Цви (Гиршевна)"
 name-he: "ברעסלאוו חיה בת אברהם צבי"
@@ -13,7 +16,7 @@ categories:
 
   - l:иврит
   - l:русский
-  - d:-
+
   - m:гранит
   - m:мозаичный бетон
 
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0555_0.jpg")
+knitr::include_graphics("../images/NVL0555_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -209,13 +212,13 @@ tibble(`Оригинал` = "האש[ה הצ] חיה
   - 52×38×12  --- стела; ?×55×152  --- саркофаг
 
 - - Тип декора
-  - -
+  -  
 
 - - Элементы декора
-  - место для фото
+  -  
 
 - - Координаты
-  - [56.02876736, 29.92265236 "Показать на карте"](https://www.google.com/maps/place/56.02876736, 29.92265236)
+  - [56.02876736, 29.92265236](https://www.google.com/maps/place/56.02876736, 29.92265236 "Показать на карте")
 
 :::
 ::::

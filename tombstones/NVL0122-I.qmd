@@ -1,6 +1,9 @@
 ---
 title: "NVL0122"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПАЛЬЦЕВА Фруза Григорьевна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0122_0.jpg")
+knitr::include_graphics("../images/NVL0122_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -157,7 +160,7 @@ tibble(`Оригинал` = "Пальцева
 15/I 1901 - 25/I 1982
 Дорогой матери
 от сыновей",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 
@@ -210,7 +213,7 @@ tibble(`Оригинал` = "Пальцева
   - фотография и изображение оливковой ветви
 
 - - Координаты
-  - [56.02875531, 29.92264031 "Показать на карте"](https://www.google.com/maps/place/56.02875531, 29.92264031)
+  - [56.02875531, 29.92264031](https://www.google.com/maps/place/56.02875531, 29.92264031 "Показать на карте")
 
 :::
 ::::

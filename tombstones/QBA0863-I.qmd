@@ -1,6 +1,9 @@
 ---
 title: "QBA0863"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИСАКОВ Бабайкуна, сын Ицхака (Бабайхуна Исакович)"
 name-he: "בבאיכונה בן יצחק"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0863
+[NA](../cemeteries/QBA.html) > QBA0863
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0863_2.JPG")
 knitr::include_graphics("../images/QBA0863_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -222,7 +224,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - фигурное завершение с волютами и растительным мотивом, конек, фотопортрет на медальоне, пальметки, звезда Давида на вставке
 
 - - Координаты
-  - [41.37118226, 48.50902833 "Показать на карте"](https://www.google.com/maps/place/41.37118226, 48.50902833)
+  - [41.37118226, 48.50902833](https://www.google.com/maps/place/41.37118226, 48.50902833 "Показать на карте")
 
 :::
 ::::

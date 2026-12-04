@@ -1,6 +1,9 @@
 ---
 title: "QBA0413"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "РАФИЛОВ Йешуве, сын Йеши (Юшва Ешаович)"
 name-he: "ישובה בן ישע"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0413
+[NA](../cemeteries/QBA.html) > QBA0413
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0413_1.JPG")
 knitr::include_graphics("../images/QBA0413_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -223,7 +225,7 @@ _B_
   - архитектурное навершие со звездой Давида, полукруглая арка на витых полуколоннах, портрет на верхней гранитной вставке и звезда Давида и растительная композиция  на текстовой вставке.
 
 - - Координаты
-  - [41.37076544, 48.50765017 "Показать на карте"](https://www.google.com/maps/place/41.37076544, 48.50765017)
+  - [41.37076544, 48.50765017](https://www.google.com/maps/place/41.37076544, 48.50765017 "Показать на карте")
 
 :::
 ::::

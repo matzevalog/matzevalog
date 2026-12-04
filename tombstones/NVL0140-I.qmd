@@ -1,6 +1,9 @@
 ---
 title: "NVL0140"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БОГДАНОВА Анна Семёновна"
 name-he: ""
@@ -8,7 +11,7 @@ year-gr: 2010
 year-he: 0
 categories:
   - c:NVL
-  - g:F
+  - g:женский
   - tt:L-образный
 
   - l:русский
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0140_0.jpg")
+knitr::include_graphics("../images/NVL0140_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -157,7 +160,7 @@ tibble(`Оригинал` = "Богданова
 24.03.1949 - 07.03.2010
 Помним любим
 скорбим",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 
@@ -210,7 +213,7 @@ tibble(`Оригинал` = "Богданова
   - звезда Давида и берёзовая ветвь
 
 - - Координаты
-  - [56.02875581, 29.92264081 "Показать на карте"](https://www.google.com/maps/place/56.02875581, 29.92264081)
+  - [56.02875581, 29.92264081](https://www.google.com/maps/place/56.02875581, 29.92264081 "Показать на карте")
 
 :::
 ::::

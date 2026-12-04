@@ -1,6 +1,9 @@
 ---
 title: "QBA0100"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "НИСАНОВ Менахем, сын Нисана (Минахим)"
 name-he: "מנחם בן ניסן"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0100
+[NA](../cemeteries/QBA.html) > QBA0100
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0100_2.JPG")
 knitr::include_graphics("../images/QBA0100_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - архитектурное навершие, витые полуколонны по всем граням, звезда Давида на стеле
 
 - - Координаты
-  - [41.37013436, 48.50648095 "Показать на карте"](https://www.google.com/maps/place/41.37013436, 48.50648095)
+  - [41.37013436, 48.50648095](https://www.google.com/maps/place/41.37013436, 48.50648095 "Показать на карте")
 
 :::
 ::::

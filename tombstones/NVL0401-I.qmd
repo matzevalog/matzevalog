@@ -1,6 +1,9 @@
 ---
 title: "NVL0401"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ШРИРО Хаим Лейбович"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0401_0.jpg")
+knitr::include_graphics("../images/NVL0401_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -206,7 +209,7 @@ tibble(`Оригинал` = "פ נ
   - звезда Давида между букв פנ
 
 - - Координаты
-  - [56.02876306, 29.92264806 "Показать на карте"](https://www.google.com/maps/place/56.02876306, 29.92264806)
+  - [56.02876306, 29.92264806](https://www.google.com/maps/place/56.02876306, 29.92264806 "Показать на карте")
 
 :::
 ::::

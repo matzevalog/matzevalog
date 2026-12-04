@@ -1,6 +1,9 @@
 ---
 title: "QBA0351"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "РАБИЗАНОВИЧ Эсфир, дочь Наума (Наумовна)"
 name-he: "אספיר בת נאום"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0351
+[NA](../cemeteries/QBA.html) > QBA0351
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0351_2.JPG")
 knitr::include_graphics("../images/QBA0351_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -218,7 +220,7 @@ tibble(`Оригинал` = "פ״נ״
   - рамка, звезда Давида, портрет на тёмной вставке, звезда Давида на текстовой вставке, два цветка в основании: один склонился, второй сломан
 
 - - Координаты
-  - [41.37124841, 48.50731252 "Показать на карте"](https://www.google.com/maps/place/41.37124841, 48.50731252)
+  - [41.37124841, 48.50731252](https://www.google.com/maps/place/41.37124841, 48.50731252 "Показать на карте")
 
 :::
 ::::

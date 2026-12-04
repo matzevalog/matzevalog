@@ -1,6 +1,9 @@
 ---
 title: "QBA0872"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АГИВАЕВА Гюзюль, дочь Авшалома (Гызыл Авшалумовна)"
 name-he: "גוזול בת אבשלום"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0872
+[NA](../cemeteries/QBA.html) > QBA0872
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0872_2.JPG")
 knitr::include_graphics("../images/QBA0872_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -226,7 +228,7 @@ _B_
   - звезда Давида и фотопортрет на лицевой стороне,менора на оборотной стороне, ваза
 
 - - Координаты
-  - [41.37133275, 48.50904758 "Показать на карте"](https://www.google.com/maps/place/41.37133275, 48.50904758)
+  - [41.37133275, 48.50904758](https://www.google.com/maps/place/41.37133275, 48.50904758 "Показать на карте")
 
 :::
 ::::

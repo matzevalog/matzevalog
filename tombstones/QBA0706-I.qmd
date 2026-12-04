@@ -1,6 +1,9 @@
 ---
 title: "QBA0706"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЕЛЕЗАРОВА Антонина, дочь Анталии (Антонина Анатольевна)"
 name-he: "אנתניינא בת אנתליא"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0706
+[NA](../cemeteries/QBA.html) > QBA0706
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0706_1.JPG")
 knitr::include_graphics("../images/QBA0706_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -220,7 +222,7 @@ tibble(`Оригинал` = "אנתניינא בת אנתליא
   - архитектурное навершие с бутоном, на блоке с гирляндой из лент и листьев, полукруглая арка на витых полуколоннах, звезда Давида на вставке с портретом на стеле
 
 - - Координаты
-  - [41.37121376, 48.50861488 "Показать на карте"](https://www.google.com/maps/place/41.37121376, 48.50861488)
+  - [41.37121376, 48.50861488](https://www.google.com/maps/place/41.37121376, 48.50861488 "Показать на карте")
 
 :::
 ::::

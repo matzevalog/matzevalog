@@ -1,6 +1,9 @@
 ---
 title: "QBA0061"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Сасон, сын Мордехая (Сасун)"
 name-he: "ששון בן מרדכי"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0061
+[NA](../cemeteries/QBA.html) > QBA0061
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0061_1.JPG")
 knitr::include_graphics("../images/QBA0061_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ tibble(`Оригинал` = "פ״נ
   - фигурные ниши для текста, венок у основания, вверху звезда Давида и растительный орнамент, фигурное оформление лицевых граней
 
 - - Координаты
-  - [41.36976105, 48.50634485 "Показать на карте"](https://www.google.com/maps/place/41.36976105, 48.50634485)
+  - [41.36976105, 48.50634485](https://www.google.com/maps/place/41.36976105, 48.50634485 "Показать на карте")
 
 :::
 ::::

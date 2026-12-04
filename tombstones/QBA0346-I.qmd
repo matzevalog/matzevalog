@@ -1,6 +1,9 @@
 ---
 title: "QBA0346"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Наама, дочь Йеши"
 name-he: "נעמה בת ישע"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0346
+[NA](../cemeteries/QBA.html) > QBA0346
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -100,7 +102,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0346.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - полукруглое завершение с плечиками и звездой Давида, фигурная рамка для текста
 
 - - Координаты
-  - [41.37065203, 48.50741738 "Показать на карте"](https://www.google.com/maps/place/41.37065203, 48.50741738)
+  - [41.37065203, 48.50741738](https://www.google.com/maps/place/41.37065203, 48.50741738 "Показать на карте")
 
 :::
 ::::

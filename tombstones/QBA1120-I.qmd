@@ -1,6 +1,9 @@
 ---
 title: "QBA1120"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Мазал Тов, дочь Авраама"
 name-he: "מזל טוב בת אברהם"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1120
+[NA](../cemeteries/QBA.html) > QBA1120
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -102,7 +104,7 @@ knitr::include_graphics("../images/QBA1120_0.JPG")
 knitr::include_graphics("../images/QBA1120_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -207,7 +209,7 @@ tibble(`Оригинал` = "פ׳נ׳ ילדה נעימה
   - плита для текста
 
 - - Координаты
-  - [41.36991568, 48.50708156 "Показать на карте"](https://www.google.com/maps/place/41.36991568, 48.50708156)
+  - [41.36991568, 48.50708156](https://www.google.com/maps/place/41.36991568, 48.50708156 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "NVL0201"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "КЛЕТ Мотя Менделевич"
 name-he: ""
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0201_0.jpg")
+knitr::include_graphics("../images/NVL0201_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -205,7 +208,7 @@ tibble(`Оригинал` = "Мотя Менделевич
   - фотография, оливковая ветвь, два ландыша и вечный огонь
 
 - - Координаты
-  - [56.0287575, 29.9226425 "Показать на карте"](https://www.google.com/maps/place/56.0287575, 29.9226425)
+  - [56.0287575, 29.9226425](https://www.google.com/maps/place/56.0287575, 29.9226425 "Показать на карте")
 
 :::
 ::::

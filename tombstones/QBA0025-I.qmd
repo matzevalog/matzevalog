@@ -1,6 +1,9 @@
 ---
 title: "QBA0025"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЕВДАЕВ Ханука, сын Йехуды (Илягуевич)"
 name-he: "חנוכה בן יהודא"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0025
+[NA](../cemeteries/QBA.html) > QBA0025
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0025_0.JPG")
 knitr::include_graphics("../images/QBA0025_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -210,7 +212,7 @@ tibble(`Оригинал` = "פנ איש מ֗ חנוכה ב֗ יהודא נ֗ע�
   -  
 
 - - Координаты
-  - [41.37071978, 48.5060124 "Показать на карте"](https://www.google.com/maps/place/41.37071978, 48.5060124)
+  - [41.37071978, 48.5060124](https://www.google.com/maps/place/41.37071978, 48.5060124 "Показать на карте")
 
 :::
 ::::

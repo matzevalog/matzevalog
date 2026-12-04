@@ -1,9 +1,12 @@
 ---
 title: "NVL0589"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ШВАРЦ Ицхок Яковлевич"
-name-he: "?"
+name-he: ""
 year-gr: 1949
 year-he: 0
 categories:
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0589_0.jpg")
+knitr::include_graphics("../images/NVL0589_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -152,7 +155,7 @@ knitr::include_graphics("../images/No_photo.png")
 :::
 
 ::: {.name-he-style}
-?
+
 :::
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
@@ -265,7 +268,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.02876831, 29.92265331 "Показать на карте"](https://www.google.com/maps/place/56.02876831, 29.92265331)
+  - [56.02876831, 29.92265331](https://www.google.com/maps/place/56.02876831, 29.92265331 "Показать на карте")
 
 :::
 ::::

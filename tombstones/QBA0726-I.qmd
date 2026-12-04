@@ -1,6 +1,9 @@
 ---
 title: "QBA0726"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АЗАРЯЕВА Элишева, дочь Йехиэля (Илушва Ихииловна)"
 name-he: "אלישבע בת יחיאל"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0726
+[NA](../cemeteries/QBA.html) > QBA0726
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0726_1.JPG")
 knitr::include_graphics("../images/QBA0726_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ tibble(`Оригинал` = "פ״ נ״
   - треугольное завершение с волютами и растительным орнаментом, конек, орнаментальный пояс со звёздами Давида, звезда Давида на вставке,
 
 - - Координаты
-  - [41.3711916, 48.50866757 "Показать на карте"](https://www.google.com/maps/place/41.3711916, 48.50866757)
+  - [41.3711916, 48.50866757](https://www.google.com/maps/place/41.3711916, 48.50866757 "Показать на карте")
 
 :::
 ::::

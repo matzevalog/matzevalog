@@ -1,6 +1,9 @@
 ---
 title: "QBA0931"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ШАБАТАЕВА Авигаль, дочь Менаше (Овгоил Манашировна)"
 name-he: "אביגיל בת מנשה"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0931
+[NA](../cemeteries/QBA.html) > QBA0931
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0931_2.JPG")
 knitr::include_graphics("../images/QBA0931_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ tibble(`Оригинал` = "פה נקבר
   - архитектурное завершение с двумя волютами, конёк, фотопортрет в медальоне, витые полуколонны, Звезда Давида на табличке, портрет
 
 - - Координаты
-  - [41.37129386, 48.50928552 "Показать на карте"](https://www.google.com/maps/place/41.37129386, 48.50928552)
+  - [41.37129386, 48.50928552](https://www.google.com/maps/place/41.37129386, 48.50928552 "Показать на карте")
 
 :::
 ::::

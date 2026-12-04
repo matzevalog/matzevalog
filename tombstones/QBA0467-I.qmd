@@ -1,6 +1,9 @@
 ---
 title: "QBA0467"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АГАБАБАЕВ Шемтов, сын Агабабы (Шимту Агабабаевич)"
 name-he: "שםטוב בן אקבבא"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0467
+[NA](../cemeteries/QBA.html) > QBA0467
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -104,7 +106,7 @@ knitr::include_graphics("../images/QBA0467_0.JPG")
 knitr::include_graphics("../images/QBA0467_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -229,7 +231,7 @@ _B_
   - стела со скошеным краем, украшена звездой Давида и ступенчатым обрамлением. Звезда Давида на мраморной вставке на плите.
 
 - - Координаты
-  - [41.37085293, 48.50774151 "Показать на карте"](https://www.google.com/maps/place/41.37085293, 48.50774151)
+  - [41.37085293, 48.50774151](https://www.google.com/maps/place/41.37085293, 48.50774151 "Показать на карте")
 
 :::
 ::::

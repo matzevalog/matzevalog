@@ -1,6 +1,9 @@
 ---
 title: "NVL0432"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ТУМАНСКАЯ Цвия Рейзе, дочь Моше (Роза Моисеевна)"
 name-he: "צביה רייזע בת משה"
@@ -13,7 +16,7 @@ categories:
 
   - l:иврит
   - l:русский
-  - l:FI
+  - l:финский
   - d:традиционная символика
   - m:гранит
 
@@ -93,16 +96,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0432_0.jpg")
+knitr::include_graphics("../images/NVL0432_1.jpg")
+knitr::include_graphics("../images/NVL0432_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -205,7 +209,7 @@ _UD_
   -  
 
 - - Язык
-  - иврит, русский, FI
+  - иврит, русский, финский
 
 - - Метки
   - 
@@ -233,7 +237,7 @@ _UD_
   - звезда Давида между букв פנ
 
 - - Координаты
-  - [56.02876392, 29.92264892 "Показать на карте"](https://www.google.com/maps/place/56.02876392, 29.92264892)
+  - [56.02876392, 29.92264892](https://www.google.com/maps/place/56.02876392, 29.92264892 "Показать на карте")
 
 :::
 ::::

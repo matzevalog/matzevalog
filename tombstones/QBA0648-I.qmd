@@ -1,6 +1,9 @@
 ---
 title: "QBA0648"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Ирми, сын Йехезкеля (Ирмия Хизгилович)"
 name-he: "ירמיא בן יחזקאל"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0648
+[NA](../cemeteries/QBA.html) > QBA0648
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0648_1.JPG")
 knitr::include_graphics("../images/QBA0648_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - фотопортрет в медальоне, навершие со звездой Давида, портал с полуколоннами
 
 - - Координаты
-  - [41.37083407, 48.50842923 "Показать на карте"](https://www.google.com/maps/place/41.37083407, 48.50842923)
+  - [41.37083407, 48.50842923](https://www.google.com/maps/place/41.37083407, 48.50842923 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "NVL0144"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ГУЛЬЕВ Кейдер Мамедович"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0144_0.jpg")
+knitr::include_graphics("../images/NVL0144_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -156,7 +159,7 @@ tibble(`Оригинал` = "Гульев
 Мамедович
 01.01.1916 - 12.08.1993
 Помним Любим",
-       `Перевод` = "См. Оригинал
+       `Перевод` = "См. оригинал
 
 
 
@@ -208,7 +211,7 @@ tibble(`Оригинал` = "Гульев
   - фотография
 
 - - Координаты
-  - [56.02875592, 29.92264092 "Показать на карте"](https://www.google.com/maps/place/56.02875592, 29.92264092)
+  - [56.02875592, 29.92264092](https://www.google.com/maps/place/56.02875592, 29.92264092 "Показать на карте")
 
 :::
 ::::

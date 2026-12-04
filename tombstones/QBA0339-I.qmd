@@ -1,6 +1,9 @@
 ---
 title: "QBA0339"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АВШАЛУМОВ Мордехай, сын Эзры (Мардахай Израевич)"
 name-he: "מרדכי בן עזרה"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0339
+[NA](../cemeteries/QBA.html) > QBA0339
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0339_2.JPG")
 knitr::include_graphics("../images/QBA0339_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -221,7 +223,7 @@ tibble(`Оригинал` = "פ״נ״
   - квадратное завершение с звездой Давида и двуми перекрещенными ветвями и лентой, вставка с текстом и звездой Давида, две перекрещенные ветви с лентой под вставкой  с текстом
 
 - - Координаты
-  - [41.37077532, 48.50737264 "Показать на карте"](https://www.google.com/maps/place/41.37077532, 48.50737264)
+  - [41.37077532, 48.50737264](https://www.google.com/maps/place/41.37077532, 48.50737264 "Показать на карте")
 
 :::
 ::::

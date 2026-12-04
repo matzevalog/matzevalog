@@ -1,6 +1,9 @@
 ---
 title: "QBA0064"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Хизкия, сын Мордехая (Изгиё)"
 name-he: "חזקיה בן מרדכי"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0064
+[NA](../cemeteries/QBA.html) > QBA0064
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0064_1.JPG")
 knitr::include_graphics("../images/QBA0064_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +216,7 @@ tibble(`Оригинал` = "פ״נ נט״ן
   - звезда Давида на фигурной выемке, окруженная ветвями с плодами, полукруглое завершение, рамка
 
 - - Координаты
-  - [41.36982816, 48.50637315 "Показать на карте"](https://www.google.com/maps/place/41.36982816, 48.50637315)
+  - [41.36982816, 48.50637315](https://www.google.com/maps/place/41.36982816, 48.50637315 "Показать на карте")
 
 :::
 ::::

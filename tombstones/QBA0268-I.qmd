@@ -1,6 +1,9 @@
 ---
 title: "QBA0268"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Ицхак, сын Шарбата"
 name-he: "יצחק בן שרבת"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0268
+[NA](../cemeteries/QBA.html) > QBA0268
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ knitr::include_graphics("../images/QBA0268_0.JPG")
 knitr::include_graphics("../images/QBA0268_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -216,7 +218,7 @@ tibble(`Оригинал` = "פה
   - фигурная ниша для текста
 
 - - Координаты
-  - [41.3701707, 48.50717881 "Показать на карте"](https://www.google.com/maps/place/41.3701707, 48.50717881)
+  - [41.3701707, 48.50717881](https://www.google.com/maps/place/41.3701707, 48.50717881 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "QBA0511"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АГАРУНОВ Даниэль (Данил)"
 name-he: ""
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0511
+[NA](../cemeteries/QBA.html) > QBA0511
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0511_2.JPG")
 knitr::include_graphics("../images/QBA0511_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -348,7 +350,7 @@ _B_
   - треугольное завершение с волютами; два парных керамических фотопортрета: верхний с мужчиной и ребенком и нижний с двумя мужчинами; звезда Давида на мраморной табличке с текстом эпитафии
 
 - - Координаты
-  - [41.37066892, 48.50793184 "Показать на карте"](https://www.google.com/maps/place/41.37066892, 48.50793184)
+  - [41.37066892, 48.50793184](https://www.google.com/maps/place/41.37066892, 48.50793184 "Показать на карте")
 
 :::
 ::::

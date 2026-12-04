@@ -1,6 +1,9 @@
 ---
 title: "QBA1095"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Йосеф Хаим, сын Йехезкеля"
 name-he: "יוסף חיים בן יחזקאל"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA1095
+[NA](../cemeteries/QBA.html) > QBA1095
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA1095_1.JPG")
 knitr::include_graphics("../images/QBA1095_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -222,7 +224,7 @@ tibble(`Оригинал` = "פה נקבר
   - фигурные ниши для текста
 
 - - Координаты
-  - [41.37010417, 48.50730731 "Показать на карте"](https://www.google.com/maps/place/41.37010417, 48.50730731)
+  - [41.37010417, 48.50730731](https://www.google.com/maps/place/41.37010417, 48.50730731 "Показать на карте")
 
 :::
 ::::

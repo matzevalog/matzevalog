@@ -1,6 +1,9 @@
 ---
 title: "NVL0219"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "РУБИНОВА (БОЛОТОВСКАЯ) Шифра, дочь Яакова (Сифра Янкелевна)"
 name-he: "רובינאוו שפרה בת יעקב /"
@@ -93,16 +96,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0219_0.jpg")
+knitr::include_graphics("../images/NVL0219_1.jpg")
+knitr::include_graphics("../images/NVL0219_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -223,7 +227,7 @@ _TB_
   -  
 
 - - Координаты
-  - [56.028758, 29.922643 "Показать на карте"](https://www.google.com/maps/place/56.028758, 29.922643)
+  - [56.028758, 29.922643](https://www.google.com/maps/place/56.028758, 29.922643 "Показать на карте")
 
 :::
 ::::

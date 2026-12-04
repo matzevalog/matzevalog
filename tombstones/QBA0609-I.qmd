@@ -1,6 +1,9 @@
 ---
 title: "QBA0609"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "АВШАЛУМОВА Бат Цион, дочь Янгиля (Батсион Яковлевна)"
 name-he: "בת ציון בת יענגיל"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0609
+[NA](../cemeteries/QBA.html) > QBA0609
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -107,7 +109,7 @@ knitr::include_graphics("../images/QBA0609_1.JPG")
 knitr::include_graphics("../images/QBA0609_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -238,7 +240,7 @@ _B_
   - навершие в виде звезды Давида, фотопортрет, менора на оборотной стороне, растительный орнамент
 
 - - Координаты
-  - [41.37123144, 48.50815672 "Показать на карте"](https://www.google.com/maps/place/41.37123144, 48.50815672)
+  - [41.37123144, 48.50815672](https://www.google.com/maps/place/41.37123144, 48.50815672 "Показать на карте")
 
 :::
 ::::

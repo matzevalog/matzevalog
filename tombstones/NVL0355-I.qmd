@@ -1,6 +1,9 @@
 ---
 title: "NVL0355"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПУРИЖЕНСКИЙ Цви Арье Лейб, сын Моше Шимона (Лейба Мовшевич)"
 name-he: "פוריזענסקי צבי אריה לייב בן משה שמעון"
@@ -92,16 +95,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0355.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +216,7 @@ tibble(`Оригинал` = "פ֘נ
   -  
 
 - - Координаты
-  - [56.02876178, 29.92264678 "Показать на карте"](https://www.google.com/maps/place/56.02876178, 29.92264678)
+  - [56.02876178, 29.92264678](https://www.google.com/maps/place/56.02876178, 29.92264678 "Показать на карте")
 
 :::
 ::::

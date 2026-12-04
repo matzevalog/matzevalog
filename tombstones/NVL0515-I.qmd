@@ -1,8 +1,11 @@
 ---
 title: "NVL0515"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "БУТМАН Муска, дочь Анцеля (Муся Аншелевна)"
+name-ru: "БУТМАН Муська, дочь Анцеля (Муся Аншелевна)"
 name-he: "בוטמאן מוסקה בת אנצל"
 year-gr: 1938
 year-he: 5699
@@ -92,16 +95,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0515.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,7 +113,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**БУТМАН Муска, дочь Анцеля (Муся Аншелевна)**
+**БУТМАН Муська, дочь Анцеля (Муся Аншелевна)**
 :::
 
 ::: {.name-he-style}
@@ -165,7 +167,7 @@ tibble(`Оригинал` = "פˇנ
 уме 12 ноября 1938 г
 52 лет",
        `Перевод` = "Здесь покоится
-женщина, госпожа Муска,
+женщина, госпожа Муська,
 дочь р. Анцеля,
 Бутман.
 Умерла 
@@ -224,7 +226,7 @@ tibble(`Оригинал` = "פˇנ
   -  
 
 - - Координаты
-  - [56.02876625, 29.92265125 "Показать на карте"](https://www.google.com/maps/place/56.02876625, 29.92265125)
+  - [56.02876625, 29.92265125](https://www.google.com/maps/place/56.02876625, 29.92265125 "Показать на карте")
 
 :::
 ::::

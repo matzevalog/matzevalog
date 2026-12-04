@@ -1,6 +1,9 @@
 ---
 title: "NVL0580"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БЕРЕЗИНА Кейля Хаимовна"
 name-he: ""
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0580_0.jpg")
+knitr::include_graphics("../images/NVL0580_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -204,7 +207,7 @@ tibble(`Оригинал` = "Березина Кейля
   -  
 
 - - Координаты
-  - [56.02876806, 29.92265306 "Показать на карте"](https://www.google.com/maps/place/56.02876806, 29.92265306)
+  - [56.02876806, 29.92265306](https://www.google.com/maps/place/56.02876806, 29.92265306 "Показать на карте")
 
 :::
 ::::

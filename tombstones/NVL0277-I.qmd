@@ -1,6 +1,9 @@
 ---
 title: "NVL0277"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "БУРАКОВА Песя Борисовна"
 name-he: ""
@@ -93,16 +96,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0277.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -207,7 +209,7 @@ tibble(`Оригинал` = "Буракова
   -  
 
 - - Координаты
-  - [56.02875961, 29.92264461 "Показать на карте"](https://www.google.com/maps/place/56.02875961, 29.92264461)
+  - [56.02875961, 29.92264461](https://www.google.com/maps/place/56.02875961, 29.92264461 "Показать на карте")
 
 :::
 ::::

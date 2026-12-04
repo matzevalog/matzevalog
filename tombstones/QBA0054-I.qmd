@@ -1,6 +1,9 @@
 ---
 title: "QBA0054"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Шимон, сын Моше (Шумун)"
 name-he: "שמעון בן משה"
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0054
+[NA](../cemeteries/QBA.html) > QBA0054
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -109,7 +111,7 @@ knitr::include_graphics("../images/QBA0054_5.JPG")
 knitr::include_graphics("../images/QBA0054_6.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -232,7 +234,7 @@ tibble(`Оригинал` = "פה
   - на стеле – фигурные ниши для текста, звезда Давида, венок, фигурное оформление лицевых граней; на саркофаге – звезда Давида с обратной стороны, орнаментальное оформление
 
 - - Координаты
-  - [41.36969824, 48.50626057 "Показать на карте"](https://www.google.com/maps/place/41.36969824, 48.50626057)
+  - [41.36969824, 48.50626057](https://www.google.com/maps/place/41.36969824, 48.50626057 "Показать на карте")
 
 :::
 ::::

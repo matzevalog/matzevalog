@@ -1,6 +1,9 @@
 ---
 title: "QBA0734"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Йехезкель, сын Шломо"
 name-he: "יחזקאל בן שלמה"
@@ -82,7 +85,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0734
+[NA](../cemeteries/QBA.html) > QBA0734
 :::
 
 ```{r}
@@ -93,7 +96,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -103,7 +105,7 @@ knitr::include_graphics("../images/QBA0734_0.JPG")
 knitr::include_graphics("../images/QBA0734_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -228,7 +230,7 @@ _C_
   - полукруглое завершение со звездой Давида, окружённым листьями. две фигурные ниши с текстом
 
 - - Координаты
-  - [41.37107795, 48.50871039 "Показать на карте"](https://www.google.com/maps/place/41.37107795, 48.50871039)
+  - [41.37107795, 48.50871039](https://www.google.com/maps/place/41.37107795, 48.50871039 "Показать на карте")
 
 :::
 ::::

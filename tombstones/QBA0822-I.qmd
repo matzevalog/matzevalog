@@ -1,6 +1,9 @@
 ---
 title: "QBA0822"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "БАРАНОВА Говхар Агароновна"
 name-he: ""
@@ -83,7 +86,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0822
+[NA](../cemeteries/QBA.html) > QBA0822
 :::
 
 ```{r}
@@ -94,7 +97,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0822_1.JPG")
 knitr::include_graphics("../images/QBA0822_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -222,7 +224,7 @@ tibble(`Оригинал` = "На вечную
   - полукруглое завершение стелы, два медальона с портретами в обрамлении ветвей, две звезды Давида и фигурная ниша для текста; ниши на гранях стелы, октаграммы на боковых сторонах.
 
 - - Координаты
-  - [41.37109358, 48.50900551 "Показать на карте"](https://www.google.com/maps/place/41.37109358, 48.50900551)
+  - [41.37109358, 48.50900551](https://www.google.com/maps/place/41.37109358, 48.50900551 "Показать на карте")
 
 :::
 ::::

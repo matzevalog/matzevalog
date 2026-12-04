@@ -1,6 +1,9 @@
 ---
 title: "QBA0942"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ХАНАНАЕВА Мазал, дочь Мттйеу (Мозол Мататьяевна)"
 name-he: "מזל בת מתתיהו"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0942
+[NA](../cemeteries/QBA.html) > QBA0942
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -109,7 +111,7 @@ knitr::include_graphics("../images/QBA0942_4.JPG")
 knitr::include_graphics("../images/QBA0942_5.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -230,7 +232,7 @@ _B_
   - портрет и звезда Давида на стеле, менора в окружении ветвей на обратной стороне стелы, две гвоздики на плите, одна из них сломана
 
 - - Координаты
-  - [41.3712317, 48.50935669 "Показать на карте"](https://www.google.com/maps/place/41.3712317, 48.50935669)
+  - [41.3712317, 48.50935669](https://www.google.com/maps/place/41.3712317, 48.50935669 "Показать на карте")
 
 :::
 ::::

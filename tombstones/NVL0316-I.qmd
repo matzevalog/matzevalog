@@ -1,6 +1,9 @@
 ---
 title: "NVL0316"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "СИНДАЛОВСКИЙ Давид Шмарьяху, сын Гилеля"
 name-he: "סינדאלװסקי דוד שמריהו בן הלל"
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0316_0.jpg")
+knitr::include_graphics("../images/NVL0316_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -210,7 +213,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.02876069, 29.92264569 "Показать на карте"](https://www.google.com/maps/place/56.02876069, 29.92264569)
+  - [56.02876069, 29.92264569](https://www.google.com/maps/place/56.02876069, 29.92264569 "Показать на карте")
 
 :::
 ::::

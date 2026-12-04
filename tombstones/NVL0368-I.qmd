@@ -1,8 +1,11 @@
 ---
 title: "NVL0368"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "СИМУНИ Давид Йосеф, сын Лейба Зеева (Д.)"
+name-ru: "СИМУНИ Давид Йосеф, сын Лейба Зеева (Д. Л.)"
 name-he: "סימוני דוד יוסף בן ליב זאב"
 year-gr: 1938
 year-he: 5698
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0368_0.jpg")
+knitr::include_graphics("../images/NVL0368_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -111,7 +114,7 @@ knitr::include_graphics("../images/No_photo.png")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**СИМУНИ Давид Йосеф, сын Лейба Зеева (Д.)**
+**СИМУНИ Давид Йосеф, сын Лейба Зеева (Д. Л.)**
 :::
 
 ::: {.name-he-style}
@@ -212,7 +215,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.02876214, 29.92264714 "Показать на карте"](https://www.google.com/maps/place/56.02876214, 29.92264714)
+  - [56.02876214, 29.92264714](https://www.google.com/maps/place/56.02876214, 29.92264714 "Показать на карте")
 
 :::
 ::::

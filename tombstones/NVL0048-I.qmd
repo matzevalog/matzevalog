@@ -1,6 +1,9 @@
 ---
 title: "NVL0048"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "РУБАШКИНА Бейле, дочь Моше (Бейля Моисеевна)"
 name-he: ""
@@ -93,16 +96,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0048.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "פנ
   - звезда Давида
 
 - - Координаты
-  - [56.02875331, 29.92263831 "Показать на карте"](https://www.google.com/maps/place/56.02875331, 29.92263831)
+  - [56.02875331, 29.92263831](https://www.google.com/maps/place/56.02875331, 29.92263831 "Показать на карте")
 
 :::
 ::::

@@ -1,6 +1,9 @@
 ---
 title: "NVL0646"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "РУТШТЕЙН Беньямин, сын Дов-Бера (Вениамин Борисович)"
 name-he: "רוטשטיין בנימן בן דובער"
@@ -93,16 +96,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0646_0.jpg")
+knitr::include_graphics("../images/NVL0646_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -211,7 +214,7 @@ tibble(`Оригинал` = "פ׳נ
   -  
 
 - - Координаты
-  - [56.02876992, 29.92265492 "Показать на карте"](https://www.google.com/maps/place/56.02876992, 29.92265492)
+  - [56.02876992, 29.92265492](https://www.google.com/maps/place/56.02876992, 29.92265492 "Показать на карте")
 
 :::
 ::::

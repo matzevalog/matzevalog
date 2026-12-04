@@ -1,6 +1,9 @@
 ---
 title: "QBA0152"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ИСТАХАР Иссахар, сын Гавриэля (Истахар Гаврилович)"
 name-he: "יששכר בן גבריאל"
@@ -85,7 +88,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0152
+[NA](../cemeteries/QBA.html) > QBA0152
 :::
 
 ```{r}
@@ -96,7 +99,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0152_1.JPG")
 knitr::include_graphics("../images/QBA0152_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -217,7 +219,7 @@ tibble(`Оригинал` = "פ׳ נ׳
   - звезда Давида, портрет, полукруглое завершение
 
 - - Координаты
-  - [41.36977288, 48.50663496 "Показать на карте"](https://www.google.com/maps/place/41.36977288, 48.50663496)
+  - [41.36977288, 48.50663496](https://www.google.com/maps/place/41.36977288, 48.50663496 "Показать на карте")
 
 :::
 ::::

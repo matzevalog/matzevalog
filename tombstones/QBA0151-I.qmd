@@ -1,6 +1,9 @@
 ---
 title: "QBA0151"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Беньямин, сын Менахема Нахума (Бинямин)"
 name-he: "בנימין בן מנחם נחום"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0151
+[NA](../cemeteries/QBA.html) > QBA0151
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ knitr::include_graphics("../images/QBA0151_1.JPG")
 knitr::include_graphics("../images/QBA0151_2.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -223,7 +225,7 @@ tibble(`Оригинал` = "פה
   - фигурная ниша для текста, выемки на задних гранях
 
 - - Координаты
-  - [41.36978082, 48.50663514 "Показать на карте"](https://www.google.com/maps/place/41.36978082, 48.50663514)
+  - [41.36978082, 48.50663514](https://www.google.com/maps/place/41.36978082, 48.50663514 "Показать на карте")
 
 :::
 ::::

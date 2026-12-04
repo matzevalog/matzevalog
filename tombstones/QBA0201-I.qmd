@@ -1,6 +1,9 @@
 ---
 title: "QBA0201"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Шмуэль, сын Исраэля"
 name-he: "שמואל בן ישראל"
@@ -81,7 +84,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0201
+[NA](../cemeteries/QBA.html) > QBA0201
 :::
 
 ```{r}
@@ -92,7 +95,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -101,7 +103,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0201.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -236,7 +238,7 @@ _C_
   - три фигурные ниши для текста, две звезды Давида над и между
 
 - - Координаты
-  - [41.37042702, 48.50669055 "Показать на карте"](https://www.google.com/maps/place/41.37042702, 48.50669055)
+  - [41.37042702, 48.50669055](https://www.google.com/maps/place/41.37042702, 48.50669055 "Показать на карте")
 
 :::
 ::::

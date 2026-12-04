@@ -1,6 +1,9 @@
 ---
 title: "QBA0421"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "Авраам, сын Ицхака"
 name-he: "אברהם בן יצחק"
@@ -80,7 +83,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0421
+[NA](../cemeteries/QBA.html) > QBA0421
 :::
 
 ```{r}
@@ -91,7 +94,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -100,7 +102,7 @@ suppressPackageStartupMessages(library(tidyverse))
 knitr::include_graphics("../images/QBA0421.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -213,7 +215,7 @@ tibble(`Оригинал` = "פה נפטר
   - две фигурные ниши для текста, нижняя – двухуровневая
 
 - - Координаты
-  - [41.37046177, 48.50775839 "Показать на карте"](https://www.google.com/maps/place/41.37046177, 48.50775839)
+  - [41.37046177, 48.50775839](https://www.google.com/maps/place/41.37046177, 48.50775839 "Показать на карте")
 
 :::
 ::::

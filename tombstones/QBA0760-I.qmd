@@ -1,6 +1,9 @@
 ---
 title: "QBA0760"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "РАБИНОВИЧ Гавриэль, сын Шломо (Гаврил Шалмиевич)"
 name-he: "גבריאל בן שלמה"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0760
+[NA](../cemeteries/QBA.html) > QBA0760
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -106,7 +108,7 @@ knitr::include_graphics("../images/QBA0760_2.JPG")
 knitr::include_graphics("../images/QBA0760_3.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -219,7 +221,7 @@ tibble(`Оригинал` = "פ׳נ׳
   - архитектурное завершение с двумя волютами и растительным элементом; витые полуколонны; звезда Давида на табличке
 
 - - Координаты
-  - [41.37118881, 48.50875687 "Показать на карте"](https://www.google.com/maps/place/41.37118881, 48.50875687)
+  - [41.37118881, 48.50875687](https://www.google.com/maps/place/41.37118881, 48.50875687 "Показать на карте")
 
 :::
 ::::

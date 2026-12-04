@@ -1,6 +1,9 @@
 ---
 title: "NVL0413"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ГИЛЬБО Мордехай Ицхак, сын Саадьи (Мордух)"
 name-he: "גלבא מרדכי יצחק בן סעדיה"
@@ -92,16 +95,15 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0413.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +216,7 @@ tibble(`Оригинал` = "פ״נ
   -  
 
 - - Координаты
-  - [56.02876339, 29.92264839 "Показать на карте"](https://www.google.com/maps/place/56.02876339, 29.92264839)
+  - [56.02876339, 29.92264839](https://www.google.com/maps/place/56.02876339, 29.92264839 "Показать на карте")
 
 :::
 ::::

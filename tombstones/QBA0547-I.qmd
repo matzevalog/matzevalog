@@ -1,6 +1,9 @@
 ---
 title: "QBA0547"
-place: "[Куба (цент.)](../cemeteries/QBA.html)"
+place: |
+    [Куба (цент.)](../cemeteries/QBA.html "Перейти на страницу кладбища")
+
+    [Азербайджан]{style="color: #929292"}
 country-code: AZ
 name-ru: "ЯКУБОВ Шимон, сын Яакова (Шумун Якубович)"
 name-he: "שמען בן יעקב"
@@ -84,7 +87,7 @@ include-in-header:
 ---
 
 ::: {style="font-size: 1em; margin-bottom: 1.2em"}
-[Куба (центральное)](../cemeteries/QBA.html) > QBA0547
+[NA](../cemeteries/QBA.html) > QBA0547
 :::
 
 ```{r}
@@ -95,7 +98,6 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
@@ -105,7 +107,7 @@ knitr::include_graphics("../images/QBA0547_0.JPG")
 knitr::include_graphics("../images/QBA0547_1.JPG")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +216,7 @@ tibble(`Оригинал` = "פ״נ״
   - фигурное навершие со звездой Давида, стрельчатый портал с полуколоннами, фотопортрет на вставке, звезда Давида на вставке
 
 - - Координаты
-  - [41.37107137, 48.50789868 "Показать на карте"](https://www.google.com/maps/place/41.37107137, 48.50789868)
+  - [41.37107137, 48.50789868](https://www.google.com/maps/place/41.37107137, 48.50789868 "Показать на карте")
 
 :::
 ::::

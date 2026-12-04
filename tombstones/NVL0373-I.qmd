@@ -1,6 +1,9 @@
 ---
 title: "NVL0373"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ТУМАНСКИЙ Беньямин Зеев Вольф, сын Абы (Вульф Абович)"
 name-he: "בינימן זאב וואלף בן אבא"
@@ -11,7 +14,7 @@ categories:
   - g:мужской
   - tt:стела
 
-  - l:НЕ
+  - l:иврит
   - l:русский
 
   - m:гранит
@@ -93,16 +96,19 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0373_0.jpg")
+knitr::include_graphics("../images/NVL0373_1.jpg")
+knitr::include_graphics("../images/NVL0373_2.jpg")
+knitr::include_graphics("../images/NVL0373_3.jpg")
+knitr::include_graphics("../images/NVL0373_4.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -125,7 +131,7 @@ knitr::include_graphics("../images/No_photo.png")
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
--.-.1877/-.-.1878 
+-.-.1877/1878 
 
 [--]{style="color: #929292"}
 :::
@@ -215,7 +221,7 @@ _TB_
   -  
 
 - - Язык
-  - НЕ, русский
+  - иврит, русский
 
 - - Метки
   - 
@@ -243,7 +249,7 @@ _TB_
   -  
 
 - - Координаты
-  - [56.02876228, 29.92264728 "Показать на карте"](https://www.google.com/maps/place/56.02876228, 29.92264728)
+  - [56.02876228, 29.92264728](https://www.google.com/maps/place/56.02876228, 29.92264728 "Показать на карте")
 
 :::
 ::::

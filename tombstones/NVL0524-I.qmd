@@ -1,6 +1,9 @@
 ---
 title: "NVL0524"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПЕЧАТНИКОВ Йехуда, сын Ицхака (Юда Ицикович)"
 name-he: "פעצאטניקאוו יהודא בן יצחק"
@@ -92,16 +95,17 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0524_0.jpg")
+knitr::include_graphics("../images/NVL0524_1.jpg")
+knitr::include_graphics("../images/NVL0524_2.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -214,7 +218,7 @@ tibble(`Оригинал` = "פ״נ
   -  
 
 - - Координаты
-  - [56.0287665, 29.9226515 "Показать на карте"](https://www.google.com/maps/place/56.0287665, 29.9226515)
+  - [56.0287665, 29.9226515](https://www.google.com/maps/place/56.0287665, 29.9226515 "Показать на карте")
 
 :::
 ::::

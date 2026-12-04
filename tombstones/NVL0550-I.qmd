@@ -1,6 +1,9 @@
 ---
 title: "NVL0550"
-place: "[Невель](../cemeteries/NVL.html)"
+place: |
+    [Невель](../cemeteries/NVL.html "Перейти на страницу кладбища")
+
+    [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ФУРМАН Двора, дочь Залмана Фальке (Двейне)"
 name-he: "פורמאן דבורה בת זלמן פאלקע"
@@ -92,16 +95,16 @@ suppressPackageStartupMessages(library(tidyverse))
 :::: {.columns}
 
 ::: {.column width="20%"}
-::: {layout-ncol=4}
 
 ```{r}
 #| lightbox:
 #|   group: photos
 
-knitr::include_graphics("../images/No_photo.png")
+knitr::include_graphics("../images/NVL0550_0.jpg")
+knitr::include_graphics("../images/NVL0550_1.jpg")
 
 ```
-:::
+
 :::
 
 ::: {.column width="1.5em"}
@@ -210,7 +213,7 @@ tibble(`Оригинал` = "פנ
   -  
 
 - - Координаты
-  - [56.02876722, 29.92265222 "Показать на карте"](https://www.google.com/maps/place/56.02876722, 29.92265222)
+  - [56.02876722, 29.92265222](https://www.google.com/maps/place/56.02876722, 29.92265222 "Показать на карте")
 
 :::
 ::::
