@@ -301,7 +301,7 @@ for_map |>
 ::: {.button-intervals}
 
 [[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Смотреть каталог](/tombstones.qmd#category=c:QBA){.btn .btn-outline-info role="button"}
-[[{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Скачать данные (XLS-файл)](../data/QBA_data.xlsx){.btn .btn-outline-info role="button" style="margin-left: 1em;"}
+[[{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Скачать данные](../data/QBA_data.xlsx){.btn .btn-outline-info role="button" style="margin-left: 1em;"}
 
 :::
 
