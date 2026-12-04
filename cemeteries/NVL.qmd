@@ -10,9 +10,9 @@ catalog: '[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: middl
 lat: 56.028602
 lng: 29.918868
 community: "евреи-ашкеназы"
-tomb-dating: "1827*--2024"
+tomb-dating: "1827--2024"
 status: "действующее"
-tomb-amount: 764*
+tomb-amount: 764
 area: "4,5 га"
 year: 2026
 code: "NVL"
