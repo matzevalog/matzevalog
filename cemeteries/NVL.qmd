@@ -282,14 +282,14 @@ for_map |>
 ::: {.columns}
 
 ::: {.column style="width: fit-content"}
-[[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Смотреть каталог](/tombstones.qmd#category=c:NVL){.btn .btn-outline-info role="button"}
+[[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Смотреть каталог](/tombstones.qmd#category=c:NVL){.btn .btn-outline-info role="button" style="margin-top: 1em"}
 :::
 
 ::: {.column style="width: 5%; min-width: 1em"}
 :::
 
 ::: {.column style="width: fit-content"}
-[[{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Скачать данные](../data/NVL_data.xlsx){.btn .btn-outline-info role="button"}
+[[{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Скачать данные](../data/NVL_data.xlsx){.btn .btn-outline-info role="button" style="margin-top: 1em"}
 :::
 :::
 
