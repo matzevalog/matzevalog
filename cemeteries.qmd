@@ -125,7 +125,10 @@ include-after-body:
         if (!listingContainer) return;
 
         listingContainer.addEventListener("click", function (event) {
-          if (event.target.closest(".btn, a")) return;
+          if (event.target.closest(".btn, a")) {
+            event.stopPropagation();
+            return;
+          }
 
           const row = event.target.closest("tr[onclick]");
           if (!row) return;
