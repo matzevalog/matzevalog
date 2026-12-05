@@ -246,19 +246,10 @@ for_map |>
 
 Материалы предоставлены для публикации Центром «Сэфер», каталог готовится к публикации.
 
-::: {.columns}
+::: {.d-flex .flex-wrap .gap-3 .mt-3}
+[{{< fa solid magnifying-glass size=sm >}} Перейти в каталог]{.btn .btn-outline-info .disabled .d-inline-flex .align-items-center .gap-2 role="button" aria-disabled="true"}
 
-::: {.column style="width: fit-content"}
-[[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Перейти в каталог]{.btn .btn-outline-info .disabled role="button" style="margin-top: 1em"}
-:::
-
-::: {.column style="width: 1em"}
-:::
-
-::: {.column style="width: fit-content"}
-[[{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Скачать данные]{.btn .btn-outline-info .disabled role="button" style="margin-top: 1em"}
-:::
-
+[{{< fa solid download size=sm >}} Скачать данные]{.btn .btn-outline-info .disabled .d-inline-flex .align-items-center .gap-2 role="button" aria-disabled="true"}
 :::
 
 ::::
