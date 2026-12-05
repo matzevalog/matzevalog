@@ -106,7 +106,7 @@ include-in-header:
           }
 
           .quarto-listing-table td:nth-child(1) {
-              color: #a78f70;
+              color: #af8b4f;
           }
 
       </style>
