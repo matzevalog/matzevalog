@@ -5,7 +5,7 @@ place: |
 
     [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "Лебедев, сын Шмуэля /Меира Яакова"
+name-ru: "ЛЕБЕДЕВ Шмуэль, сын Меира Яакова (Самуил)"
 name-he: "שמואל בן מאיר יעקב"
 year-gr: 1919
 year-he: 5689
@@ -115,7 +115,7 @@ knitr::include_graphics("../images/NVL0339_2.jpg")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**Лебедев, сын Шмуэля /Меира Яакова**
+**ЛЕБЕДЕВ Шмуэль, сын Меира Яакова (Самуил)**
 :::
 
 ::: {.name-he-style}

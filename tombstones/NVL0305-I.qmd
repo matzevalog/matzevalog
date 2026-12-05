@@ -6,7 +6,7 @@ place: |
     [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ШАБАШОВ Неизвестный"
-name-he: "אלמוני(ת)"
+name-he: "אלמוני"
 year-gr: 1930
 year-he: 5690
 categories:
@@ -118,7 +118,7 @@ knitr::include_graphics("../images/NVL0305_1.jpg")
 :::
 
 ::: {.name-he-style}
-אלמוני(ת)
+אלמוני
 :::
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}

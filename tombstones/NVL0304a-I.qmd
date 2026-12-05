@@ -5,7 +5,7 @@ place: |
 
     [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "СИНДАЛОВСКИЙ (СИНДАЛОВСКАЯ) Неизвестный(-ая)"
+name-ru: "СИНДАЛОВСКИЙ(-АЯ) Неизвестный(-ая)"
 name-he: "אלמוני(ת)"
 year-gr: 0
 year-he: 0
@@ -114,7 +114,7 @@ knitr::include_graphics("../images/NVL0304a_1.jpg")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**СИНДАЛОВСКИЙ (СИНДАЛОВСКАЯ) Неизвестный(-ая)**
+**СИНДАЛОВСКИЙ(-АЯ) Неизвестный(-ая)**
 :::
 
 ::: {.name-he-style}

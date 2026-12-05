@@ -5,8 +5,8 @@ place: |
 
     [Россия]{style="color: #929292"}
 country-code: RU
-name-ru: "ГЛАЗМАН Хава; Давид Глазман"
-name-he: "גלזמן חוה; דָוִד גלזמן"
+name-ru: "ГЛАЗМАН Хава"
+name-he: "גלזמן חוה"
 year-gr: 1928
 year-he: 5688
 categories:
@@ -15,7 +15,7 @@ categories:
   - tt:стела
 
   - l:иврит
-  - d:-
+
   - m:гранит
   - t:жена
 lightbox: true
@@ -113,11 +113,11 @@ knitr::include_graphics("../images/NVL0244_1.jpg")
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
-**ГЛАЗМАН Хава; Давид Глазман**
+**ГЛАЗМАН Хава**
 :::
 
 ::: {.name-he-style}
-גלזמן חוה; דָוִד גלזמן
+גלזמן חוה
 :::
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
@@ -204,7 +204,7 @@ tibble(`Оригинал` = "[ח]וָָה
   - 52×47×10  --- стела
 
 - - Тип декора
-  - -
+  -  
 
 - - Элементы декора
   -  

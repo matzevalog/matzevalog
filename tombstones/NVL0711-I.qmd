@@ -6,7 +6,7 @@ place: |
     [Россия]{style="color: #929292"}
 country-code: RU
 name-ru: "ПАЛЬЦЕВА Тойба, дочь Меира (Тауба Мееровна)"
-name-he: "? טויבה בת מאיר"
+name-he: "טויבה בת מאיר"
 year-gr: 1972
 year-he: 5732
 categories:
@@ -121,7 +121,7 @@ knitr::include_graphics("../images/NVL0711_1.jpg")
 :::
 
 ::: {.name-he-style}
-? טויבה בת מאיר
+טויבה בת מאיר
 :::
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
