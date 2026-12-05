@@ -85,7 +85,7 @@ include-in-header:
 
       .table-striped td:nth-child(1),
       .table-striped td:nth-child(3) {
-          color: #a78f70;
+          color: #929292;
       }
 
       .table-striped tr {
@@ -101,14 +101,14 @@ include-in-header:
 
       .figure img {
           transition: transform 0.2s ease-in-out, filter 0.2s ease-in-out;
-          filter: brightness(95%);
+          filter: brightness(100%);
           margin-bottom: 0em;
           display: block;
       }
     
       .figure img:hover {
-          transform: scale(1.00);
-          filter: brightness(105%);
+          transform: scale(1.05);
+          filter: brightness(100%);
       }
 
       .figure figcaption {
@@ -128,7 +128,7 @@ include-in-header:
 |-------------|----------------------------------------------------------------------|-----------------|------------------------------------------|
 | Место       | Стародуб                                                             | Площадь         | 3 га                                     |
 | Расположение| Россия, Брянская область                                             | Памятников      | 791                                      |
-| Координаты  | [52°35'22"N 32°44'30"E](https://www.google.com/maps/place/52.5893971, 32.7416198)   | Датировка       | 1847--2011                |
+| Координаты  | [52°35'22"N 32°44'30"E](https://www.google.com/maps/place/52.5893971, 32.7416198 "Показать на карте")   | Датировка       | 1847--2011                |
 | Община      | евреи-ашкеназы                                                       | Год описания    | 2018                                     |
 | Статус      | недействующее                                                        | Источник        | Архив полевых исследований центра «Сэфер»|
 
