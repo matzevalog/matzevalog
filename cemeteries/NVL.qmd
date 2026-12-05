@@ -285,7 +285,7 @@ for_map |>
 [[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Смотреть каталог](/tombstones.qmd#category=c:NVL){.btn .btn-outline-info role="button" style="margin-top: 1em"}
 :::
 
-::: {.column style="width: 5%; min-width: 1em"}
+::: {.column style="width: 1em"}
 :::
 
 ::: {.column style="width: fit-content"}
