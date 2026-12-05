@@ -284,7 +284,7 @@ for_qmd_generation_second_step |>
 
 :::: {{.columns .date-panel style="display: flex; margin-top: 0.8em;"}}
 ::: {{.column .text-center style="width: fit-content; flex: 0 0 auto;"}}
-![](../additional_images/Cradle-b.svg "Дата рождения"){{width=1.4em .nolightbox}}
+![](../additional_images/Cradle-bn.svg "Дата рождения"){{width=1.4em .nolightbox}}
 :::
 
 ::: {{.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}}
@@ -297,7 +297,7 @@ for_qmd_generation_second_step |>
 :::
 
 ::: {{.column .text-center style="width: fit-content; flex: 0 0 auto;"}}
-![](../additional_images/Tombstone-b.svg "Дата смерти"){{width=1.4em .nolightbox}}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){{width=1.4em .nolightbox}}
 :::
 
 ::: {{.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}}
@@ -400,9 +400,26 @@ include-in-header:
       </style>
 ---
 
-::: {{style="font-size: 1em; margin-bottom: 1.2em"}}
+::: {{style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 1.2em;"}}
+
+::: {{style="flex: 0 0 auto; font-size: 1em"}}
 [{Place2}](../cemeteries/{place_tag}.html) > {Number}
 :::
+
+::: {{style="flex: 1 1 auto;"}}
+:::
+
+::: {{style="flex: 0 0 auto;"}}
+[[{{{{< fa solid arrow-left size=sm >}}}}]{{style="vertical-align: middle;"}} Предыдущий](../tombstones/{prev-tomb}.qmd){{.btn .btn-outline-info {prev-btn-status} .btn-sm role="button"}}
+:::
+
+::: {{style="flex: 0 0 auto;"}}
+[Следующий [{{{{< fa solid arrow-right size=sm >}}}}]{{style="vertical-align: middle;"}}](../tombstones/{next-tomb}.qmd){{.btn .btn-outline-info {next-btn-status} .btn-sm role="button"}}
+:::
+
+:::
+
+
 
 ```{{r}}
 suppressPackageStartupMessages(library(tidyverse))
