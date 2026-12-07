@@ -12,6 +12,7 @@ listing:
     fields: [title, name-ru, name-he, year-gr, year-he, place]
     filter-ui: [title, name-ru, name-he, year-gr, year-he]
     sort-ui: [title, name-ru, name-he, year-gr, year-he, place]
+    field-links: []
     field-display-names:
       title: "Памятник"
       name-ru: "Имя"
@@ -33,6 +34,10 @@ include-in-header:
 
          .quarto-listing-table thead { 
             color: #929292; 
+         }
+
+         .quarto-listing-table td:nth-child(1) {
+              color: #af8b4f;
          }
 
          .quarto-listing-table th:nth-child(1),

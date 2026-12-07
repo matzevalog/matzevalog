@@ -106,20 +106,43 @@ include-in-header:
           }
 
           .quarto-listing-table td:nth-child(1) {
-              color: #a78f70;
+              color: #af8b4f;
           }
 
       </style>
 include-after-body:
   - text: |
       <script>
-      document.addEventListener('click', function(event) {
-        const customButton = event.target.closest('.listing-catalog .btn');
-        
-        if (customButton) {
-          event.stopPropagation();
-        }
-      }, true);
+      document.addEventListener("DOMContentLoaded", function () {
+        document.addEventListener("click", function (event) {
+          const customButton = event.target.closest(".listing-catalog .btn");
+          if (customButton) {
+            event.stopPropagation();
+          }
+        }, true);
+
+        const listingContainer = document.getElementById("listing-our-data");
+        if (!listingContainer) return;
+
+        listingContainer.addEventListener("click", function (event) {
+          if (event.target.closest(".btn, a")) {
+            event.stopPropagation();
+            return;
+          }
+
+          const row = event.target.closest("tr[onclick]");
+          if (!row) return;
+
+          const onclickAttr = row.getAttribute("onclick");
+          const match = onclickAttr && onclickAttr.match(/['"]([^'"]+)['"]/);
+
+          if (match && match[1]) {
+            event.stopPropagation();
+            event.preventDefault();
+            window.open(match[1], "_blank", "noopener,noreferrer");
+          }
+        }, true);
+      });
       </script>
 ---
 
