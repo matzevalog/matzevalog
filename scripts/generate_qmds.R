@@ -284,7 +284,7 @@ for_qmd_generation_second_step |>
 
 :::: {{.columns .date-panel style="display: flex; margin-top: 0.8em;"}}
 ::: {{.column .text-center style="width: fit-content; flex: 0 0 auto;"}}
-![](../additional_images/Cradle-bn.svg "Дата рождения"){{width=1.4em .nolightbox}}
+![](../additional_images/Cradle-bn.svg "Дата рождения"){{width=1.4em .nolightbox style="cursor: help"}}
 :::
 
 ::: {{.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}}
@@ -297,7 +297,7 @@ for_qmd_generation_second_step |>
 :::
 
 ::: {{.column .text-center style="width: fit-content; flex: 0 0 auto;"}}
-![](../additional_images/Tombstone-bn.svg "Дата смерти"){{width=1.4em .nolightbox}}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){{width=1.4em .nolightbox style="cursor: help"}}
 :::
 
 ::: {{.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}}
