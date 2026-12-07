@@ -252,6 +252,33 @@ for_map |>
 [{{< fa solid download size=sm >}} Скачать данные]{.btn .btn-outline-info .disabled .d-inline-flex .align-items-center .gap-2 role="button" aria-disabled="true"}
 :::
 
+#### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;"} Статистика
+
+[Датировка]{style="font-size: larger"}
+
+*Столбчатая горизонтальная диаграмма по десятилетиям с отображением доли муж. и жен. памятников*
+
+[Гендерное распределение]{style="font-size: larger"}
+
+*Круговая диаграмма (куски пирога)*
+
+[Язык]{style="font-size: larger"}
+
+*Столбчатая вертикальная диаграмма с сортировкой по частотности*
+
+[Типы памятников]{style="font-size: larger"}
+
+*Столбчатая вертикальная диаграмма с сортировкой по частотности*
+
+[Материал]{style="font-size: larger"}
+
+*Столбчатая вертикальная диаграмма с сортировкой по частотности*
+
+[Декор]{style="font-size: larger"}
+
+*Столбчатая вертикальная диаграмма с сортировкой по частотности*
+
+
 #### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и цитирование
 
 :::: {.custom-table-wrap}
