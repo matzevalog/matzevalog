@@ -252,4 +252,30 @@ for_map |>
 [{{< fa solid download size=sm >}} Скачать данные]{.btn .btn-outline-info .disabled .d-inline-flex .align-items-center .gap-2 role="button" aria-disabled="true"}
 :::
 
+#### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и цитирование
+
+:::: {.custom-table-wrap}
+::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
+- - Источник
+  - Архив полевых исследований центра «Сэфер»
+
+- - Правообладатель
+  - [АНО научно-гуманитарный центр «Сэфер»](https://sefercenter.org)
+
+- - Контакты
+  - [sefer@sefercenter.org](mailto:sefer@sefercenter.org)
+
+- - Условия использования
+  - [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ru)
+
+- - Как цитировать
+  - 
+
+    ```{.text .code-overflow-wrap}
+    Каталог еврейского кладбища г. Стародуба / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/SDB (дата обращения: ДД.ММ.ГГГГ).
+    ```
+:::
+::::
+
+
 ::::
