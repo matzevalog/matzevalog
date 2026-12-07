@@ -121,6 +121,17 @@ $link-decoration: none;
 --bs-btn-bg: transparent;
 }
 
+.info-tooltip {
+    color: var(--bs-link-color);
+    cursor: help;
+
+  &:hover {
+    color: var(--bs-link-hover-color);
+  }
+}
+
+
+
 body {
   line-height: 1.6;
 }
