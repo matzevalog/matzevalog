@@ -9,7 +9,10 @@ test_that("Проверка количества плюсов на полипе�
            he_plus_n = str_count(Name_HE, "\\+"),
            he_date_plus_n = str_count(DDate_HE, "\\+"),
            gr_date_plus_n = str_count(DDate_GR, "\\+")) |> 
-    filter(ru_plus_n != en_plus_n | en_plus_n != he_plus_n | he_plus_n != he_date_plus_n | he_date_plus_n != gr_date_plus_n) |> 
+    filter(ru_plus_n != en_plus_n | 
+             en_plus_n != he_plus_n | 
+             he_plus_n != he_date_plus_n | 
+             he_date_plus_n != gr_date_plus_n) |> 
     select(Number) |> 
     arrange(Number) |> 
     str_glue_data(str_c(str_pad("{Number}", 20, side = "right"), 
