@@ -112,7 +112,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-code','listing-title','listing-country','listing-status','listing-tomb-dating','listing-tomb-amount','listing-catalog',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-code','listing-title','listing-country','listing-status','listing-tomb-dating','listing-tomb-amount','listing-catalog',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-code-sort'] }],
       
       searchColumns: ["listing-code","listing-title","listing-country","listing-status"],
     };
@@ -203,8 +203,8 @@ ul.task-list li input[type="checkbox"] {
         text-align: left;
     }
 
-    .quarto-listing-table td:nth-child(1) {
-        color: #af8b4f;
+    .quarto-listing-table td:nth-child(1) a {
+        color: var(--bs-link-hover-color);
     }
 
 </style>
@@ -468,7 +468,7 @@ window.Quarto = {
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1796706419838" data-listing-reading-time-sort="10" data-listing-word-count-sort="1847">
+<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1796733388785" data-listing-reading-time-sort="10" data-listing-word-count-sort="1847">
 <a href="./cemeteries/SDB.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -543,7 +543,7 @@ window.Quarto = {
     <select id="listing-table-view-sort" class="form-select" aria-label="Сортировать по" onchange="window['quarto-listings']['listing-table-view'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
       <option value="" disabled="" selected="" hidden="">Сортировать по</option>
       <option value="index" data-direction="asc">предварительно выбранный</option>
-      <option value="listing-code" data-direction="asc">
+      <option value="listing-code-sort" data-direction="asc">
         Код
       </option>
       <option value="listing-title" data-direction="asc">
@@ -573,7 +573,7 @@ window.Quarto = {
 <tr>
 
 <th>
-<a class="sort" data-sort="listing-code" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Код</a>
+<a class="sort" data-sort="listing-code-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Код</a>
 </th>
 
 <th>
@@ -604,10 +604,10 @@ window.Quarto = {
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-listing-file-modified-sort="1796658838932" data-listing-reading-time-sort="10" data-listing-word-count-sort="1813" onclick="href = this.querySelector('a').getAttribute('href');
+<tr data-index="0" data-listing-file-modified-sort="1796658838932" data-listing-reading-time-sort="10" data-listing-word-count-sort="1813" data-listing-code-sort="QBA" onclick="href = this.querySelector('a').getAttribute('href');
  if (href) { window.location=href ; return false; }">
 <td>
-<span class="listing-code">QBA</span>
+<a href="./cemeteries/QBA.html" class="code listing-code">QBA</a>
 </td>
 <td>
 <span class="listing-title">Куба (центральное)</span>
@@ -630,10 +630,10 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="1" data-listing-file-modified-sort="1796658838932" data-listing-reading-time-sort="9" data-listing-word-count-sort="1624" onclick="href = this.querySelector('a').getAttribute('href');
+<tr data-index="1" data-listing-file-modified-sort="1796658838932" data-listing-reading-time-sort="9" data-listing-word-count-sort="1624" data-listing-code-sort="NVL" onclick="href = this.querySelector('a').getAttribute('href');
  if (href) { window.location=href ; return false; }">
 <td>
-<span class="listing-code">NVL</span>
+<a href="./cemeteries/NVL.html" class="code listing-code">NVL</a>
 </td>
 <td>
 <span class="listing-title">Невель</span>
@@ -656,10 +656,10 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="2" data-listing-file-modified-sort="1796706419838" data-listing-reading-time-sort="10" data-listing-word-count-sort="1847" onclick="href = this.querySelector('a').getAttribute('href');
+<tr data-index="2" data-listing-file-modified-sort="1796733388785" data-listing-reading-time-sort="10" data-listing-word-count-sort="1847" data-listing-code-sort="SDB" onclick="href = this.querySelector('a').getAttribute('href');
  if (href) { window.location=href ; return false; }">
 <td>
-<span class="listing-code">SDB</span>
+<a href="./cemeteries/SDB.html" class="code listing-code">SDB</a>
 </td>
 <td>
 <span class="listing-title">Стародуб</span>
