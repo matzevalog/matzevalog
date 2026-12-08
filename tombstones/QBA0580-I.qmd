@@ -85,9 +85,18 @@ include-in-header:
       </style>
 ---
 
-::: {style="font-size: 1em; margin-bottom: 1.2em"}
+::: {style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 1.2em;"}
+
+::: {style="flex: 0 0 auto; font-size: 1em"}
 [Куба (центральное)](../cemeteries/QBA.html) > QBA0580
 :::
+
+::: {style="flex: 1 1 auto;"}
+:::
+
+:::
+
+
 
 ```{r}
 suppressPackageStartupMessages(library(tidyverse))
@@ -126,7 +135,7 @@ knitr::include_graphics("../images/QBA0580_2.JPG")
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
+![](../additional_images/Cradle-bn.svg "Дата рождения"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
@@ -139,7 +148,7 @@ knitr::include_graphics("../images/QBA0580_2.JPG")
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
@@ -170,7 +179,7 @@ tibble(`Оригинал` = "сверху
 
 снизу
 память от детей",
-       `Перевод` = "_T_
+       `Перевод` = "сверху
 Здесь покоится
 Дастагул, дочь Ицхака.
 <Родилась> 24 нисана 5682.
@@ -181,7 +190,7 @@ tibble(`Оригинал` = "сверху
 22.04.1922 - 02.05.2007
 Да будет душа ее завязана в узле жизни.
 
-_B_
+снизу
 Память от детей.") |>
   mutate(`Оригинал` = str_split(`Оригинал`, "
 "),

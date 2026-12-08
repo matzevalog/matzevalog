@@ -87,9 +87,18 @@ include-in-header:
       </style>
 ---
 
-::: {style="font-size: 1em; margin-bottom: 1.2em"}
+::: {style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 1.2em;"}
+
+::: {style="flex: 0 0 auto; font-size: 1em"}
 [Куба (центральное)](../cemeteries/QBA.html) > QBA0744
 :::
+
+::: {style="flex: 1 1 auto;"}
+:::
+
+:::
+
+
 
 ```{r}
 suppressPackageStartupMessages(library(tidyverse))
@@ -129,7 +138,7 @@ knitr::include_graphics("../images/QBA0744_4.JPG")
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
+![](../additional_images/Cradle-bn.svg "Дата рождения"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
@@ -142,7 +151,7 @@ knitr::include_graphics("../images/QBA0744_4.JPG")
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
@@ -179,7 +188,7 @@ tibble(`Оригинал` = "сверху
 родной наш любимый
 что в этой могиле
 находишься ты",
-       `Перевод` = "_T_
+       `Перевод` = "сверху
 Здесь покоится
 Натан Хаим, сын Аарона.
 10 таммуза 5749 года.
@@ -189,7 +198,7 @@ tibble(`Оригинал` = "сверху
 30.IX 1944 - 1989 13.VII
 память от семьи
 
-_B_
+снизу
 Стоим, наклонясь,
 над твоею могилой,
 горячей слезой

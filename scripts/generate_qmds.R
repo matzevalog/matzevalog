@@ -409,14 +409,6 @@ include-in-header:
 ::: {{style="flex: 1 1 auto;"}}
 :::
 
-::: {{style="flex: 0 0 auto;"}}
-[[{{{{< fa solid arrow-left size=sm >}}}}]{{style="vertical-align: middle;"}} Предыдущий](../tombstones/{prev-tomb}.qmd){{.btn .btn-outline-info {prev-btn-status} .btn-sm role="button"}}
-:::
-
-::: {{style="flex: 0 0 auto;"}}
-[Следующий [{{{{< fa solid arrow-right size=sm >}}}}]{{style="vertical-align: middle;"}}](../tombstones/{next-tomb}.qmd){{.btn .btn-outline-info {next-btn-status} .btn-sm role="button"}}
-:::
-
 :::
 
 

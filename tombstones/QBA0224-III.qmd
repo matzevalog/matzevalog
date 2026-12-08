@@ -22,7 +22,8 @@ categories:
   - d:портретный
   - m:известняк
   - m:мрамор
-
+  - t:девушка
+  - t:военные действия
 lightbox: true
 format:
   html:
@@ -87,9 +88,18 @@ include-in-header:
       </style>
 ---
 
-::: {style="font-size: 1em; margin-bottom: 1.2em"}
+::: {style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 1.2em;"}
+
+::: {style="flex: 0 0 auto; font-size: 1em"}
 [Куба (центральное)](../cemeteries/QBA.html) > QBA0224
 :::
+
+::: {style="flex: 1 1 auto;"}
+:::
+
+:::
+
+
 
 ```{r}
 suppressPackageStartupMessages(library(tidyverse))
@@ -129,7 +139,7 @@ knitr::include_graphics("../images/QBA0224_3.JPG")
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
+![](../additional_images/Cradle-bn.svg "Дата рождения"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
@@ -142,7 +152,7 @@ knitr::include_graphics("../images/QBA0224_3.JPG")
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
@@ -165,7 +175,7 @@ knitr::include_graphics("../images/QBA0224_3.JPG")
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
+![](../additional_images/Cradle-bn.svg "Дата рождения"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
@@ -178,7 +188,7 @@ knitr::include_graphics("../images/QBA0224_3.JPG")
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
@@ -201,7 +211,7 @@ knitr::include_graphics("../images/QBA0224_3.JPG")
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
+![](../additional_images/Cradle-bn.svg "Дата рождения"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
@@ -214,7 +224,7 @@ knitr::include_graphics("../images/QBA0224_3.JPG")
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
@@ -252,7 +262,7 @@ tibble(`Оригинал` = "сверху
 Абрамова
 Яфо Абрамовна
 1932 – 1946",
-       `Перевод` = "_T_
+       `Перевод` = "сверху
 Здесь покоится
 та, что ушла навеки, девушка Шушан,
 дочь Авраама. Четверг,
@@ -264,7 +274,7 @@ tibble(`Оригинал` = "сверху
 23.02.1941 – 17.10.1974
 Память от матери
 
-_B_
+снизу
 Абрамов Абрам
 Юсуфович 1898 –
 Погиб на фронте 1942 г.
@@ -294,7 +304,7 @@ _B_
   - иврит, русский
 
 - - Метки
-  - 
+  - девушка, военные действия
 
 :::
 ::::

@@ -85,9 +85,18 @@ include-in-header:
       </style>
 ---
 
-::: {style="font-size: 1em; margin-bottom: 1.2em"}
+::: {style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 1.2em;"}
+
+::: {style="flex: 0 0 auto; font-size: 1em"}
 [Куба (центральное)](../cemeteries/QBA.html) > QBA1051
 :::
+
+::: {style="flex: 1 1 auto;"}
+:::
+
+:::
+
+
 
 ```{r}
 suppressPackageStartupMessages(library(tidyverse))
@@ -126,7 +135,7 @@ knitr::include_graphics("../images/QBA1051_3.JPG")
 
 :::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Cradle-b.svg "Дата рождения"){width=1.4em .nolightbox}
+![](../additional_images/Cradle-bn.svg "Дата рождения"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
@@ -139,7 +148,7 @@ knitr::include_graphics("../images/QBA1051_3.JPG")
 :::
 
 ::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
-![](../additional_images/Tombstone-b.svg "Дата смерти"){width=1.4em .nolightbox}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){width=1.4em .nolightbox style="cursor: help"}
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
@@ -181,19 +190,19 @@ tibble(`Оригинал` = "справа
 ראובן ז״ל ועלה ביש״מ
 יום ש״ק שנים לאלול
 שנת ה״א תר״נא לב״ע",
-       `Перевод` = "_R_
+       `Перевод` = "справа
 Здесь
 покоится
 пастырь
 верный
 
-_L_
+слева
 мудрейший
 из кудесников,
 украшение
 рода людского.
 
-_C_
+по центру
 Г-н,
 наш господин, учитель и раввин, светило великого света,
 дорогой человек, Синай и сокрушающий горы, 
