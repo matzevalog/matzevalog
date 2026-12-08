@@ -248,11 +248,10 @@ for_map |>
 
 ::: {.d-flex .flex-wrap .gap-3 .mt-3}
 [{{< fa solid magnifying-glass size=sm >}} Перейти в каталог]{.btn .btn-outline-info .disabled .d-inline-flex .align-items-center .gap-2 role="button" aria-disabled="true"}
-
 [{{< fa solid download size=sm >}} Скачать данные]{.btn .btn-outline-info .disabled .d-inline-flex .align-items-center .gap-2 role="button" aria-disabled="true"}
 :::
 
-#### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;"} Статистика
+### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;"} Статистика
 
 [Датировка]{style="font-size: larger"}
 
@@ -260,7 +259,7 @@ for_map |>
 
 [Гендерное распределение]{style="font-size: larger"}
 
-*Круговая диаграмма (куски пирога)*
+*Круговая диаграмма*
 
 [Язык]{style="font-size: larger"}
 
@@ -279,7 +278,7 @@ for_map |>
 *Столбчатая вертикальная диаграмма с сортировкой по частотности*
 
 
-#### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и цитирование
+### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и цитирование
 
 :::: {.custom-table-wrap}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
@@ -298,7 +297,7 @@ for_map |>
 - - Как цитировать
   - 
 
-    ```{.text .code-overflow-wrap}
+    ```{.default .code-overflow-wrap style="margin-bottom: 0"}
     Каталог еврейского кладбища г. Стародуба / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/SDB (дата обращения: ДД.ММ.ГГГГ).
     ```
 :::
