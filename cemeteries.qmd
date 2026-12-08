@@ -22,7 +22,7 @@ listing:
     fields: [code, title, country, status, tomb-dating, tomb-amount, catalog]
     sort-ui: [code, title, country, status, tomb-dating, tomb-amount]
     filter-ui: [code, title, country, status]    
-    field-links: []
+    field-links: [code]
     field-display-names:
       code: "Код"
       title: "Место"
@@ -105,8 +105,8 @@ include-in-header:
               text-align: left;
           }
 
-          .quarto-listing-table td:nth-child(1) {
-              color: #af8b4f;
+          .quarto-listing-table td:nth-child(1) a {
+              color: var(--bs-link-hover-color);
           }
 
       </style>
