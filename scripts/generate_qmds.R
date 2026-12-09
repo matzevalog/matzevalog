@@ -65,7 +65,12 @@ read_csv("data/data.csv", show_col_types = FALSE) |>
   mutate(Trans_RU = str_c(Trans_RU, str_dup("\n", times = abs(diff)), collapse = "")) |>
   ungroup() |>
   select(-ep_n, -trans_n, -diff) |>
-  filter(str_count(Epitaph, "\n") == str_count(Trans_RU, "\n")) |>
+  mutate(number_of_lines_epitaph = str_count(Epitaph, "\n"),
+         number_of_lines_trans_ru = str_count(Trans_RU, "\n")) |> 
+  # select(Number, Epitaph, number_of_lines_epitaph, Trans_RU, number_of_lines_trans_ru) |> 
+  # filter(number_of_lines_epitaph != number_of_lines_trans_ru) |>
+  # View()
+  filter(number_of_lines_epitaph == number_of_lines_trans_ru) |>
   mutate(images = if_else(is.na(images), "No_photo.png", images),
          image = str_replace_all(images, "; ", '")\nknitr::include_graphics("../images/'),
          image = str_c('knitr::include_graphics("../images/', image, '")'),
@@ -109,7 +114,7 @@ read_csv("data/data.csv", show_col_types = FALSE) |>
          patronim_he = str_squish(patronim_he),
          patronim_he_first_part = str_extract(patronim_he, "^[\\u0590-\\u05FF-]*"),
          patronim_he = str_remove(patronim_he, "^[\\u0590-\\u05FF-]*")) |> 
-  separate(patronim_ru, sep = " ", into = c("patronim_ru_1", "patronim_ru_2", "patronim_ru_3", "patronim_ru_4")) |> 
+  separate_wider_delim(patronim_ru, delim = " ", names = c("patronim_ru_1", "patronim_ru_2", "patronim_ru_3", "patronim_ru_4"), too_few = "align_start") |> 
   mutate(patronim_ru_1 = case_when(patronim_ru_1 == "Лев" ~ "Льва",
                                    patronim_ru_1 == "Неизвестный" ~ "Неизвестного",
                                    str_detect(patronim_ru_1, "[бвгджзклмнпрстфхцчшщ]$") ~ str_c(patronim_ru_1, "а"),
