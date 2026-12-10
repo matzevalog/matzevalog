@@ -510,14 +510,14 @@ tibble(`Оригинал` = "{Epitaph}",
 - - Место хранения
   - {Archive}
 
-- - Контакты
-  - {Contacts}
-
-- - Ссылка
-  - [{Link}]({Link})
-
 - - Исходный ID
   - {Source_Code}
+
+- - Правообладатель
+  - {Contributor}
+
+- - Контакты
+  - {Contacts}
 
 - - Условия использования
   - {license}
