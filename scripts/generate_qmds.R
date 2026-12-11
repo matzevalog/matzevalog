@@ -65,8 +65,21 @@ read_csv("data/data.csv", show_col_types = FALSE) |>
   mutate(Trans_RU = str_c(Trans_RU, str_dup("\n", times = abs(diff)), collapse = "")) |>
   ungroup() |>
   select(-ep_n, -trans_n, -diff) |>
+  mutate(place_tag = case_when(str_detect(Number, "QBA") ~ "QBA",
+                        str_detect(Number, "SDB") ~ "SDB",
+                        str_detect(Number, "NVL") ~ "NVL",
+                        TRUE ~ NA)) |> 
+  group_by(place_tag) |> 
+  mutate(previous_tomb = lag(Number),
+         next_tomb = lead(Number),
+         status_for_previous = if_else(is.na(previous_tomb), ".disabled", ""),
+         status_for_next = if_else(is.na(next_tomb), ".disabled", ""),
+         previous_tomb = if_else(is.na(previous_tomb), "QBA0001", previous_tomb),
+         next_tomb = if_else(is.na(next_tomb), "QBA0001", next_tomb)) |> 
+  ungroup() |> 
   mutate(number_of_lines_epitaph = str_count(Epitaph, "\n"),
          number_of_lines_trans_ru = str_count(Trans_RU, "\n")) |> 
+  ungroup() |> 
   # select(Number, Epitaph, number_of_lines_epitaph, Trans_RU, number_of_lines_trans_ru) |> 
   # filter(number_of_lines_epitaph != number_of_lines_trans_ru) |>
   # View()
@@ -259,14 +272,14 @@ for_qmd_generation |>
          Lang_new = str_split(Lang, ", ") |> unlist() |> str_c("  - l:", ... = _, collapse = "\n") |> str_remove_all("  - l: "),
          Decor_code_new = str_split(Decor_code, ", ") |> unlist() |> str_c("  - d:", ... = _, collapse = "\n") |> str_remove_all("  - d: ")) |>
   ungroup() |>
-  mutate(for_cite = case_when(str_detect(Number, "QBA") ~ str_glue("Каталог центрального еврейского кладбища Куба. Памятник {Number}/ Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/{Number}-I (дата обращения: ДД.ММ.ГГГГ)."),
-                              str_detect(Number, "SDB") ~ str_glue("Каталог еврейского кладбища г. Стародуба. Памятник {Number}/ Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/{Number}-I (дата обращения: ДД.ММ.ГГГГ)."),
-                              str_detect(Number, "NVL") ~ str_glue("Каталог еврейского кладбища г. Невеля. Памятник {Number}/ Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/{Number}-I (дата обращения: ДД.ММ.ГГГГ)."),
+  mutate(for_cite = case_when(str_detect(Number, "QBA") ~ str_glue("Каталог центрального еврейского кладбища Куба. Памятник {Number} / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/{Number}-I (дата обращения: ДД.ММ.ГГГГ)."),
+                              str_detect(Number, "SDB") ~ str_glue("Каталог еврейского кладбища г. Стародуба. Памятник {Number} / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/{Number}-I (дата обращения: ДД.ММ.ГГГГ)."),
+                              str_detect(Number, "NVL") ~ str_glue("Каталог еврейского кладбища г. Невеля. Памятник {Number} / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/{Number}-I (дата обращения: ДД.ММ.ГГГГ)."),
                               TRUE ~ NA),
-         place_tag = case_when(str_detect(Number, "QBA") ~ "QBA",
-                               str_detect(Number, "SDB") ~ "SDB",
-                               str_detect(Number, "NVL") ~ "NVL",
-                               TRUE ~ NA)) |> 
+         Contributor = case_when(str_detect(Number, "QBA") ~ "АНО научно-гуманитарный центр «Сэфер»",
+                                 str_detect(Number, "SDB") ~ "АНО научно-гуманитарный центр «Сэфер»",
+                                 str_detect(Number, "NVL") ~ "АНО научно-гуманитарный центр «Сэфер»",
+                                 TRUE ~ NA)) |> 
   distinct() ->
   for_qmd_generation_second_step
 
@@ -320,7 +333,7 @@ for_qmd_generation_second_step |>
 ')) |>
   group_by(Number) |>
   mutate(name_dates = str_c(name_dates, collapse = "\n---\n\n"),
-         Place2 = case_when(place == "Куба (цент.)" ~ "Куба (центральное)",
+         Place2 = case_when(place == "Куба (центр.)" ~ "Куба (центральное)",
                             place == "Стародуб" ~ "Стародуб",
                             place == "Невель" ~ "Невель")) |>
   str_glue_data(
@@ -401,6 +414,17 @@ include-in-header:
             vertical-align: middle;
           }}
 
+          pre > code.sourceCode > span {{
+            color: var(--bs-body-color);
+            font-size: var(--bs-body-font-size);
+          }}
+
+          div.sourceCode pre, 
+          div.sourceCode pre code {{
+            border: none !important;
+            background-color: transparent !important;
+          }}
+
           .custom-frame,
           .tab-content {{ 
             min-width: 20em; 
@@ -409,6 +433,8 @@ include-in-header:
       </style>
 ---
 
+
+
 ::: {{style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 1.2em;"}}
 
 ::: {{style="flex: 0 0 auto; font-size: 1em"}}
@@ -416,6 +442,14 @@ include-in-header:
 :::
 
 ::: {{style="flex: 1 1 auto;"}}
+:::
+
+::: {{style="flex: 0 0 auto;"}}
+[[{{{{< fa solid arrow-left size=sm >}}}}]{{style="vertical-align: middle;"}} Предыдущий](../tombstones/{previous_tomb}-I.qmd){{.btn {status_for_previous} .btn-outline-info .btn-sm role="button"}}
+:::
+
+::: {{style="flex: 0 0 auto;"}}
+[Следующий [{{{{< fa solid arrow-right size=sm >}}}}]{{style="vertical-align: middle;"}}](../tombstones/{next_tomb}-I.qmd){{.btn {status_for_next} .btn-outline-info .btn-sm role="button"}}
 :::
 
 :::
@@ -441,10 +475,10 @@ suppressPackageStartupMessages(library(tidyverse))
 
 :::
 
-::: {{.column width="1.5em"}}
+::: {{.column width="2%"}}
 :::
 
-::: {{.column width="74%"}}
+::: {{.column width="78%"}}
 
 ::: {{.custom-frame}}
 {name_dates}
@@ -521,7 +555,7 @@ tibble(`Оригинал` = "{Epitaph}",
   - {Contributor}
 
 - - Контакты
-  - {Contacts}
+  - [{Contacts}](mailto:{Contacts})
 
 - - Условия использования
   - {license}
@@ -531,7 +565,7 @@ tibble(`Оригинал` = "{Epitaph}",
 
 #### Ссылка для цитирования
 
-```{{.default .code-overflow-wrap style="margin-bottom: 0"}}
+```{{.default .code-overflow-wrap style="margin-bottom: 1em; margin-top: 1em;"}}
 {for_cite}
 ```
 

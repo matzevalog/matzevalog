@@ -1,7 +1,7 @@
 ---
 title: "QBA0793"
 place: |
-    [Куба (цент.)](./cemeteries/QBA.html "Перейти на страницу кладбища")
+    [Куба (центр.)](./cemeteries/QBA.html "Перейти на страницу кладбища")
 
     [Азербайджан]{style="color: #929292"}
 country-code: AZ
@@ -80,6 +80,17 @@ include-in-header:
             vertical-align: middle;
           }
 
+          pre > code.sourceCode > span {
+            color: var(--bs-body-color);
+            font-size: var(--bs-body-font-size);
+          }
+
+          div.sourceCode pre, 
+          div.sourceCode pre code {
+            border: none !important;
+            background-color: transparent !important;
+          }
+
           .custom-frame,
           .tab-content { 
             min-width: 20em; 
@@ -88,6 +99,8 @@ include-in-header:
       </style>
 ---
 
+
+
 ::: {style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 1.2em;"}
 
 ::: {style="flex: 0 0 auto; font-size: 1em"}
@@ -95,6 +108,14 @@ include-in-header:
 :::
 
 ::: {style="flex: 1 1 auto;"}
+:::
+
+::: {style="flex: 0 0 auto;"}
+[[{{< fa solid arrow-left size=sm >}}]{style="vertical-align: middle;"} Предыдущий](../tombstones/QBA0792-I.qmd){.btn  .btn-outline-info .btn-sm role="button"}
+:::
+
+::: {style="flex: 0 0 auto;"}
+[Следующий [{{< fa solid arrow-right size=sm >}}]{style="vertical-align: middle;"}](../tombstones/QBA0794-I.qmd){.btn  .btn-outline-info .btn-sm role="button"}
 :::
 
 :::
@@ -121,10 +142,10 @@ knitr::include_graphics("../images/QBA0793_1.JPG")
 
 :::
 
-::: {.column width="1.5em"}
+::: {.column width="2%"}
 :::
 
-::: {.column width="74%"}
+::: {.column width="78%"}
 
 ::: {.custom-frame}
 ::: {.name-ru-style}
@@ -245,20 +266,26 @@ tibble(`Оригинал` = "פ׳ נ׳
 - - Место хранения
   - Архив полевых исследований Центра «Сэфер»
 
-- - Контакты
-  - students@sefer.ru
-
-- - Ссылка
-  - [https://sfira.org](https://sfira.org)
-
 - - Исходный ID
   -  
 
+- - Правообладатель
+  - АНО научно-гуманитарный центр «Сэфер»
+
+- - Контакты
+  - [students@sefer.ru](mailto:students@sefer.ru)
+
 - - Условия использования
-  - [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ru)
+  - [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ru)
 
 :::
 ::::
+
+#### Ссылка для цитирования
+
+```{.default .code-overflow-wrap style="margin-bottom: 1em; margin-top: 1em;"}
+Каталог центрального еврейского кладбища Куба. Памятник QBA0793 / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/QBA0793-I (дата обращения: ДД.ММ.ГГГГ).
+```
 
 :::
 
