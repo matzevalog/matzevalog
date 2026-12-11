@@ -91,7 +91,18 @@ include-in-header:
       .table-striped tr {
           --bs-table-accent-bg: #fff;
           vertical-align: middle;
-      }    
+      }
+
+      pre > code.sourceCode > span {
+          color: var(--bs-body-color);
+          font-size: var(--bs-body-font-size);
+      }
+
+      div.sourceCode pre, 
+      div.sourceCode pre code {
+        border: none !important;
+        background-color: transparent !important;
+      }
 
       .figure p {
         overflow: hidden;
@@ -253,32 +264,32 @@ for_map |>
 
 ### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;"} Статистика
 
-[Датировка]{style="font-size: larger"}
+[**Датировка**]{style="font-size: larger"}
 
 *Столбчатая горизонтальная диаграмма по десятилетиям с отображением доли муж. и жен. памятников*
 
-[Гендерное распределение]{style="font-size: larger"}
+[**Гендерное распределение**]{style="font-size: larger"}
 
 *Круговая диаграмма*
 
-[Язык]{style="font-size: larger"}
+[**Языки**]{style="font-size: larger"}
 
 *Столбчатая вертикальная диаграмма с сортировкой по частотности*
 
-[Типы памятников]{style="font-size: larger"}
+[**Типы памятников**]{style="font-size: larger"}
 
 *Столбчатая вертикальная диаграмма с сортировкой по частотности*
 
-[Материал]{style="font-size: larger"}
+[**Материалы**]{style="font-size: larger"}
 
 *Столбчатая вертикальная диаграмма с сортировкой по частотности*
 
-[Декор]{style="font-size: larger"}
+[**Виды декора**]{style="font-size: larger"}
 
 *Столбчатая вертикальная диаграмма с сортировкой по частотности*
 
 
-### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и цитирование
+### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и использование
 
 :::: {.custom-table-wrap}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
