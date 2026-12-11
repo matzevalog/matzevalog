@@ -27,6 +27,7 @@ include-in-header:
       pre > code.sourceCode > span {
           color: var(--bs-body-color);
           font-size: var(--bs-body-font-size);
+          padding-right: 26px;
       }
 
       div.sourceCode pre, 
