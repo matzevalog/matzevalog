@@ -468,7 +468,7 @@ window.Quarto = {
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1796733388785" data-listing-reading-time-sort="10" data-listing-word-count-sort="1847">
+<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1796985535436" data-listing-reading-time-sort="10" data-listing-word-count-sort="1844">
 <a href="./cemeteries/SDB.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -656,7 +656,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="2" data-listing-file-modified-sort="1796733388785" data-listing-reading-time-sort="10" data-listing-word-count-sort="1847" data-listing-code-sort="SDB" onclick="href = this.querySelector('a').getAttribute('href');
+<tr data-index="2" data-listing-file-modified-sort="1796985535436" data-listing-reading-time-sort="10" data-listing-word-count-sort="1844" data-listing-code-sort="SDB" onclick="href = this.querySelector('a').getAttribute('href');
  if (href) { window.location=href ; return false; }">
 <td>
 <a href="./cemeteries/SDB.html" class="code listing-code">SDB</a>
@@ -1111,34 +1111,43 @@ window.Quarto = {
 </footer>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-  document.addEventListener("click", function (event) {
-    const customButton = event.target.closest(".listing-catalog .btn");
-    if (customButton) {
-      event.stopPropagation();
-    }
-  }, true);
+  const listingContainer = document.getElementById("listing-our-data") || document.body;
 
-  const listingContainer = document.getElementById("listing-our-data");
-  if (!listingContainer) return;
+  function cleanRows() {
+    listingContainer.querySelectorAll("table.quarto-listing-table tbody tr[onclick]").forEach((row) => {
+      row.removeAttribute("onclick");
+      row.style.cursor = "pointer";
+    });
+  }
+
+  cleanRows();
+
+  const observer = new MutationObserver(function () {
+    cleanRows();
+  });
+  observer.observe(listingContainer, { childList: true, subtree: true });
 
   listingContainer.addEventListener("click", function (event) {
-    if (event.target.closest(".btn, a")) {
-      event.stopPropagation();
+    const table = event.target.closest("table.quarto-listing-table");
+    if (!table) return;
+
+    const catalogBtn = event.target.closest(".listing-catalog .btn");
+    if (catalogBtn) {
+      if (catalogBtn.classList.contains("disabled")) {
+        event.preventDefault();
+      }
       return;
     }
 
-    const row = event.target.closest("tr[onclick]");
+    const row = event.target.closest("tbody tr");
     if (!row) return;
 
-    const onclickAttr = row.getAttribute("onclick");
-    const match = onclickAttr && onclickAttr.match(/['"]([^'"]+)['"]/);
-
-    if (match && match[1]) {
-      event.stopPropagation();
+    const rowLink = row.querySelector("a.listing-code");
+    if (rowLink && rowLink.href) {
       event.preventDefault();
-      window.open(match[1], "_blank", "noopener,noreferrer");
+      window.open(rowLink.href, "_blank", "noopener,noreferrer");
     }
-  }, true);
+  });
 });
 </script>
 

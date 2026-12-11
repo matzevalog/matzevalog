@@ -7,7 +7,7 @@ place: |
 country-code: RU
 name-ru: "СОРИН Бецалель, сын Цви Гирша (Ц.)"
 name-he: "סארין בצלאל בן צבי הירש"
-year-gr: 1936
+year-gr: 0
 year-he: 5696
 categories:
   - c:NVL
@@ -169,7 +169,7 @@ knitr::include_graphics("../images/NVL0353.jpg")
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
--.-.1936* 
+-- 
 
 [04.Iy.5695]{style="color: #929292"}
 :::
@@ -205,7 +205,7 @@ knitr::include_graphics("../images/NVL0353.jpg")
 :::
 
 ::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
--.-.1936* 
+-- 
 
 [01.Ad.5696]{style="color: #929292"}
 :::
