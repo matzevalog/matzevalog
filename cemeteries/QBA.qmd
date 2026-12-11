@@ -85,6 +85,18 @@ include-in-header:
         border-bottom: none !important;
         border-top: none !important;
       } 
+
+      pre > code.sourceCode > span {
+          color: var(--bs-body-color);
+          font-size: var(--bs-body-font-size);
+          padding-right: 26px;
+      }
+
+      div.sourceCode pre, 
+      div.sourceCode pre code {
+        border: none !important;
+        background-color: transparent !important;
+      }
       
       .figure p {
         overflow: hidden;
@@ -299,19 +311,50 @@ for_map |>
 
 Материалы предоставлены для публикации Центром «Сэфер».
 
+::: {style="margin-bottom: 1em"}
+
+---
+
+:::
+
 ::: {.columns}
 
 ::: {.column style="width: fit-content"}
-[[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Смотреть каталог](/tombstones.qmd#category=c:QBA){.btn .btn-outline-info role="button" style="margin-top: 1em"}
+[[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Смотреть каталог](/tombstones.qmd#category=c:QBA){.btn .btn-outline-info role="button"}
 :::
 
 ::: {.column style="width: 1em"}
 :::
 
 ::: {.column style="width: fit-content"}
-[[{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Скачать данные](../data/QBA_data.xlsx){.btn .btn-outline-info role="button" style="margin-top: 1em"}
+[[{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Скачать данные](../data/QBA_data.xlsx){.btn .btn-outline-info role="button"}
 :::
 
 :::
+
+### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и использование
+
+:::: {.custom-table-wrap}
+::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
+- - Источник
+  - Архив полевых исследований центра «Сэфер»
+
+- - Правообладатель
+  - [АНО научно-гуманитарный центр «Сэфер»](https://sefercenter.org)
+
+- - Контакты
+  - [sefer@sefercenter.org](mailto:sefer@sefercenter.org)
+
+- - Условия использования
+  - [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ru)
+
+- - Как цитировать
+  - 
+
+    ```{.default .code-overflow-wrap style="margin-bottom: 0"}
+Каталог центрального еврейского кладбища Красной Слободы (г. Куба) / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/QBA.html (дата обращения: ДД.ММ.ГГГГ).
+    ```
+:::
+::::
 
 ::::
