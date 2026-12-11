@@ -259,7 +259,11 @@ for_qmd_generation |>
          Lang_new = str_split(Lang, ", ") |> unlist() |> str_c("  - l:", ... = _, collapse = "\n") |> str_remove_all("  - l: "),
          Decor_code_new = str_split(Decor_code, ", ") |> unlist() |> str_c("  - d:", ... = _, collapse = "\n") |> str_remove_all("  - d: ")) |>
   ungroup() |>
-  mutate(place_tag = case_when(str_detect(Number, "QBA") ~ "QBA",
+  mutate(for_cite = case_when(str_detect(Number, "QBA") ~ str_glue("Каталог центрального еврейского кладбища Куба. Памятник {Number}/ Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/{Number}-I (дата обращения: ДД.ММ.ГГГГ)."),
+                              str_detect(Number, "SDB") ~ str_glue("Каталог еврейского кладбища г. Стародуба. Памятник {Number}/ Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/{Number}-I (дата обращения: ДД.ММ.ГГГГ)."),
+                              str_detect(Number, "NVL") ~ str_glue("Каталог еврейского кладбища г. Невеля. Памятник {Number}/ Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/{Number}-I (дата обращения: ДД.ММ.ГГГГ)."),
+                              TRUE ~ NA),
+         place_tag = case_when(str_detect(Number, "QBA") ~ "QBA",
                                str_detect(Number, "SDB") ~ "SDB",
                                str_detect(Number, "NVL") ~ "NVL",
                                TRUE ~ NA)) |> 
@@ -524,6 +528,12 @@ tibble(`Оригинал` = "{Epitaph}",
 
 :::
 ::::
+
+#### Ссылка для цитирования
+
+```{{.default .code-overflow-wrap style="margin-bottom: 0"}}
+{for_cite}
+```
 
 :::
 
