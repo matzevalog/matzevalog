@@ -110,48 +110,17 @@ include-in-header:
           }
 
       </style>
+
 include-after-body:
   - text: |
       <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const listingContainer = document.getElementById("listing-our-data") || document.body;
-
-        function cleanRows() {
-          listingContainer.querySelectorAll("table.quarto-listing-table tbody tr[onclick]").forEach((row) => {
-            row.removeAttribute("onclick");
-            row.style.cursor = "pointer";
-          });
+      document.addEventListener('click', function(event) {
+        const customButton = event.target.closest('.listing-catalog .btn');
+        
+        if (customButton) {
+          event.stopPropagation();
         }
-
-        cleanRows();
-
-        const observer = new MutationObserver(function () {
-          cleanRows();
-        });
-        observer.observe(listingContainer, { childList: true, subtree: true });
-
-        listingContainer.addEventListener("click", function (event) {
-          const table = event.target.closest("table.quarto-listing-table");
-          if (!table) return;
-
-          const catalogBtn = event.target.closest(".listing-catalog .btn");
-          if (catalogBtn) {
-            if (catalogBtn.classList.contains("disabled")) {
-              event.preventDefault();
-            }
-            return;
-          }
-
-          const row = event.target.closest("tbody tr");
-          if (!row) return;
-
-          const rowLink = row.querySelector("a.listing-code");
-          if (rowLink && rowLink.href) {
-            event.preventDefault();
-            window.open(rowLink.href, "_blank", "noopener,noreferrer");
-          }
-        });
-      });
+      }, true);
       </script>
 ---
 
