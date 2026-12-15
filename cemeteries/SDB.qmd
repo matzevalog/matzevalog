@@ -99,6 +99,8 @@ include-in-header:
           padding-right: 26px;
       }
 
+      div.sourceCode { background-color: #fff !important; }
+
       div.sourceCode pre, 
       div.sourceCode pre code {
         border: none !important;
