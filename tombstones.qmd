@@ -107,13 +107,46 @@ include-in-header:
 include-after-body:
   - text: |
       <script>
-      document.addEventListener('click', function(event) {
-        const customButton = event.target.closest('.listing-place .btn, .listing-place a');
-        
-        if (customButton) {
-          event.stopPropagation();
+      document.addEventListener("DOMContentLoaded", function () {
+        const listingContainer = document.getElementById("listing-our-data") || document.body;
+
+        function cleanRows() {
+          listingContainer.querySelectorAll("table.quarto-listing-table tbody tr[onclick]").forEach((row) => {
+            row.removeAttribute("onclick");
+            row.style.cursor = "pointer";
+          });
         }
-      }, true);
+
+        cleanRows();
+
+        const observer = new MutationObserver(function () {
+          cleanRows();
+        });
+        observer.observe(listingContainer, { childList: true, subtree: true });
+
+        listingContainer.addEventListener("click", function (event) {
+          const table = event.target.closest("table.quarto-listing-table");
+          if (!table) return;
+
+          const catalogBtn = event.target.closest(".listing-place a");
+          if (catalogBtn) {
+            event.preventDefault();
+            if (!catalogBtn.classList.contains("disabled") && catalogBtn.href) {
+              window.open(catalogBtn.href, "_blank", "noopener,noreferrer");
+            }
+            return;
+          }
+
+          const row = event.target.closest("tbody tr");
+          if (!row) return;
+
+          const rowLink = row.querySelector("a.listing-title");
+          if (rowLink && rowLink.href) {
+            event.preventDefault();
+            window.open(rowLink.href, "_blank", "noopener,noreferrer");
+          }
+        });
+      });
       </script>
 ---
 
