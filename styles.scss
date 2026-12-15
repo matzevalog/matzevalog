@@ -130,7 +130,27 @@ $link-decoration: none;
   }
 }
 
+.code-copy-button i.bi {
+  display: none;
+}
 
+.code-copy-button {
+  color: var(--bs-link-color) !important;
+}
+
+.code-copy-button::before {
+  content: "\\F290";
+  font-family: "bootstrap-icons";
+  font-size: 1rem;
+}
+
+.code-copy-button:hover {
+  color: var(--bs-link-hover-color) !important;
+}
+
+.code-copy-button-checked::before {
+  content: "\\F26E";
+}
 
 body {
   line-height: 1.6;
