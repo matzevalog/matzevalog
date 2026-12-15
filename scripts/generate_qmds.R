@@ -417,6 +417,7 @@ include-in-header:
           pre > code.sourceCode > span {{
             color: var(--bs-body-color);
             font-size: var(--bs-body-font-size);
+            padding-right: 26px;
           }}
 
           div.sourceCode pre, 
@@ -435,7 +436,7 @@ include-in-header:
 
 
 
-::: {{style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 1.2em;"}}
+::: {{style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 0;"}}
 
 ::: {{style="flex: 0 0 auto; font-size: 1em"}}
 [{Place2}](../cemeteries/{place_tag}.html) > {Number}
@@ -445,11 +446,11 @@ include-in-header:
 :::
 
 ::: {{style="flex: 0 0 auto;"}}
-[[{{{{< fa solid arrow-left size=sm >}}}}]{{style="vertical-align: middle;"}} Предыдущий](../tombstones/{previous_tomb}-I.qmd){{.btn {status_for_previous} .btn-outline-info .btn-sm role="button"}}
+[[{{{{< fa solid arrow-left size=1x >}}}}]{{style="vertical-align: top;"}} {previous_tomb}](../tombstones/{previous_tomb}-I.qmd "Предыдущий памятник"){{.btn {status_for_previous} .btn-outline-info .btn-sm role="button"}}
 :::
 
 ::: {{style="flex: 0 0 auto;"}}
-[Следующий [{{{{< fa solid arrow-right size=sm >}}}}]{{style="vertical-align: middle;"}}](../tombstones/{next_tomb}-I.qmd){{.btn {status_for_next} .btn-outline-info .btn-sm role="button"}}
+[{next_tomb} [{{{{< fa solid arrow-right size=1x >}}}}]{{style="vertical-align: top;"}}](../tombstones/{next_tomb}-I.qmd "Следующий памятник"){{.btn {status_for_next} .btn-outline-info .btn-sm role="button"}}
 :::
 
 :::
