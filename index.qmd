@@ -116,10 +116,6 @@ include-in-header:
 
 Укажите общую ссылку на ресурс, если используется или упоминается база данных в целом, или ссылки на соответствующие каталоги/памятники -- если используются конкретные данные.
 
-::: {style="margin-left: 2em;"}
-[Мацевалог](https://matzevalog.github.io/matzevalog) *или* Мацевалог ([https://matzevalog.github.io/matzevalog](https://matzevalog.github.io/matzevalog))
-:::
-
 - Для ссылок **на ресурс**
 
 ::: {.panel-tabset}
