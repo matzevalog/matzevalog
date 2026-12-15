@@ -420,6 +420,8 @@ include-in-header:
             padding-right: 26px;
           }}
 
+          div.sourceCode {{ background-color: var(--bs-table-striped-bg) !important; }}
+
           div.sourceCode pre, 
           div.sourceCode pre code {{
             border: none !important;
@@ -476,7 +478,7 @@ suppressPackageStartupMessages(library(tidyverse))
 
 :::
 
-::: {{.column width="2%"}}
+::: {{.column width="2%" style="min-width: 0.6em;"}}
 :::
 
 ::: {{.column width="78%"}}
