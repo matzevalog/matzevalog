@@ -82,7 +82,10 @@ include-in-header:
           pre > code.sourceCode > span {
             color: var(--bs-body-color);
             font-size: var(--bs-body-font-size);
+            padding-right: 26px;
           }
+
+          div.sourceCode { background-color: var(--bs-table-striped-bg) !important; }
 
           div.sourceCode pre, 
           div.sourceCode pre code {
@@ -100,7 +103,7 @@ include-in-header:
 
 
 
-::: {style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 1.2em;"}
+::: {style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 0;"}
 
 ::: {style="flex: 0 0 auto; font-size: 1em"}
 [Куба (центральное)](../cemeteries/QBA.html) > QBA0222
@@ -110,11 +113,11 @@ include-in-header:
 :::
 
 ::: {style="flex: 0 0 auto;"}
-[[{{< fa solid arrow-left size=sm >}}]{style="vertical-align: middle;"} Предыдущий](../tombstones/QBA0221-I.qmd){.btn  .btn-outline-info .btn-sm role="button"}
+[[{{< fa solid arrow-left size=1x >}}]{style="vertical-align: top;"} QBA0221](../tombstones/QBA0221-I.qmd "Предыдущий памятник"){.btn  .btn-outline-info .btn-sm role="button"}
 :::
 
 ::: {style="flex: 0 0 auto;"}
-[Следующий [{{< fa solid arrow-right size=sm >}}]{style="vertical-align: middle;"}](../tombstones/QBA0223-I.qmd){.btn  .btn-outline-info .btn-sm role="button"}
+[QBA0223 [{{< fa solid arrow-right size=1x >}}]{style="vertical-align: top;"}](../tombstones/QBA0223-I.qmd "Следующий памятник"){.btn  .btn-outline-info .btn-sm role="button"}
 :::
 
 :::
@@ -143,7 +146,7 @@ knitr::include_graphics("../images/QBA0222_3.JPG")
 
 :::
 
-::: {.column width="2%"}
+::: {.column width="2%" style="min-width: 0.6em;"}
 :::
 
 ::: {.column width="78%"}

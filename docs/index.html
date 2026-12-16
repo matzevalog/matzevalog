@@ -23,6 +23,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -42,7 +77,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6ec16951b83d35fac823dce45e66ccd8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-1bf30a861deefc21048b6482275bbab0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -91,6 +126,22 @@ background: #00000000;
 </style>
 <style>
 .reduced-intervals p { margin-bottom: 0; }
+
+li { margin-bottom: 0.6em; }
+
+li.nav-item { margin-bottom: 0; }
+
+pre > code.sourceCode > span {
+    color: var(--bs-body-color);
+    font-size: var(--bs-body-font-size);
+    padding-right: 26px;
+}
+
+div.sourceCode pre,
+div.sourceCode pre code {
+  border: none !important;
+  background-color: transparent !important;
+}
 
 .panel-tabset { margin-left: 2em; }
 
@@ -243,38 +294,58 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
 <section id="условия-использования" class="level3">
 <h3 class="anchored" data-anchor-id="условия-использования">Условия использования</h3>
 <ul>
-<li>Материалы, размещённые в базе данных, публикуются на условиях авторов или правообладателей. По умолчанию используется лицензия <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ru">Creative Commons BY-NC 4.0</a>: разрешено копирование и распространение при условии указания авторства, коммерческое использование запрещено. При наличии дополнительных ограничений это указывается на страницах соответствующих памятников (вкладка <em>Источник</em>).</li>
-<li>Авторские права на каталоги и другие материалы, опубликованные на сайте, принадлежат предоставившим их владельцам. Связаться с правообладателями можно по адресу, указанному в поле <em>Контакты</em> (там же).</li>
-<li>При использовании материалов сайта обязательно наличие действующей ссылки (см. ниже).</li>
+<li>Материалы, размещённые в базе данных, публикуются на условиях авторов и/или правообладателей. Условия использования каталогов указаны на соответствующих страницах кладбищ (вкладка «Права и использование») и отдельных памятников (вкладка «Источник»).</li>
+<li>Авторские права на каталоги и другие материалы, опубликованные на сайте, принадлежат предоставившим их владельцам. Сведения о правообладателях и их контактные данные указываются на страницах каждого кладбища и памятника (те же вкладки).</li>
+<li>При любом использовании материалов сайта в электронном формате или в печатных изданиях обязательно наличие ссылки на Мацевалог (см. правила цитирования ниже).</li>
+<li>Подробно условия использования базы данных и размещённых в ней материлов описаны в <a href="./docs/Terms_of_use.pdf">Пользовательском соглашении</a>. Используя сайт, пользователь принимает условия соглашения в полном объёме.</li>
 </ul>
 </section>
 <section id="правила-цитирования" class="level3">
 <h3 class="anchored" data-anchor-id="правила-цитирования">Правила цитирования</h3>
+<p>Укажите общую ссылку на ресурс, если используется или упоминается база данных в целом, или ссылки на соответствующие каталоги/памятники – если используются конкретные данные.</p>
 <ul>
-<li>Для ссылок в электронном формате укажите название ресурса и активную ссылку (встроенную или отдельно):</li>
-</ul>
-<div style="margin-left: 2em;">
-<p><a href="https://matzevalog.github.io/matzevalog">Мацевалог</a> <em>или</em> Мацевалог (<a href="https://matzevalog.github.io/matzevalog">https://matzevalog.github.io/matzevalog</a>)</p>
-</div>
-<ul>
-<li>Для ссылок в печатных изданиях используйте текст:</li>
+<li>Для ссылок <strong>на ресурс</strong></li>
 </ul>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Текст ссылки</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">BibTeX формат</a></li></ul>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">В электронном формате</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">В печатных изданиях</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">BibTeX формат</a></li></ul>
 <div class="tab-content">
 <div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
-<p>Мороз, Г. А., Васильев, М. Е. (2026). Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0). Москва. DOI: 10.5281/zenodo.21841442. <a href="https://matzevalog.github.io/matzevalog" class="uri">https://matzevalog.github.io/matzevalog</a>.</p>
+<p><a href="https://matzevalog.github.io/matzevalog">«Мацевалог»</a> <em>или</em> «Мацевалог» (<a href="https://matzevalog.github.io/matzevalog" class="uri">https://matzevalog.github.io/matzevalog</a>)</p>
 </div>
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
-<pre><code>@misc{matzevalog,
-  title = {Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0)},
-  author = {Мороз, Георгий Алексеевич and Васильев, Михаил Евгеньевич},
-  year = {2026},
-  publisher = {НИУ ВШЭ, ИВ РАН},
-  address = {Москва},
-  url = {https://matzevalog.github.io/matzevalog},
-  doi = {10.5281/zenodo.21841442},
-}</code></pre>
+<p>Мороз, Г. А., Васильев, М. Е. (2026). Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0). Москва. - DOI: 10.5281/zenodo.21841442. - URL: <a href="https://matzevalog.github.io/matzevalog" class="uri">https://matzevalog.github.io/matzevalog</a> (дата обращения: ДД.ММ.ГГГГ).</p>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="margin-bottom: 0"><pre class="sourceCode default code-overflow-wrap code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>@misc{matzevalog,</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  title = {Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0)},</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  author = {Мороз, Георгий Алексеевич and Васильев, Михаил Евгеньевич},</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  year = {2026},</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  publisher = {НИУ ВШЭ, ИВ РАН},</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  address = {Москва},</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  url = {https://matzevalog.github.io/matzevalog},</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  doi = {10.5281/zenodo.21841442},</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
+<ul>
+<li>Для ссылок <strong>на материалы</strong> – используйте ссылки и описания, размещённые на страницах кладбищ (вкладка «Права и использование») или отдельных памятников (вкладка «Источник»). Например:</li>
+</ul>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">В электронном формате</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">В печатных изданиях</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<div style="margin-bottom: 0.1em">
+<p>Ссылка на каталог:</p>
+</div>
+<p><a href="https://matzevalog.github.io/matzevalog/cemeteries/NVL.html" class="uri">https://matzevalog.github.io/matzevalog/cemeteries/NVL.html</a></p>
+<div style="margin-bottom: 0.1em">
+<p>Ссылка на памятник:</p>
+</div>
+<p><a href="https://matzevalog.github.io/matzevalog/tombstones/QBA1021-I.html" class="uri">https://matzevalog.github.io/matzevalog/tombstones/QBA1021-I.html</a></p>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<p>Каталог еврейского кладбища г. Стародуба / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/SDB.html (дата обращения: ДД.ММ.ГГГГ).</p>
 </div>
 </div>
 </div>
@@ -726,7 +797,8 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
 <p><a href="https://matzevalog.github.io/matzevalog/"><img src="./additional_images/Logo-light.svg" class="footer-logo" style="height:3.2em"></a></p>
 </div>   
     <div class="nav-footer-center">
-<p><span style="vertical-align: middle; color: #af8b4f;"><i class="fa-regular fa-envelope fa-1x" aria-label="envelope"></i></span> <a href="mailto:matzevalog@gmail.com">matzevalog@gmail.com</a></p>
+<p><a href="mailto:matzevalog@gmail.com"><i class="fa-regular fa-envelope fa-1x" aria-label="envelope"></i>{style=“vertical-align: middle; color: #af8b4f;”} matzevalog@gmail.com</a></p>
+<p>[Пользовательское соглашение]{/docs/Terms_of_use.pdf}</p>
 </div>
     <div class="nav-footer-right">
 <p><span style="vertical-align: middle;"><i class="fa-regular fa-copyright fa-sm" aria-label="copyright"></i></span> Интерфейс и структура сайта защищены авторским правом, 2026.</p>
