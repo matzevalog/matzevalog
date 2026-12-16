@@ -313,7 +313,7 @@ for_map |>
 
 Материалы предоставлены для публикации Центром «Сэфер».
 
-::: {style="margin-bottom: 1em"}
+::: {style="margin-bottom: 1.5em"}
 
 ---
 
