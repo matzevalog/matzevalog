@@ -318,7 +318,7 @@ for_map |>
 
 ### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и использование
 
-:::: {.custom-table-wrap}
+:::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
 - - Источник
   - Архив полевых исследований центра «Сэфер»
