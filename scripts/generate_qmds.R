@@ -306,7 +306,7 @@ for_qmd_generation_second_step |>
 
 :::: {{.date-panel}}
 ::: {{.d-flex .align-items-start .gap-2}}
-![](../additional_images/Cradle-bn.svg "Дата рождения"){{width=1.4em .nolightbox style="cursor: help"}}
+![](../additional_images/Cradle-bn.svg "Дата рождения"){{.nolightbox style="width: 1.4em; min-width: 1.2em; cursor: help;"}}
 
 ::: {{style="min-width: 6.5em"}}
 {BDate_GR} 
@@ -316,7 +316,7 @@ for_qmd_generation_second_step |>
 :::
 
 ::: {{.d-flex .align-items-start .gap-2}}
-![](../additional_images/Tombstone-bn.svg "Дата смерти"){{width=1.4em .nolightbox style="cursor: help"}}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){{.nolightbox style="width: 1.4em; min-width: 1.2em; cursor: help;}}
 
 ::: {{}}
 {DDate_GR} 
@@ -379,6 +379,8 @@ include-in-header:
           .name-he-style p {{ font-size: 1.25em; margin-bottom: 0; color: #929292; }}
           .sidebar.sidebar-navigation>* {{ padding-top: 1.1em; }}
           #title-block-header {{ margin-block-end: 0em; }}
+
+          .reduced-intervals p { margin-bottom: 0; }
           
           .date-panel p {{
               margin-top: 0;
@@ -389,7 +391,8 @@ include-in-header:
               display: flex;
               flex-wrap: wrap;
               align-items: flex-start;
-              gap: 1rem 2rem;
+              gap: 0.6rem 2rem;
+              margin-top: 1em;
           }}
                 
          .figure p {{
@@ -434,7 +437,8 @@ include-in-header:
 
           .custom-frame,
           .tab-content {{ 
-            min-width: 20em; 
+            max-width: 100%;
+            width: 100%;
           }}
       
       </style>
@@ -442,7 +446,7 @@ include-in-header:
 
 
 
-::: {{style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0;"}}
+::: {{.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.2em;"}}
 
 ::: {{style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}}
 [{Place2}](../cemeteries/{place_tag}.html) > {Number}
@@ -480,9 +484,7 @@ suppressPackageStartupMessages(library(tidyverse))
 ::: {{style="flex: 1 1 auto; min-width: 0;"}}
 
 ::: {{.custom-frame}}
-:::{{.table-responsive}}
 {name_dates}
-:::
 :::
 
 ::: {{.panel-tabset}}
