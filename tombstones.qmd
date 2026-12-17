@@ -151,8 +151,10 @@ include-after-body:
 ---
 
 ::: {.custom-frame}
+::: {.table-responsive}
 
 :::{#our-data}
 :::
 
+:::
 :::
