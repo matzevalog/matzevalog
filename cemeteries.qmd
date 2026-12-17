@@ -133,7 +133,11 @@ include-after-body:
 
 ### {{< fa table-list size=sm title="Списком" >}} Списком
 
+::: {.table-responsive}
+
 :::{#table-view}
+:::
+
 :::
 
 ::::
