@@ -442,20 +442,15 @@ include-in-header:
 
 
 
-::: {{style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 0;"}}
+::: {{style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0;"}}
 
-::: {{style="flex: 0 0 auto; font-size: 1em"}}
+::: {{style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}}
 [{Place2}](../cemeteries/{place_tag}.html) > {Number}
 :::
 
-::: {{style="flex: 1 1 auto;"}}
-:::
-
-::: {{style="flex: 0 0 auto;"}}
+::: {{.d-flex .gap-2 style="flex: 0 0 auto;"}}
 [[{{{{< fa solid arrow-left size=1x >}}}}]{{style="vertical-align: top;"}} {previous_tomb}](../tombstones/{previous_tomb}-I.qmd "Предыдущий памятник"){{.btn {status_for_previous} .btn-outline-info .btn-sm role="button"}}
-:::
 
-::: {{style="flex: 0 0 auto;"}}
 [{next_tomb} [{{{{< fa solid arrow-right size=1x >}}}}]{{style="vertical-align: top;"}}](../tombstones/{next_tomb}-I.qmd "Следующий памятник"){{.btn {status_for_next} .btn-outline-info .btn-sm role="button"}}
 :::
 
