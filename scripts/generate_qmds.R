@@ -484,7 +484,9 @@ suppressPackageStartupMessages(library(tidyverse))
 ::: {{style="flex: 1 1 auto; min-width: 0;"}}
 
 ::: {{.custom-frame}}
+::: {{.table-responsive}}
 {name_dates}
+:::
 :::
 
 ::: {{.panel-tabset}}
@@ -568,7 +570,7 @@ tibble(`Оригинал` = "{Epitaph}",
 
 #### Ссылка для цитирования
 
-:::{{.table-responsive}}
+::: {{.table-responsive}}
 ```{{.default .code-overflow-wrap style="margin-bottom: 1em; margin-top: 1em;"}}
 {for_cite}
 ```
