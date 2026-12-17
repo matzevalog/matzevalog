@@ -304,30 +304,26 @@ for_qmd_generation_second_step |>
 {Name_HE}
 :::
 
-:::: {{.columns .date-panel style="display: flex; margin-top: 0.8em;"}}
-::: {{.column .text-center style="width: fit-content; flex: 0 0 auto;"}}
+:::: {{.date-panel}}
+::: {{.d-flex .align-items-start .gap-2}}
 ![](../additional_images/Cradle-bn.svg "Дата рождения"){{width=1.4em .nolightbox style="cursor: help"}}
-:::
 
-::: {{.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}}
+::: {{style="min-width: 6.5em"}}
 {BDate_GR} 
 
-[{BDate_HE}]{{style="color: #929292"}}
+[{BDate_HE}]{{.text-muted}}
+:::
 :::
 
-::: {{.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}}
-:::
-
-::: {{.column .text-center style="width: fit-content; flex: 0 0 auto;"}}
+::: {{.d-flex .align-items-start .gap-2}}
 ![](../additional_images/Tombstone-bn.svg "Дата смерти"){{width=1.4em .nolightbox style="cursor: help"}}
-:::
 
-::: {{.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}}
+::: {{}}
 {DDate_GR} 
 
-[{DDate_HE}]{{style="color: #929292"}}
+[{DDate_HE}]{{.text-muted}}
 :::
-
+:::
 ::::
 
 ')) |>
@@ -343,7 +339,7 @@ title: "{Number}"
 place: |
     [{place}](./cemeteries/{place_tag}.html "Перейти на страницу кладбища")
 
-    [{country}]{{style="color: #929292"}}
+    [{country}]{{.text-muted}}
 country-code: {country_code}
 name-ru: "{Name_RU}"
 name-he: "{Name_HE}"
@@ -384,8 +380,16 @@ include-in-header:
           .sidebar.sidebar-navigation>* {{ padding-top: 1.1em; }}
           #title-block-header {{ margin-block-end: 0em; }}
           
-          .date-panel .column p {{margin-top: 0;
-                                  margin-bottom: 0;
+          .date-panel p {{
+              margin-top: 0;
+              margin-bottom: 0;
+          }}
+
+          .date-panel {{
+              display: flex;
+              flex-wrap: wrap;
+              align-items: flex-start;
+              gap: 1rem 2rem;
           }}
                 
          .figure p {{
@@ -464,9 +468,9 @@ suppressPackageStartupMessages(library(tidyverse))
 ```
 
 
-:::: {{.columns}}
+:::: {{style="display: flex; width: 100%; gap: clamp(0.6em, 1.5vw, 1.2em);"}}
 
-::: {{.column width="20%"}}
+::: {{style="flex: 0 0 20%; min-width: 0;"}}
 
 ```{{r}}
 #| lightbox:
@@ -478,10 +482,7 @@ suppressPackageStartupMessages(library(tidyverse))
 
 :::
 
-::: {{.column style="width: 2%; min-width: 0.6em;"}}
-:::
-
-::: {{.column width="78%"}}
+::: {{style="flex: 1 1 auto; min-width: 0;"}}
 
 ::: {{.custom-frame}}
 :::{{.table-responsive}}
