@@ -1,7 +1,7 @@
 ---
 title: "Куба (центральное)"
 subtitle: "Азербайджан"
-description: Центральное кладбище
+description: "Центральное еврейское кладбище Красной Слободы"
 short-title: "Куба--I"
 place: "Куба (Красная Слобода)"
 country: "Азербайджан"
@@ -107,15 +107,13 @@ include-in-header:
       }
 
       .figure img {
-          transition: transform 0.2s ease-in-out, filter 0.2s ease-in-out;
-          filter: brightness(95%);
+          transition: transform 0.2s ease-in-out;
           margin-bottom: 0em;
           display: block;
       }
     
       .figure img:hover {
-          transform: scale(1.00);
-          filter: brightness(105%);
+          transform: scale(1.05);
       }
 
       .figure figcaption {
@@ -223,7 +221,7 @@ library(leaflet)
 library(leaflet.extras)
 
 read_csv("../data/data.csv", show_col_types = FALSE, progress = FALSE) |>
-  filter(place == "Куба (цент.)",
+  filter(place == "Куба (центр.)",
          !is.na(Longitude),
          !is.na(Latitude)) |> 
   mutate(Sex = case_when(Sex == "женский" ~ "женские", 
