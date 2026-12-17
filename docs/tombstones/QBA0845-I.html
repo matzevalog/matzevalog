@@ -77,7 +77,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-1bf30a861deefc21048b6482275bbab0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-02714502f7164b79bab7bb91270929b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
@@ -130,8 +130,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     .sidebar.sidebar-navigation>* { padding-top: 1.1em; }
     #title-block-header { margin-block-end: 0em; }
 
-    .date-panel .column p {margin-top: 0;
-                            margin-bottom: 0;
+    .date-panel p {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    .date-panel {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 1rem 2rem;
     }
 
    .figure p {
@@ -251,22 +259,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 0;">
-<div style="flex: 0 0 auto; font-size: 1em">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0;">
+<div style="flex: 0 1 auto; min-width: 0; font-size: 1em;">
 <p><a href="../cemeteries/QBA.html">Куба (центральное)</a> &gt; QBA0845</p>
 </div>
-<div style="flex: 1 1 auto;">
-
-</div>
-<div style="flex: 0 0 auto;">
+<div class="d-flex gap-2" style="flex: 0 0 auto;">
 <p><a href="../tombstones/QBA0844-I.html" class="btn btn-outline-info btn-sm" role="button" title="Предыдущий памятник"><span style="vertical-align: top;"><i class="fa-solid fa-arrow-left fa-1x" aria-label="arrow-left"></i></span> QBA0844</a></p>
-</div>
-<div style="flex: 0 0 auto;">
 <p><a href="../tombstones/QBA0846-I.html" class="btn btn-outline-info btn-sm" role="button" title="Следующий памятник">QBA0846 <span style="vertical-align: top;"><i class="fa-solid fa-arrow-right fa-1x" aria-label="arrow-right"></i></span></a></p>
 </div>
 </div>
-<div class="columns">
-<div class="column" style="width:20%;">
+<div style="display: flex; width: 100%; gap: clamp(0.6em, 1.5vw, 1.2em);">
+<div style="flex: 0 0 20%; min-width: 0;">
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -290,29 +293,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-</div><div class="column" style="width: 2%; min-width: 0.6em;">
-
-</div><div class="column" style="width:78%;">
+</div>
+<div style="flex: 1 1 auto; min-width: 0;">
 <div class="custom-frame">
+<div class="table-responsive">
 <div class="name-ru-style">
 <p><strong>АБРАМОВА Эстер, дочь Рафаэля (Света Рафоиловна)</strong></p>
 </div>
 <div class="name-he-style">
 <p>אסתר בת רפאל</p>
 </div>
-<div class="columns date-panel" style="display: flex; margin-top: 0.8em;">
-<div class="column text-center" style="width: fit-content; flex: 0 0 auto;">
+<div class="date-panel">
+<div class="d-flex align-items-start gap-2">
 <p><img src="../additional_images/Cradle-bn.svg" title="Дата рождения" class="nolightbox img-fluid" style="cursor: help;width:1.4em"></p>
-</div><div class="column" style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;">
+<div style="min-width: 6.5em">
 <p>23.11.1949</p>
-<p><span style="color: #929292">–</span></p>
-</div><div class="column text-center" style="width: 5%; min-width: 1em; flex: 0 0 auto;">
-
-</div><div class="column text-center" style="width: fit-content; flex: 0 0 auto;">
+<p><span class="text-muted">–</span></p>
+</div>
+</div>
+<div class="d-flex align-items-start gap-2">
 <p><img src="../additional_images/Tombstone-bn.svg" title="Дата смерти" class="nolightbox img-fluid" style="cursor: help;width:1.4em"></p>
-</div><div class="column" style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;">
+<div>
 <p>01.07.1964</p>
-<p><span style="color: #929292">21.Ta.5724</span></p>
+<p><span class="text-muted">21.Ta.5724</span></p>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -401,7 +406,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <hr>
-<div class="custom-table-wrap">
+<div class="custom-table-wrap table-responsive">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 21%">
@@ -425,7 +430,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
-<div class="custom-table-wrap">
+<div class="custom-table-wrap table-responsive">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 21%">
@@ -461,7 +466,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
-<div class="custom-table-wrap">
+<div class="custom-table-wrap table-responsive">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 21%">
@@ -493,7 +498,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
+<div class="table-responsive">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="margin-bottom: 1em; margin-top: 1em;"><pre class="sourceCode default code-overflow-wrap code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Каталог центрального еврейского кладбища Куба. Памятник QBA0845 / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/QBA0845-I (дата обращения: ДД.ММ.ГГГГ).</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
 </div>
 </div>
 </div>
@@ -910,11 +917,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><a href="https://matzevalog.github.io/matzevalog/"><img src="../additional_images/Logo-light.svg" class="footer-logo" style="height:3.2em"></a></p>
 </div>   
     <div class="nav-footer-center">
-<p><a href="mailto:matzevalog@gmail.com"><span style="vertical-align: middle;"><i class="fa-regular fa-envelope fa-1x" aria-label="envelope"></i></span> matzevalog@gmail.com</a></p>
+<p><a href="mailto:matzevalog@gmail.com"><span style="vertical-align: top;"><i class="fa-regular fa-envelope fa-1x" aria-label="envelope"></i></span> matzevalog@gmail.com</a></p>
 <p><a href="../docs/Terms_of_use.pdf">Пользовательское соглашение</a></p>
 </div>
     <div class="nav-footer-right">
-<p><span style="vertical-align: middle;"><i class="fa-regular fa-copyright fa-sm" aria-label="copyright"></i></span> Интерфейс и структура сайта защищены авторским правом, 2026.</p>
+<p><span style="vertical-align: top;"><i class="fa-regular fa-copyright fa-sm" aria-label="copyright"></i></span> Интерфейс и структура сайта защищены авторским правом, 2026.</p>
 <p>Материалы публикуются на условиях правообладателей.</p>
 </div>
   </div>

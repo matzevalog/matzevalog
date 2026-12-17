@@ -3,7 +3,7 @@ title: "NVL0609"
 place: |
     [Невель](./cemeteries/NVL.html "Перейти на страницу кладбища")
 
-    [Россия]{style="color: #929292"}
+    [Россия]{.text-muted}
 country-code: RU
 name-ru: "ТУРНОВСКИЙ Ицхак, сын Йехуды Лейба (Исаак Лейбович)"
 name-he: "יצחק בן הודה לייב"
@@ -45,8 +45,16 @@ include-in-header:
           .sidebar.sidebar-navigation>* { padding-top: 1.1em; }
           #title-block-header { margin-block-end: 0em; }
           
-          .date-panel .column p {margin-top: 0;
-                                  margin-bottom: 0;
+          .date-panel p {
+              margin-top: 0;
+              margin-bottom: 0;
+          }
+
+          .date-panel {
+              display: flex;
+              flex-wrap: wrap;
+              align-items: flex-start;
+              gap: 1rem 2rem;
           }
                 
          .figure p {
@@ -99,20 +107,15 @@ include-in-header:
 
 
 
-::: {style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 1rem; margin-top: 0;"}
+::: {style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0;"}
 
-::: {style="flex: 0 0 auto; font-size: 1em"}
+::: {style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}
 [Невель](../cemeteries/NVL.html) > NVL0609
 :::
 
-::: {style="flex: 1 1 auto;"}
-:::
-
-::: {style="flex: 0 0 auto;"}
+::: {.d-flex .gap-2 style="flex: 0 0 auto;"}
 [[{{< fa solid arrow-left size=1x >}}]{style="vertical-align: top;"} NVL0608a](../tombstones/NVL0608a-I.qmd "Предыдущий памятник"){.btn  .btn-outline-info .btn-sm role="button"}
-:::
 
-::: {style="flex: 0 0 auto;"}
 [NVL0610 [{{< fa solid arrow-right size=1x >}}]{style="vertical-align: top;"}](../tombstones/NVL0610-I.qmd "Следующий памятник"){.btn  .btn-outline-info .btn-sm role="button"}
 :::
 
@@ -125,9 +128,9 @@ suppressPackageStartupMessages(library(tidyverse))
 ```
 
 
-:::: {.columns}
+:::: {style="display: flex; width: 100%; gap: clamp(0.6em, 1.5vw, 1.2em);"}
 
-::: {.column width="20%"}
+::: {style="flex: 0 0 20%; min-width: 0;"}
 
 ```{r}
 #| lightbox:
@@ -140,12 +143,10 @@ knitr::include_graphics("../images/NVL0609_1.jpg")
 
 :::
 
-::: {.column style="width: 2%; min-width: 0.6em;"}
-:::
-
-::: {.column width="78%"}
+::: {style="flex: 1 1 auto; min-width: 0;"}
 
 ::: {.custom-frame}
+:::{.table-responsive}
 ::: {.name-ru-style}
 **ТУРНОВСКИЙ Ицхак, сын Йехуды Лейба (Исаак Лейбович)**
 :::
@@ -154,32 +155,29 @@ knitr::include_graphics("../images/NVL0609_1.jpg")
 יצחק בן הודה לייב
 :::
 
-:::: {.columns .date-panel style="display: flex; margin-top: 0.8em;"}
-::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
+:::: {.date-panel}
+::: {.d-flex .align-items-start .gap-2}
 ![](../additional_images/Cradle-bn.svg "Дата рождения"){width=1.4em .nolightbox style="cursor: help"}
-:::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; min-width: 6.5em; padding-left: 0.6em;"}
+::: {style="min-width: 6.5em"}
 -.-.1888 
 
-[--]{style="color: #929292"}
+[--]{.text-muted}
+:::
 :::
 
-::: {.column .text-center style="width: 5%; min-width: 1em; flex: 0 0 auto;"}
-:::
-
-::: {.column .text-center style="width: fit-content; flex: 0 0 auto;"}
+::: {.d-flex .align-items-start .gap-2}
 ![](../additional_images/Tombstone-bn.svg "Дата смерти"){width=1.4em .nolightbox style="cursor: help"}
-:::
 
-::: {.column style="flex: 0 0 auto; width: fit-content; padding-left: 0.6em;"}
+::: {}
 -.-.1961 
 
-[16.Te.5722]{style="color: #929292"}
+[16.Te.5722]{.text-muted}
 :::
-
+:::
 ::::
 
+:::
 :::
 
 ::: {.panel-tabset}
@@ -214,7 +212,7 @@ tibble(`Оригинал` = "פˇנ
 
 ---
 
-:::: {.custom-table-wrap}
+:::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
 - - Примечания
   -  
@@ -230,7 +228,7 @@ tibble(`Оригинал` = "פˇנ
 
 #### Памятник
 
-:::: {.custom-table-wrap}
+:::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
 - - Тип памятника
   - стела
@@ -255,7 +253,7 @@ tibble(`Оригинал` = "פˇנ
 
 #### Источник
 
-:::: {.custom-table-wrap}
+:::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
 - - Место хранения
   - Архив полевых исследований Центра «Сэфер»
@@ -277,9 +275,11 @@ tibble(`Оригинал` = "פˇנ
 
 #### Ссылка для цитирования
 
+:::{.table-responsive}
 ```{.default .code-overflow-wrap style="margin-bottom: 1em; margin-top: 1em;"}
 Каталог еврейского кладбища г. Невеля. Памятник NVL0609 / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/NVL0609-I (дата обращения: ДД.ММ.ГГГГ).
 ```
+:::
 
 :::
 
