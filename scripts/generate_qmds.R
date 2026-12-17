@@ -434,12 +434,6 @@ include-in-header:
             border: none !important;
             background-color: transparent !important;
           }}
-
-          .custom-frame,
-          .tab-content {{ 
-            max-width: 100%;
-            width: 100%;
-          }}
       
       </style>
 ---
