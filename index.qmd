@@ -123,9 +123,9 @@ include-in-header:
 ### В электронном формате
 
 ::: {.table-responsive}
-| [«Мацевалог»](https://matzevalog.github.io/matzevalog) 
-| *или* 
-| «Мацевалог» (<https://matzevalog.github.io/matzevalog>)
+[«Мацевалог»](https://matzevalog.github.io/matzevalog)\
+*или*\
+«Мацевалог» (<https://matzevalog.github.io/matzevalog>)
 :::
 
 ### В печатных изданиях
