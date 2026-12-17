@@ -107,14 +107,13 @@ include-in-header:
       }
 
       .figure img {
-          transition: filter 0.2s ease-in-out;
-          filter: brightness(95%);
+          transition: transform 0.2s ease-in-out;
           margin-bottom: 0em;
           display: block;
       }
     
       .figure img:hover {
-          filter: brightness(105%);
+          transform: scale(1.05);
       }
 
       .figure figcaption {
