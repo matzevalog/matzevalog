@@ -484,7 +484,9 @@ suppressPackageStartupMessages(library(tidyverse))
 ::: {{.column width="78%"}}
 
 ::: {{.custom-frame}}
+:::{{.table-responsive}}
 {name_dates}
+:::
 :::
 
 ::: {{.panel-tabset}}
@@ -505,7 +507,7 @@ tibble(`Оригинал` = "{Epitaph}",
 
 ---
 
-:::: {{.custom-table-wrap}}
+:::: {{.custom-table-wrap .table-responsive}}
 ::: {{.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}}
 - - Примечания
   - {Notes_RU}
@@ -521,7 +523,7 @@ tibble(`Оригинал` = "{Epitaph}",
 
 #### Памятник
 
-:::: {{.custom-table-wrap}}
+:::: {{.custom-table-wrap .table-responsive}}
 ::: {{.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}}
 - - Тип памятника
   - {Tomb_type}
@@ -546,7 +548,7 @@ tibble(`Оригинал` = "{Epitaph}",
 
 #### Источник
 
-:::: {{.custom-table-wrap}}
+:::: {{.custom-table-wrap .table-responsive}}
 ::: {{.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}}
 - - Место хранения
   - {Archive}
@@ -568,9 +570,11 @@ tibble(`Оригинал` = "{Epitaph}",
 
 #### Ссылка для цитирования
 
+:::{{.table-responsive}}
 ```{{.default .code-overflow-wrap style="margin-bottom: 1em; margin-top: 1em;"}}
 {for_cite}
 ```
+:::
 
 :::
 
