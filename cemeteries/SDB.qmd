@@ -43,8 +43,8 @@ include-in-header:
       }
 
       .custom-frame {
-        padding-top: 0.6em;
-        padding-bottom: 0.2em;
+        padding-top: 0.8em;
+        padding-bottom: 0.4em;
       }
 
       .panel-tabset { margin-top: 2em; }
