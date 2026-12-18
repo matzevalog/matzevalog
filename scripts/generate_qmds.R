@@ -363,7 +363,7 @@ include-in-header:
       <style>
          .quarto-title {{ display: none; }}
          .tab-content {{
-            padding-top: 0.2em;
+            padding-top: 0.6em;
             padding-bottom: 0.2em;
          }}
          .panel-tabset {{ margin-top: 1em; }}
