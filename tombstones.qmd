@@ -56,6 +56,12 @@ include-in-header:
               margin-bottom: 0;
          }
 
+         .listing-pagination,
+         ul.pagination { 
+            margin-top: 0em;
+            margin-bottom: 0em; 
+         }
+
          ul.pagination li {
             padding-right: 0;
          }
@@ -93,8 +99,6 @@ include-in-header:
             background-color: #dbae65;
             border-color: #dbae65;
           }
-
-         .listing-pagination { margin-bottom: 2.5em; }
 
          .sidebar-item-text.sidebar-link.text-start {
             font-weight: regular;
