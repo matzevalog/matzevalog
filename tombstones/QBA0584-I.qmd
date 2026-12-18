@@ -48,6 +48,8 @@ include-in-header:
           .name-he-style p { font-size: 1.25em; margin-bottom: 0; color: #929292; }
           .sidebar.sidebar-navigation>* { padding-top: 1.1em; }
           #title-block-header { margin-block-end: 0em; }
+
+          .reduced-intervals p { margin-bottom: 0; }
           
           .date-panel p {
               margin-top: 0;
@@ -58,7 +60,8 @@ include-in-header:
               display: flex;
               flex-wrap: wrap;
               align-items: flex-start;
-              gap: 1rem 2rem;
+              gap: 0.6rem 2rem;
+              margin-top: 1em;
           }
                 
          .figure p {
@@ -100,18 +103,13 @@ include-in-header:
             border: none !important;
             background-color: transparent !important;
           }
-
-          .custom-frame,
-          .tab-content { 
-            min-width: 20em; 
-          }
       
       </style>
 ---
 
 
 
-::: {style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0;"}
+::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.2em;"}
 
 ::: {style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}
 [Куба (центральное)](../cemeteries/QBA.html) > QBA0584
@@ -151,7 +149,7 @@ knitr::include_graphics("../images/QBA0584_2.JPG")
 ::: {style="flex: 1 1 auto; min-width: 0;"}
 
 ::: {.custom-frame}
-:::{.table-responsive}
+::: {.table-responsive}
 ::: {.name-ru-style}
 **ШАУЛОВА Пнина, дочь Аарона (Панино Агаруновна)**
 :::
@@ -162,7 +160,7 @@ knitr::include_graphics("../images/QBA0584_2.JPG")
 
 :::: {.date-panel}
 ::: {.d-flex .align-items-start .gap-2}
-![](../additional_images/Cradle-bn.svg "Дата рождения"){width=1.4em .nolightbox style="cursor: help"}
+![](../additional_images/Cradle-bn.svg "Дата рождения"){.nolightbox style="width: 1.4em; min-width: 1.2em; cursor: help;"}
 
 ::: {style="min-width: 6.5em"}
 -.-.1914 
@@ -172,7 +170,7 @@ knitr::include_graphics("../images/QBA0584_2.JPG")
 :::
 
 ::: {.d-flex .align-items-start .gap-2}
-![](../additional_images/Tombstone-bn.svg "Дата смерти"){width=1.4em .nolightbox style="cursor: help"}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){.nolightbox style="width: 1.4em; min-width: 1.2em; cursor: help;}
 
 ::: {}
 18.09.2012 
@@ -280,7 +278,7 @@ tibble(`Оригинал` = "פ׳נ׳
 
 #### Ссылка для цитирования
 
-:::{.table-responsive}
+::: {.table-responsive}
 ```{.default .code-overflow-wrap style="margin-bottom: 1em; margin-top: 1em;"}
 Каталог центрального еврейского кладбища Куба. Памятник QBA0584 / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/QBA0584-I (дата обращения: ДД.ММ.ГГГГ).
 ```

@@ -130,6 +130,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     .sidebar.sidebar-navigation>* { padding-top: 1.1em; }
     #title-block-header { margin-block-end: 0em; }
 
+    .reduced-intervals p { margin-bottom: 0; }
+
     .date-panel p {
         margin-top: 0;
         margin-bottom: 0;
@@ -139,7 +141,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         display: flex;
         flex-wrap: wrap;
         align-items: flex-start;
-        gap: 1rem 2rem;
+        gap: 0.6rem 2rem;
+        margin-top: 1em;
     }
 
    .figure p {
@@ -180,11 +183,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     div.sourceCode pre code {
       border: none !important;
       background-color: transparent !important;
-    }
-
-    .custom-frame,
-    .tab-content {
-      min-width: 20em;
     }
 
 </style>
@@ -259,7 +257,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0;">
+<div class="reduced-intervals" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.2em;">
 <div style="flex: 0 1 auto; min-width: 0; font-size: 1em;">
 <p><a href="../cemeteries/QBA.html">Куба (центральное)</a> &gt; QBA0751</p>
 </div>
@@ -298,14 +296,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <div class="date-panel">
 <div class="d-flex align-items-start gap-2">
-<p><img src="../additional_images/Cradle-bn.svg" title="Дата рождения" class="nolightbox img-fluid" style="cursor: help;width:1.4em"></p>
+<p><img src="../additional_images/Cradle-bn.svg" title="Дата рождения" class="nolightbox img-fluid" style="width: 1.4em; min-width: 1.2em; cursor: help;"></p>
 <div style="min-width: 6.5em">
 <p>-.-.1902</p>
 <p><span class="text-muted">–</span></p>
 </div>
 </div>
 <div class="d-flex align-items-start gap-2">
-<p><img src="../additional_images/Tombstone-bn.svg" title="Дата смерти" class="nolightbox img-fluid" style="cursor: help;width:1.4em"></p>
+<p><img src="../additional_images/Tombstone-bn.svg" title="Дата смерти" class="img-fluid">{.nolightbox style=“width: 1.4em; min-width: 1.2em; cursor: help;}</p>
 <div>
 <p>-.-.1936</p>
 <p><span class="text-muted">18.Ta.5701</span></p>

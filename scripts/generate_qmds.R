@@ -380,7 +380,7 @@ include-in-header:
           .sidebar.sidebar-navigation>* {{ padding-top: 1.1em; }}
           #title-block-header {{ margin-block-end: 0em; }}
 
-          .reduced-intervals p { margin-bottom: 0; }
+          .reduced-intervals p {{ margin-bottom: 0; }}
           
           .date-panel p {{
               margin-top: 0;
