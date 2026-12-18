@@ -104,7 +104,11 @@ include-in-header:
           padding-right: 26px;
       }
 
-      div.sourceCode { background-color: #fff !important; }
+      div.sourceCode { 
+        background-color: #fff !important; 
+        margin-top: 0.5em;
+        margin-bottom: 0.5em;
+      }
 
       div.sourceCode pre, 
       div.sourceCode pre code {
