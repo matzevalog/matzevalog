@@ -106,8 +106,8 @@ include-in-header:
 
       div.sourceCode { 
         background-color: #fff !important; 
-        margin-top: 0.5em;
-        margin-bottom: 0.5em;
+        margin-top: 0.5em !important;
+        margin-bottom: 0.5em !important;
       }
 
       div.sourceCode pre, 
@@ -329,7 +329,7 @@ for_map |>
 - - Как цитировать
   - 
 
-    ```{.default .code-overflow-wrap style="margin-bottom: 0"}
+    ```{.default .code-overflow-wrap}
 Каталог еврейского кладбища г. Стародуба / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/SDB.html (дата обращения: ДД.ММ.ГГГГ).
     ```
 :::
