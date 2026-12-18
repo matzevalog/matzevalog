@@ -429,8 +429,8 @@ include-in-header:
 
           div.sourceCode {{ 
           background-color: #f9f9f9;
-          margin-top: 0.5em;
-          margin-bottom: 0.5em;
+          margin-top: 0.5em !important;
+          margin-bottom: 0.5em !important;
           }}
 
           div.sourceCode pre, 
@@ -569,7 +569,7 @@ tibble(`Оригинал` = "{Epitaph}",
 #### Ссылка для цитирования
 
 ::: {{.table-responsive}}
-```{{.default .code-overflow-wrap style="margin-bottom: 1em; margin-top: 1em;"}}
+```{{.default .code-overflow-wrap}}
 {for_cite}
 ```
 :::
