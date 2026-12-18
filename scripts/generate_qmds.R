@@ -362,10 +362,13 @@ include-in-header:
   - text: |
       <style>
          .quarto-title {{ display: none; }}
+
+         .custom-frame
          .tab-content {{
             padding-top: 0.8em;
             padding-bottom: 0.4em;
          }}
+
          .panel-tabset {{ margin-top: 1em; }}
          table tbody tr:nth-of-type(odd) {{
             background-color: rgba(0, 0, 0, 0.04) !important;
@@ -392,7 +395,7 @@ include-in-header:
               flex-wrap: wrap;
               align-items: flex-start;
               gap: 0.6rem 2rem;
-              margin-top: 1em;
+              margin-top: 0.8em;
           }}
                 
          .figure p {{
