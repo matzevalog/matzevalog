@@ -267,22 +267,22 @@ for_map |>
 
 ### [{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"}  Каталог
 
+::: {style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 1.5rem;"}
+
+::: {style="flex: 999 1 240px;"}
 Исследование и каталогизация кладбища проведены в 2018 году в рамках [исследовательской полевой школы](https://sefer.ru/rus/education/educational_programmes/Summer/breansk_starodub.php), организованной Центром «Сэфер» и Институтом славяноведения РАН.
 
 Работа по каталогизации включала комплексное описание всех сохранившихся надгробных памятников, а также выполнение геодезической съёмки некрополя. В электронном каталоге, подготовленном по результатам экспедиции, доступны подробные сведения о каждом надгробии, а также карта кладбища в онлайн- и pdf-форматах. 
 
 Материалы предоставлены для публикации Центром «Сэфер», каталог готовится к публикации.
-
-::: {style="margin-bottom: 1.2em"}
-
----
-
 :::
 
-::: {.d-flex .flex-wrap .gap-3 .mt-3}
-[{{< fa solid magnifying-glass size=sm >}} Перейти в каталог]{.btn .btn-outline-info .disabled .d-inline-flex .align-items-center .gap-2 role="button" aria-disabled="true"}
+::: {style="flex: 1 0 auto; display: flex; flex-direction: column; align-items: stretch; gap: 0.8rem;"}
+[{{< fa solid magnifying-glass size=sm >}} Перейти в каталог]{.btn .btn-outline-info .btn-sm .disabled role="button" aria-disabled="true"}
 
-[{{< fa solid download size=sm >}} Скачать данные]{.btn .btn-outline-info .disabled .d-inline-flex .align-items-center .gap-2 role="button" aria-disabled="true"}
+[{{< fa solid download size=sm >}} Скачать данные]{.btn .btn-outline-info .btn-sm .disabled role="button" aria-disabled="true"}
+:::
+
 :::
 
 ### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;"} Статистика
