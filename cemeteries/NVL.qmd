@@ -46,6 +46,8 @@ include-in-header:
 
       .panel-tabset { margin-top: 2em; }
 
+      div.quarto-layout-panel { margin-bottom: 0; }
+
       .custom-frame {
         padding-top: 0.8em;
         padding-bottom: 0.4em;
@@ -304,13 +306,13 @@ for_map |>
 Материалы предоставлены для публикации Центром «Сэфер».
 
 
-:::{style="margin-bottom: 1.5em"}
+:::{style="margin-bottom: 1.2em"}
 
 ---
 
 :::
 
-::: {.columns}
+::: {.columns .reduced-intervals}
 
 ::: {.column style="width: fit-content"}
 [[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Смотреть каталог](/tombstones.qmd#category=c:NVL){.btn .btn-outline-info role="button"}
