@@ -363,8 +363,8 @@ include-in-header:
       <style>
          .quarto-title {{ display: none; }}
          .tab-content {{
-            padding-top: 0.6em;
-            padding-bottom: 0.2em;
+            padding-top: 0.8em;
+            padding-bottom: 0.4em;
          }}
          .panel-tabset {{ margin-top: 1em; }}
          table tbody tr:nth-of-type(odd) {{
@@ -427,14 +427,18 @@ include-in-header:
             padding-right: 26px;
           }}
 
-          div.sourceCode {{ background-color: #f9f9f9; }}
+          div.sourceCode {{ 
+          background-color: #f9f9f9;
+          margin-top: 0.5em;
+          margin-bottom: 0.5em;
+          }}
 
           div.sourceCode pre, 
           div.sourceCode pre code {{
             border: none !important;
             background-color: transparent !important;
           }}
-      
+
       </style>
 ---
 
