@@ -38,6 +38,11 @@ include-in-header:
 
       .panel-tabset { margin-left: 2em; }
 
+      .tab-content {
+        padding-top: 1em;
+        padding-bottom: 0.6em;
+      }
+
       .hover-color img {
             filter: grayscale(100%) brightness(140%);
             transition: filter 0.2s ease;
