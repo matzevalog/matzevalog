@@ -42,6 +42,11 @@ include-in-header:
         margin-bottom: 0;
       }
 
+      .custom-frame {
+        padding-top: 0.6em;
+        padding-bottom: 0.2em;
+      }
+
       .panel-tabset { margin-top: 2em; }
 
       #title-block-header .quarto-title-banner {
