@@ -49,6 +49,8 @@ include-in-header:
 
       .panel-tabset { margin-top: 2em; }
 
+      div.quarto-layout-panel { margin-bottom: 0; }
+
       #title-block-header .quarto-title-banner {
         display: grid !important;
         align-items: center;
@@ -271,7 +273,7 @@ for_map |>
 
 Материалы предоставлены для публикации Центром «Сэфер», каталог готовится к публикации.
 
-::: {style="margin-bottom: 1.5em"}
+::: {style="margin-bottom: 1.2em"}
 
 ---
 
