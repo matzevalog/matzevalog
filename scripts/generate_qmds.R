@@ -316,7 +316,7 @@ for_qmd_generation_second_step |>
 :::
 
 ::: {{.d-flex .align-items-start .gap-2}}
-![](../additional_images/Tombstone-bn.svg "Дата смерти"){{.nolightbox style="width: 1.4em; min-width: 1.2em; cursor: help;}}
+![](../additional_images/Tombstone-bn.svg "Дата смерти"){{.nolightbox style="width: 1.4em; min-width: 1.2em; cursor: help;"}}
 
 ::: {{}}
 {DDate_GR} 
