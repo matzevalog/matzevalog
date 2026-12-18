@@ -84,7 +84,12 @@ include-in-header:
         border: none !important;
         border-bottom: none !important;
         border-top: none !important;
-      } 
+      }
+
+      .custom-frame {
+        padding-top: 0.6em;
+        padding-bottom: 0.2em;
+      }
 
       pre > code.sourceCode > span {
           color: var(--bs-body-color);
