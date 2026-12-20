@@ -109,6 +109,14 @@ include-in-header:
               color: var(--bs-link-hover-color);
           }
 
+          .quarto-listing {
+              padding-bottom: 0em;
+          }
+
+          .table-responsive {
+              padding-top: 0.4em;
+          }
+
       </style>
 
 include-after-body:
