@@ -125,14 +125,14 @@ include-in-header:
 
 ::: {.panel-tabset}
 
-### В электронном формате
+### Электронный формат
 
 ::: {.table-responsive .reduced-intervals}
 [«Мацевалог»](https://matzevalog.github.io/matzevalog) *или*\
 «Мацевалог» (<https://matzevalog.github.io/matzevalog>)
 :::
 
-### В печатных изданиях
+### Печатные издания
 
 ::: {.table-responsive .reduced-intervals}
 Мороз, Г. А., Васильев, М. Е. (2026). Мацевалог: корпус еврейской надгробной эпиграфики
@@ -161,7 +161,7 @@ include-in-header:
 
 ::: {.panel-tabset}
 
-### В электронном формате
+### Электронный формат
 
 ::: {.table-responsive .reduced-intervals}
 Ссылка на каталог:
@@ -175,7 +175,7 @@ include-in-header:
 <https://matzevalog.github.io/matzevalog/tombstones/QBA1021-I.html>
 :::
 
-### В печатных изданиях
+### Печатные издания
 
 ::: {.table-responsive .reduced-intervals}
 Каталог еврейского кладбища г. Стародуба / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/SDB.html (дата обращения: ДД.ММ.ГГГГ).
