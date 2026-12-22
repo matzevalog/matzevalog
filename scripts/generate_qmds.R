@@ -373,11 +373,13 @@ include-in-header:
          table tbody tr:nth-of-type(odd) {{
             background-color: rgba(0, 0, 0, 0.04) !important;
          }}
+
          table, table tr, table th, table td {{
             border: none !important;
             border-bottom: none !important;
             border-top: none !important;
          }}
+
           .name-ru-style p {{ font-size: 1.2em; margin-bottom: 0.1em; }}
           .name-he-style p {{ font-size: 1.25em; margin-bottom: 0; color: #929292; }}
           .sidebar.sidebar-navigation>* {{ padding-top: 1.1em; }}
@@ -418,6 +420,12 @@ include-in-header:
           .custom-table td:nth-child(1) {{
               color: #929292;
           }}
+
+          table.caption-top.table-sm th:first-child,
+          table.caption-top.table-sm td:first-child {
+            width: 28%;
+            white-space: nowrap;
+          }
 
           .table-striped tr {{
             --bs-table-accent-bg: #fff;
