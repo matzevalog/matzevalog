@@ -240,9 +240,16 @@ tombIcons <- icons(
 )
 
 for_map |> 
-  leaflet() |>  
-  addTiles(group = "OSM") |> 
-  addProviderTiles(providers$Esri.WorldImagery, group = "Esri") |> 
+  leaflet(options = leafletOptions(maxZoom = 21)) |>  
+  addTiles(
+    group = "OSM",
+    options = tileOptions(maxZoom = 21, maxNativeZoom = 18)
+  ) |> 
+  addProviderTiles(
+    providers$Esri.WorldImagery,
+    group = "Esri",
+    options = providerTileOptions(maxZoom = 21, maxNativeZoom = 18)
+  ) |> 
   addMarkers(lng = ~Longitude,
              lat = ~Latitude,
              label = ~Number,
@@ -256,7 +263,7 @@ for_map |>
   addLayersControl(baseGroups = c("Esri","OSM"), 
                    overlayGroups = c("мужские","женские","смешанные","неизвестные")) |> 
   addSearchFeatures(targetGroups = c("мужские","женские","смешанные","неизвестные"),
-                    options = searchFeaturesOptions(zoom = 20,
+                    options = searchFeaturesOptions(zoom = 19,
                                                     position = "topright"))
 ```
 
