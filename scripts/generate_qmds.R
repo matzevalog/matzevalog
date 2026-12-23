@@ -422,10 +422,10 @@ include-in-header:
           }}
 
           table.caption-top.table-sm th:first-child,
-          table.caption-top.table-sm td:first-child {
+          table.caption-top.table-sm td:first-child {{
             width: 28%;
             white-space: nowrap;
-          }
+          }}
 
           .table-striped tr {{
             --bs-table-accent-bg: #fff;
