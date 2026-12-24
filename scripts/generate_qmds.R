@@ -427,6 +427,13 @@ include-in-header:
             white-space: nowrap;
           }}
 
+          table.caption-top.table-sm td:nth-child(2) {{
+              color: #929292;
+              font-size: x-small;
+              padding-right: 0.5em;
+              padding-left: 0.5em;
+          }}
+
           .table-striped tr {{
             --bs-table-accent-bg: #fff;
             vertical-align: middle;
