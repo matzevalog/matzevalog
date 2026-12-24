@@ -143,13 +143,13 @@ include-in-header:
       </style>
 ---
 
-::: {{.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.5em;"}}
+::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.5em;"}
 
-::: {{style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}}
+::: {style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}
 [Кладбища](../cemeteries.qmd) > SDB
 :::
 
-::: {{.d-flex .gap-2 style="flex: 0 0 auto;"}}
+::: {style="flex: 0 0 auto;"}
 [[{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"} Cмотреть каталог](../tombstones.qmd#category=c:SDB){.btn .disabled .btn-outline-info .btn-sm role="button"}
 :::
 
