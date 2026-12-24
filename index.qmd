@@ -128,8 +128,7 @@ include-in-header:
 ### Электронный формат
 
 ::: {.table-responsive .reduced-intervals}
-[«Мацевалог»](https://matzevalog.github.io/matzevalog) *или*\
-«Мацевалог» (<https://matzevalog.github.io/matzevalog>)
+[«Мацевалог»](https://matzevalog.github.io/matzevalog) или [«Мацевалог: корпус еврейской надгробной эпиграфики»](https://matzevalog.github.io/matzevalog)
 :::
 
 ### Печатные издания
