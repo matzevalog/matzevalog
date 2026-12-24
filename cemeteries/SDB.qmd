@@ -143,8 +143,16 @@ include-in-header:
       </style>
 ---
 
-::: {style="font-size: 1em; margin-bottom: 1.5em"}
+::: {{.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.5em;"}}
+
+::: {{style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}}
 [Кладбища](../cemeteries.qmd) > SDB
+:::
+
+::: {{.d-flex .gap-2 style="flex: 0 0 auto;"}}
+[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"} Cмотреть каталог](../tombstones.qmd#category=c:SDB){.btn .disabled .btn-outline-info .btn-sm role="button"}
+:::
+
 :::
 
 ::: {.custom-frame}
@@ -274,22 +282,30 @@ for_map |>
 
 ### [{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"}  Каталог
 
-::: {style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 1.5rem;"}
-
-::: {style="flex: 999 1 240px;"}
 Исследование и каталогизация кладбища проведены в 2018 году в рамках [исследовательской полевой школы](https://sefer.ru/rus/education/educational_programmes/Summer/breansk_starodub.php), организованной Центром «Сэфер» и Институтом славяноведения РАН.
 
 Работа по каталогизации включала комплексное описание всех сохранившихся надгробных памятников, а также выполнение геодезической съёмки некрополя. В электронном каталоге, подготовленном по результатам экспедиции, доступны подробные сведения о каждом надгробии, а также карта кладбища в онлайн- и pdf-форматах. 
 
 Материалы предоставлены для публикации Центром «Сэфер», каталог готовится к публикации.
+
+:::{style="margin-bottom: 1.2em"}
+
+---
+
 :::
 
-::: {style="flex: 1 0 auto; display: flex; flex-direction: column; align-items: stretch; gap: 0.8rem;"}
-[{{< fa solid magnifying-glass size=sm >}} Перейти в каталог]{.btn .btn-outline-info .btn-sm .disabled role="button" aria-disabled="true"}
+::: {.columns .reduced-intervals}
 
-[{{< fa solid download size=sm >}} Скачать данные]{.btn .btn-outline-info .btn-sm .disabled role="button" aria-disabled="true"}
+::: {.column style="width: fit-content"}
+[[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Смотреть каталог](/tombstones.qmd#category=c:SDB){.btn .disabled .btn-outline-info role="button"}
 :::
 
+::: {.column style="width: 1em"}
+:::
+
+::: {.column style="width: fit-content"}
+[[{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Скачать данные](../data/SDB_data.xlsx){.btn .disabled .btn-outline-info role="button"}
+:::
 :::
 
 ### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;"} Статистика
