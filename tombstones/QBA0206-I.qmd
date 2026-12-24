@@ -30,19 +30,24 @@ include-in-header:
   - text: |
       <style>
          .quarto-title { display: none; }
+
+         .custom-frame
          .tab-content {
             padding-top: 0.8em;
             padding-bottom: 0.4em;
          }
+
          .panel-tabset { margin-top: 1em; }
          table tbody tr:nth-of-type(odd) {
             background-color: rgba(0, 0, 0, 0.04) !important;
          }
+
          table, table tr, table th, table td {
             border: none !important;
             border-bottom: none !important;
             border-top: none !important;
          }
+
           .name-ru-style p { font-size: 1.2em; margin-bottom: 0.1em; }
           .name-he-style p { font-size: 1.25em; margin-bottom: 0; color: #929292; }
           .sidebar.sidebar-navigation>* { padding-top: 1.1em; }
@@ -60,7 +65,7 @@ include-in-header:
               flex-wrap: wrap;
               align-items: flex-start;
               gap: 0.6rem 2rem;
-              margin-top: 1em;
+              margin-top: 0.8em;
           }
                 
          .figure p {
@@ -82,6 +87,12 @@ include-in-header:
 
           .custom-table td:nth-child(1) {
               color: #929292;
+          }
+
+          table.caption-top.table-sm th:first-child,
+          table.caption-top.table-sm td:first-child {
+            width: 28%;
+            white-space: nowrap;
           }
 
           .table-striped tr {
@@ -112,7 +123,7 @@ include-in-header:
 
 
 
-::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.2em;"}
+::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.5em;"}
 
 ::: {style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}
 [Куба (центральное)](../cemeteries/QBA.html) > QBA0206
