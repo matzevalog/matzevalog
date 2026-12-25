@@ -60,7 +60,6 @@ $link-decoration: none;
 
 .download-listing td:nth-child(1) {
   width: 1%;
-  color: var(--bs-link-hover-color);
 }
 
 .download-listing td:nth-child(2) {
@@ -75,9 +74,14 @@ $link-decoration: none;
   width: 100%;
   border-radius: var(--bs-border-radius);
   padding: 1em;
-  background-color: var(--bs-table-striped-bg);
+  background-color: #f9f9f9;
 }
 
+.gray-frame ul {
+  margin-bottom: 0;
+  padding-left: 1em;
+}
+  
 .nav-footer {
     display: flex;
     align-items: center;
