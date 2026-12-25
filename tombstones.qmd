@@ -27,8 +27,12 @@ include-in-header:
             margin-bottom: 0em;
          }
 
+         .custom-frame {
+            padding: 0.6em;
+         }
+
          .table-responsive {
-            padding-top: 0.4em;
+            padding: 0.4em;
          }
 
          .quarto-listing {
