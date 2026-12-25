@@ -365,8 +365,7 @@ include-in-header:
 
          .custom-frame,
          .tab-content {{
-            padding-top: 0.8em;
-            padding-bottom: 0.4em;
+            padding-bottom: 0.6em;
          }}
 
          .panel-tabset {{ margin-top: 1em; }}
@@ -382,7 +381,7 @@ include-in-header:
 
           .name-ru-style p {{ font-size: 1.2em; margin-bottom: 0.1em; }}
           .name-he-style p {{ font-size: 1.25em; margin-bottom: 0; color: #929292; }}
-          .sidebar.sidebar-navigation>* {{ padding-top: 1.1em; }}
+
           #title-block-header {{ margin-block-end: 0em; }}
 
           .reduced-intervals p {{ margin-bottom: 0; }}
@@ -424,7 +423,6 @@ include-in-header:
           table.caption-top.table-sm th:first-child,
           table.caption-top.table-sm td:first-child {{
             width: 28%;
-            white-space: nowrap;
           }}
 
           table.caption-top.table-sm td:nth-child(2) {{
@@ -447,8 +445,6 @@ include-in-header:
 
           div.sourceCode {{ 
           background-color: #f9f9f9;
-          margin-top: 0.5em !important;
-          margin-bottom: 0.5em !important;
           }}
 
           div.sourceCode pre, 
