@@ -209,8 +209,12 @@ include-in-header:
 
 ::::
 
+::: {.gray-frame}
+
 - Нажмите [{{< fa layer-group size=sm >}}]{style="vertical-align: middle;"} чтобы выбрать вид карты и тип отображаемых памятников
 - Нажмите [{{< fa magnifying-glass size=sm >}}]{style="vertical-align: middle;"} для поиска памятника по номеру
+
+:::
 
 ```{r}
 #| fig-height: 9
