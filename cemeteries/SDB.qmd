@@ -4,7 +4,7 @@ subtitle: "Россия"
 place: "Стародуб"
 country: "Россия"
 hist-location: "Российская империя, Черниговская губерния, Гомельская губерния"
-catalog: '[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"} Каталог]{.btn .btn-outline-info .custom-btn .disabled role="button"}'
+catalog: '[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: baseline;"} Каталог]{.btn .btn-outline-info .custom-btn .disabled role="button"}'
 lat: 41.370501
 lng: 48.507433
 community: "ашкеназы"
@@ -171,7 +171,7 @@ include-in-header:
 
 :::: {.panel-tabset}
 
-### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;"}  О кладбище
+### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;"} [О кладбище]{.d-none .d-md-inline} {title="О кладбище" aria-label="О кладбище"}
 
 Кладбище расположено на юго-западной окраине г. Стародуба в небольшой роще между ул. Совхозная и озером. По периметру некрополь обнесён земляным рвом, обозначающим его границы. Общая площадь участка составляет около 3 гектар, значительная часть территории покрыта зарослями деревьев и густого кустарника.
 
@@ -193,7 +193,7 @@ include-in-header:
 
 *Текст подготовил: М. Васильев*
 
-### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"}  Карта
+### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"} [Карта]{.d-none .d-md-inline} {title="Карта" aria-label="Карта"}
 
 ::::{.columns}
 
@@ -202,7 +202,7 @@ include-in-header:
 :::
 
 ::: {.column .reduced-intervals style="width: 50%; text-align: right;"}
-[[{{< fa regular file-pdf size=sm >}}]{style="vertical-align: middle"} Скачать pdf-карту](../data/SDB_map.pdf){.btn .btn-outline-info .btn-sm role="button"}
+[[{{< fa regular file-pdf size=sm >}}]{style="vertical-align: baseline;"} Скачать pdf-карту](../data/SDB_map.pdf){.btn .btn-outline-info .btn-sm role="button"}
 :::
 
 ::::
@@ -278,11 +278,12 @@ for_map |>
 ```
 
 
-### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;"}  Фотогалерея
+### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;"} [Фотогалерея]{.d-none .d-md-inline} {title="Фотогалерея" aria-label="Фотогалерея"}
 
 *Материалы будут добавлены позже.*
 
-### [{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"}  Каталог
+### [{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"} [Каталог]{.d-none .d-md-inline} {title="Каталог" aria-label="Каталог"}
+
 
 Исследование и каталогизация кладбища проведены в 2018 году в рамках [исследовательской полевой школы](https://sefer.ru/rus/education/educational_programmes/Summer/breansk_starodub.php), организованной Центром «Сэфер» и Институтом славяноведения РАН.
 
@@ -299,18 +300,19 @@ for_map |>
 ::: {.columns .reduced-intervals}
 
 ::: {.column style="width: fit-content"}
-[[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: middle;"} Смотреть каталог](/tombstones.qmd#category=c:SDB){.btn .disabled .btn-outline-info role="button"}
+[[{{< fa solid magnifying-glass size=sm >}}]{style="vertical-align: baseline;"} Смотреть каталог](/tombstones.qmd#category=c:SDB){.btn .disabled .btn-outline-info role="button"}
 :::
 
 ::: {.column style="width: 1em"}
 :::
 
 ::: {.column style="width: fit-content"}
-[[{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Скачать данные](../data/SDB_data.xlsx){.btn .disabled .btn-outline-info role="button"}
+[[{{< fa solid download size=sm >}}]{style="vertical-align: baseline;"} Скачать данные](../data/SDB_data.xlsx){.btn .disabled .btn-outline-info role="button"}
 :::
 :::
 
-### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;"} Статистика
+### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;"} [Статистика]{.d-none .d-md-inline} {title="Статистика" aria-label="Статистика"}
+
 
 [**Датировка**]{style="font-size: larger"}
 
@@ -337,7 +339,7 @@ for_map |>
 *Столбчатая вертикальная диаграмма с сортировкой по частотности*
 
 
-### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и использование
+### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} [Права и использование]{.d-none .d-md-inline} {title="Права и использование" aria-label="Права и использование"}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
@@ -361,6 +363,5 @@ for_map |>
     ```
 :::
 ::::
-
 
 ::::
