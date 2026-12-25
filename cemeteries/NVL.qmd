@@ -6,7 +6,7 @@ short-title: "Невель"
 place: "Невель"
 country: "Россия"
 hist-location: "Российская империя, Витебская губерния"
-catalog: '[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"} Каталог](/tombstones.qmd#category=c:NVL){.btn .btn-outline-info .custom-btn role="button"}'
+catalog: '[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: baseline;"} Каталог](/tombstones.qmd#category=c:NVL){.btn .btn-outline-info .custom-btn role="button"}'
 lat: 56.028602
 lng: 29.918868
 community: "евреи-ашкеназы"
@@ -169,7 +169,7 @@ include-after-body:
 :::
 
 ::: {style="flex: 0 0 auto;"}
-[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"} Cмотреть каталог](../tombstones.qmd#category=c:NVL){.btn .btn-outline-info .btn-sm role="button"}
+[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: baseline;"} Cмотреть каталог](../tombstones.qmd#category=c:NVL){.btn .btn-outline-info .btn-sm role="button"}
 :::
 
 :::
@@ -219,7 +219,7 @@ include-after-body:
 :::
 
 ::: {.column style="width: 50%; text-align: right;"}
-[[{{< fa regular file-pdf size=sm >}}]{style="vertical-align: middle"} Скачать pdf-карту](../data/NVL_map.pdf){.btn .btn-outline-info .btn-sm role="button"}
+[[{{< fa regular file-pdf size=sm >}}]{style="vertical-align: baseline;"} Скачать pdf-карту](../data/NVL_map.pdf){.btn .btn-outline-info .btn-sm role="button"}
 :::
 
 ::::
@@ -315,14 +315,14 @@ for_map |>
 ### [{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Cкачать
 
 :::: {.custom-table-wrap .table-responsive}
-::: {.list-table .borderless header-rows=0 aligns="c,l,c" .custom-download-table}
+::: {.list-table .borderless header-rows=0 aligns="c,l,c" .download-listing}
 - - [{< fa solid table size=sm >}]{style="vertical-align: middle;"}
   - Полный каталог в табличном формате (xls)
-  - [[{< fa solid download size=sm >}]{style="vertical-align: middle;"} Скачать](../data/NVL_data.xlsx){.btn .btn-sm .btn-outline-info role="button"}
+  - [[{< fa solid download size=sm >}]{style="vertical-align: baseline;"} Скачать](../data/NVL_data.xlsx){.btn .btn-sm .btn-outline-info role="button"}
 
 - - [{< fa regular map size=sm >}]{style="vertical-align: middle;"}
   - Карта кладбища для печати (pdf)
-  - [[{< fa solid download size=sm >}]{style="vertical-align: middle;"} Скачать](../data/NVL_map.pdf){.btn .btn-sm .btn-outline-info role="button"}
+  - [[{< fa solid download size=sm >}]{style="vertical-align: baseline;"} Скачать](../data/NVL_map.pdf){.btn .btn-sm .btn-outline-info role="button"}
 :::
 ::::
 
