@@ -192,7 +192,7 @@ include-after-body:
 
 :::: {.panel-tabset}
 
-### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;"}  О кладбище
+### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;"} [О кладбище]{.d-none .d-md-inline} {title="О кладбище" aria-label="О кладбище"}
 
 Еврейское кладбище Невеля расположено в городской черте на пересечении ул. Зеленой и Белодедова. Некрополь занимает площадь ок. 4,5 га, на момент лета 2026 г. значительная часть территории покрыта густой растительностью (деревья и кустарники), центральная часть территории -- заболочена. С востока на запад кладбище пересекает дорога, надгробия в этой части кладбища сохранились частично. В восточной части некрополя расположен военный мемориал и две братские могилы солдат Красной армии, которые используются для подзахоронений останков солдат, обнаруженных поисковиками.
 
@@ -210,7 +210,7 @@ include-after-body:
 
 *Текст подготовила: А. Киселева*
 
-### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"}  Карта
+### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"} [Карта]{.d-none .d-md-inline} {title="Карта" aria-label="Карта"}
 
 ::::{.columns .reduced-intervals}
 
@@ -290,7 +290,7 @@ for_map |>
 ```
 
 
-### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;"}  Фотогалерея
+### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;"} [Фотогалерея]{.d-none .d-md-inline} {title="Фотогалерея" aria-label="Фотогалерея"}
 
 ::: {layout-ncol=4}
 
@@ -312,7 +312,7 @@ for_map |>
 
 :::
 
-### [{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Cкачать
+### [{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} [Cкачать]{.d-none .d-md-inline} {title="Скачать" aria-label="Скачать"}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="c,l,c" .download-listing}
@@ -326,7 +326,7 @@ for_map |>
 :::
 ::::
 
-### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и использование
+### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} [Права и использование]{.d-none .d-md-inline} {title="Права и использование" aria-label="Права и использование"}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
