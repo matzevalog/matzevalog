@@ -54,6 +54,30 @@ $link-decoration: none;
     color: #929292;
 }
 
+.custom-download-table table {
+  width: 100%;
+}
+
+.custom-download-table td:nth-child(1) {
+  width: 1%;
+  color: var(--bs-link-hover-color);
+}
+
+.custom-download-table td:nth-child(2) {
+  width: auto;
+}
+
+.custom-download-table td:nth-child(3) {
+  width: 20%;
+}
+
+.gray-frame {
+  width: 100%;
+  border-radius: var(--bs-border-radius);
+  padding: 1em;
+  background-color: var(--bs-table-striped-bg);
+}
+
 .nav-footer {
     display: flex;
     align-items: center;
