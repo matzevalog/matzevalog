@@ -133,6 +133,12 @@ $link-decoration: none;
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
 }  
 
+table.quarto-listing-table.table,
+table.caption-top.table {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
 .table-responsive {
   width: 100%;
   padding-bottom: 0.4em;
