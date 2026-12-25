@@ -113,8 +113,17 @@ include-in-header:
               padding-bottom: 0em;
           }
 
+          #listing-grid-view.quarto-listing,
+          #listing-table-view.quarto-listing {
+            padding: 0.4em;
+         }
+
+         .tab-content {
+           padding: 0.6em;
+         }
+
           .table-responsive {
-              padding-top: 0.4em;
+              padding: 0;
           }
 
       </style>
