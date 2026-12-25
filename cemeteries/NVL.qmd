@@ -48,9 +48,9 @@ include-in-header:
 
       div.quarto-layout-panel { margin-bottom: 0; }
 
-      .custom-frame {
-        padding-top: 0.8em;
-        padding-bottom: 0.4em;
+      .custom-frame,
+      .tab-content {
+          padding-bottom: 0.6em;
       }
 
       pre > code.sourceCode > span {
@@ -60,9 +60,7 @@ include-in-header:
       }
 
       div.sourceCode { 
-      background-color: #fff !important; 
-      margin-top: 0.5em !important;
-      margin-bottom: 0.5em !important;      
+      background-color: #fff !important;   
       }
 
       div.sourceCode pre, 
@@ -316,7 +314,7 @@ for_map |>
 
 ### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и использование
 
-:::: {.custom-table-wrap .table-responsive style="padding-bottom: 0;"}
+:::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
 - - Источник
   - Архив полевых исследований центра «Сэфер»
