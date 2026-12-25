@@ -312,6 +312,20 @@ for_map |>
 
 :::
 
+### [{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Cкачать
+
+:::: {.custom-table-wrap .table-responsive}
+::: {.list-table .borderless header-rows=0 aligns="c,l,c" .custom-download-table}
+- - [{< fa solid table size=sm >}]{style="vertical-align: middle;"}
+  - Полный каталог в табличном формате (xls)
+  - [[{< fa solid download size=sm >}]{style="vertical-align: middle;"} Скачать](../data/NVL_data.xlsx){.btn .btn-sm .btn-outline-info role="button"}
+
+- - [{< fa regular map size=sm >}]{style="vertical-align: middle;"}
+  - Карта кладбища для печати (pdf)
+  - [[{< fa solid download size=sm >}]{style="vertical-align: middle;"} Скачать](../data/NVL_map.pdf){.btn .btn-sm .btn-outline-info role="button"}
+:::
+::::
+
 ### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} Права и использование
 
 :::: {.custom-table-wrap .table-responsive}
@@ -334,20 +348,6 @@ for_map |>
     ```{.default .code-overflow-wrap}
 Каталог еврейского кладбища г. Невеля / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/NVL.html (дата обращения: ДД.ММ.ГГГГ).
     ```
-:::
-::::
-
-### [{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} Cкачать
-
-:::: {.custom-table-wrap .table-responsive style="padding-bottom: 0;"}
-::: {.list-table .borderless header-rows=0 aligns="c,l,c" .custom-download-table}
-- - [{< fa solid table size=sm >}]{style="vertical-align: middle;"}
-  - Полный каталог в табличном формате (xls)
-  - [[{< fa solid download size=sm >}]{style="vertical-align: middle;"} Скачать](../data/NVL_data.xlsx){.btn .btn-sm .btn-outline-info role="button"}
-
-- - [{< fa regular map size=sm >}]{style="vertical-align: middle;"}
-  - Карта кладбища для печати (pdf)
-  - [[{< fa solid download size=sm >}]{style="vertical-align: middle;"} Скачать](../data/NVL_map.pdf){.btn .btn-sm .btn-outline-info role="button"}
 :::
 ::::
 
