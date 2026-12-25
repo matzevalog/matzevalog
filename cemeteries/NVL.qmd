@@ -37,7 +37,13 @@ include-in-header:
       <style>
       .description { display: none; }
 
+      #quarto-content>* {
+        padding-top: 8px;
+      }
+
       .reduced-intervals p { margin-bottom: 0; }
+
+      .extra-padding { padding-bottom: 0.4em }
 
       .button-intervals p {
         margin-top: 1.5em;
@@ -48,8 +54,7 @@ include-in-header:
 
       div.quarto-layout-panel { margin-bottom: 0; }
 
-      .custom-frame,
-      .tab-content {
+      .custom-frame {
           padding-bottom: 0.6em;
       }
 
@@ -162,7 +167,7 @@ include-after-body:
       </script>
 ---
 
-::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.5em;"}
+::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.3em;"}
 
 ::: {style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}
 [Кладбища](../cemeteries.qmd) > NVL
@@ -209,6 +214,9 @@ include-after-body:
 В электронном каталоге, подготовленном по результатам первой экспедиции, доступны подробные сведения о каждом надгробии, а также карта кладбища в онлайн- и pdf-форматах. Материалы предоставлены для публикации Центром «Сэфер».
 
 *Текст подготовила: А. Киселева*
+
+::: {.extra-padding}
+:::
 
 ### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"} [Карта]{.d-none .d-md-inline} {title="Карта" aria-label="Карта"}
 
@@ -262,15 +270,15 @@ tombIcons <- icons(
 )
 
 for_map |> 
-  leaflet(options = leafletOptions(maxZoom = 21)) |>  
+  leaflet(options = leafletOptions(maxZoom = 20)) |>  
   addTiles(
     group = "OSM",
-    options = tileOptions(maxZoom = 21, maxNativeZoom = 18)
+    options = tileOptions(maxZoom = 20, maxNativeZoom = 18)
   ) |> 
   addProviderTiles(
     providers$Esri.WorldImagery,
     group = "Esri",
-    options = providerTileOptions(maxZoom = 21, maxNativeZoom = 18)
+    options = providerTileOptions(maxZoom = 20, maxNativeZoom = 18)
   ) |> 
   addMarkers(lng = ~Longitude,
              lat = ~Latitude,
@@ -285,10 +293,12 @@ for_map |>
   addLayersControl(baseGroups = c("Esri","OSM"), 
                    overlayGroups = c("мужские","женские","смешанные","неизвестные")) |> 
   addSearchFeatures(targetGroups = c("мужские","женские","смешанные","неизвестные"),
-                    options = searchFeaturesOptions(zoom = 20,
+                    options = searchFeaturesOptions(zoom = 19,
                                                     position = "topright"))
 ```
 
+::: {.extra-padding}
+:::
 
 ### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;"} [Фотогалерея]{.d-none .d-md-inline} {title="Фотогалерея" aria-label="Фотогалерея"}
 
@@ -315,14 +325,14 @@ for_map |>
 ### [{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} [Cкачать]{.d-none .d-md-inline} {title="Скачать" aria-label="Скачать"}
 
 :::: {.custom-table-wrap .table-responsive}
-::: {.list-table .borderless header-rows=0 aligns="c,l,c" .download-listing}
-- - [{< fa solid table size=sm >}]{style="vertical-align: middle;"}
+::: {.list-table .borderless header-rows=0 aligns="c,l,r" .download-listing}
+- - [{{< fa solid table size=sm >}}]{style="vertical-align: middle;"}
   - Полный каталог в табличном формате (xls)
-  - [[{< fa solid download size=sm >}]{style="vertical-align: baseline;"} Скачать](../data/NVL_data.xlsx){.btn .btn-sm .btn-outline-info role="button"}
+  - [[{{< fa solid download size=sm >}}]{style="vertical-align: baseline;"} Скачать](../data/NVL_data.xlsx){.btn .btn-sm .btn-outline-info role="button"}
 
-- - [{< fa regular map size=sm >}]{style="vertical-align: middle;"}
+- - [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"}
   - Карта кладбища для печати (pdf)
-  - [[{< fa solid download size=sm >}]{style="vertical-align: baseline;"} Скачать](../data/NVL_map.pdf){.btn .btn-sm .btn-outline-info role="button"}
+  - [[{{< fa solid download size=sm >}}]{style="vertical-align: baseline;"} Скачать](../data/NVL_map.pdf){.btn .btn-sm .btn-outline-info role="button"}
 :::
 ::::
 
