@@ -54,20 +54,20 @@ $link-decoration: none;
     color: #929292;
 }
 
-.custom-download-table table {
+.download-listing table {
   width: 100%;
 }
 
-.custom-download-table td:nth-child(1) {
+.download-listing td:nth-child(1) {
   width: 1%;
   color: var(--bs-link-hover-color);
 }
 
-.custom-download-table td:nth-child(2) {
+.download-listing td:nth-child(2) {
   width: auto;
 }
 
-.custom-download-table td:nth-child(3) {
+.download-listing td:nth-child(3) {
   width: 20%;
 }
 
