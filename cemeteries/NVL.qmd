@@ -326,11 +326,11 @@ for_map |>
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="c,l,r" .download-listing}
-- - [{{< fa solid table size=sm >}}]{style="vertical-align: middle;"}
+- - [{{< fa solid table size=sm >}}]{style="vertical-align: middle; color: #af8b4f;"}
   - Полный каталог в табличном формате (xls)
   - [[{{< fa solid download size=sm >}}]{style="vertical-align: baseline;"} Скачать](../data/NVL_data.xlsx){.btn .btn-sm .btn-outline-info role="button"}
 
-- - [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"}
+- - [{{< fa regular map size=sm >}}]{style="vertical-align: middle; color: #af8b4f;"}
   - Карта кладбища для печати (pdf)
   - [[{{< fa solid download size=sm >}}]{style="vertical-align: baseline;"} Скачать](../data/NVL_map.pdf){.btn .btn-sm .btn-outline-info role="button"}
 :::
