@@ -54,7 +54,8 @@ include-in-header:
 
       div.quarto-layout-panel { margin-bottom: 0; }
 
-      .custom-frame {
+      .custom-frame,
+      .tab-content {
           padding-bottom: 0.6em;
       }
 
