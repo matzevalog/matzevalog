@@ -250,15 +250,15 @@ tombIcons <- icons(
 )
 
 for_map |> 
-  leaflet(options = leafletOptions(maxZoom = 21)) |>  
+  leaflet(options = leafletOptions(maxZoom = 20)) |>  
   addTiles(
     group = "OSM",
-    options = tileOptions(maxZoom = 21, maxNativeZoom = 18)
+    options = tileOptions(maxZoom = 20, maxNativeZoom = 18)
   ) |> 
   addProviderTiles(
     providers$Esri.WorldImagery,
     group = "Esri",
-    options = providerTileOptions(maxZoom = 21, maxNativeZoom = 18)
+    options = providerTileOptions(maxZoom = 20, maxNativeZoom = 18)
   ) |> 
   addMarkers(lng = ~Longitude,
              lat = ~Latitude,
