@@ -37,7 +37,13 @@ include-in-header:
       <style>
       .description { display: none; }
 
-      .reduced-intervals p { margin-bottom: 0.4em; }
+      #quarto-content>* {
+        padding-top: 8px;
+      }
+
+      .reduced-intervals p { margin-bottom: 0; }
+
+      .extra-padding { padding-bottom: 0.4em }
 
       .button-intervals p {
         margin-top: 1.5em;
@@ -162,8 +168,16 @@ include-after-body:
       </script>
 ---
 
-::: {style="font-size: 1em; margin-bottom: 1.5em"}
+::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.3em;"}
+
+::: {style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}
 [Кладбища](../cemeteries.qmd) > QBA
+:::
+
+::: {style="flex: 0 0 auto;"}
+[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: baseline;"} Cмотреть каталог](../tombstones.qmd#category=c:QBA){.btn .btn-outline-info .btn-sm role="button"}
+:::
+
 :::
 
 ::: {.custom-frame}
@@ -203,6 +217,9 @@ include-after-body:
 Обследование и полная каталогизация кладбища проведены в 2025 году в ходе [научно-исследовательской экспедиции](https://sefercenter.org/rus/education/educational_programmes/Summer/azerbaydzhan2025.php), организованной Центром «Сэфер» при поддержке фонда СТМЭГИ.
 
 *Текст подготовил: М. Васильев*
+
+::: {.extra-padding}
+:::
 
 ### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"}  Карта
 
@@ -283,6 +300,8 @@ for_map |>
                                                     position = "topright"))
 ```
 
+::: {.extra-padding}
+:::
 
 ### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;"}  Фотогалерея
 
