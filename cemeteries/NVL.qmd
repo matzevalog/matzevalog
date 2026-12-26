@@ -324,8 +324,8 @@ for_map |>
 
 ### [{{< fa solid download size=sm >}}]{style="vertical-align: middle;"} [Cкачать]{.d-none .d-md-inline} {title="Скачать" aria-label="Скачать"}
 
-:::: {.custom-table-wrap .table-responsive}
-::: {.list-table .borderless header-rows=0 aligns="c,l,r" .download-listing}
+:::: {.custom-table-wrap .table-responsive .download-listing}
+::: {.list-table .borderless header-rows=0 aligns="c,l,r"}
 - - [{{< fa solid table size=sm >}}]{style="vertical-align: middle; color: #af8b4f;"}
   - Полный каталог в табличном формате (xls)
   - [[{{< fa solid download size=sm >}}]{style="vertical-align: baseline;"} Скачать](../data/NVL_data.xlsx){.btn .btn-sm .btn-outline-info role="button"}
