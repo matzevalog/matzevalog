@@ -59,6 +59,10 @@ include-in-header:
           padding-bottom: 0.6em;
       }
 
+      .nav-link {
+          font-size: small;
+      }
+
       pre > code.sourceCode > span {
           color: var(--bs-body-color);
           font-size: var(--bs-body-font-size);
@@ -196,7 +200,7 @@ include-after-body:
 :::
 :::
 
-:::: {.panel-tabset}
+:::: {.panel-tabset .shrunk-tabs}
 
 ### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;" title="О кладбище"} [О кладбище]{.d-none .d-md-inline}
 
