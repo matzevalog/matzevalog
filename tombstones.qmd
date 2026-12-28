@@ -20,6 +20,8 @@ listing:
       year-gr: 'Год'
       year-he: 'Год (евр.)'
       place: "Место"
+language:
+  listing-page-filter: "Имя, год или памятник"
 include-in-header:
   - text: |
       <style>
@@ -29,10 +31,6 @@ include-in-header:
 
          .custom-frame {
             padding: 0.6em;
-         }
-
-         .table-responsive {
-            padding: 0.4em;
          }
 
          .quarto-listing {
