@@ -171,7 +171,7 @@ include-in-header:
 
 :::: {.panel-tabset}
 
-### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;"} [О кладбище]{.d-none .d-md-inline} {title="О кладбище" aria-label="О кладбище"}
+### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;" title="О кладбище"} [О кладбище]{.d-none .d-md-inline}
 
 Кладбище расположено на юго-западной окраине г. Стародуба в небольшой роще между ул. Совхозная и озером. По периметру некрополь обнесён земляным рвом, обозначающим его границы. Общая площадь участка составляет около 3 гектар, значительная часть территории покрыта зарослями деревьев и густого кустарника.
 
@@ -193,7 +193,7 @@ include-in-header:
 
 *Текст подготовил: М. Васильев*
 
-### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"} [Карта]{.d-none .d-md-inline} {title="Карта" aria-label="Карта"}
+### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;" title="Карта"} [Карта]{.d-none .d-md-inline}
 
 ::::{.columns}
 
@@ -278,12 +278,11 @@ for_map |>
 ```
 
 
-### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;"} [Фотогалерея]{.d-none .d-md-inline} {title="Фотогалерея" aria-label="Фотогалерея"}
+### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;" title="Фотогалерея"} [Фотогалерея]{.d-none .d-md-inline}
 
 *Материалы будут добавлены позже.*
 
-### [{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"} [Каталог]{.d-none .d-md-inline} {title="Каталог" aria-label="Каталог"}
-
+### [{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;" title="Каталог"} [Каталог]{.d-none .d-md-inline}
 
 Исследование и каталогизация кладбища проведены в 2018 году в рамках [исследовательской полевой школы](https://sefer.ru/rus/education/educational_programmes/Summer/breansk_starodub.php), организованной Центром «Сэфер» и Институтом славяноведения РАН.
 
@@ -311,8 +310,7 @@ for_map |>
 :::
 :::
 
-### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;"} [Статистика]{.d-none .d-md-inline} {title="Статистика" aria-label="Статистика"}
-
+### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;" title="Статистика"} [Статистика]{.d-none .d-md-inline}
 
 [**Датировка**]{style="font-size: larger"}
 
@@ -339,7 +337,7 @@ for_map |>
 *Столбчатая вертикальная диаграмма с сортировкой по частотности*
 
 
-### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;"} [Права и использование]{.d-none .d-md-inline} {title="Права и использование" aria-label="Права и использование"}
+### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;" title="Права и использование"} [Права и использование]{.d-none .d-md-inline}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
