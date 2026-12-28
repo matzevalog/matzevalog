@@ -198,7 +198,7 @@ include-after-body:
 
 :::: {.panel-tabset}
 
-### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;"}  О кладбище
+### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;" title="О кладбище"} [О кладбище]{.d-none .d-md-inline}
 
 Центральное кладбище Красной слободы *(Qırmızı Qəsəbə)* расположено на возвышенности на левом берегу р. Кудиалчай и является старейшим из трёх еврейских некрополей Кубы. 
 
@@ -221,7 +221,7 @@ include-after-body:
 ::: {.extra-padding}
 :::
 
-### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;"}  Карта
+### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;" title="Карта"} [Карта]{.d-none .d-md-inline}
 
 ::::{.columns .reduced-intervals}
 
@@ -303,7 +303,7 @@ for_map |>
 ::: {.extra-padding}
 :::
 
-### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;"}  Фотогалерея
+### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;" title="Фотогалерея"} [Фотогалерея]{.d-none .d-md-inline}
 
 ::: {layout-ncol=4}
 
@@ -340,7 +340,7 @@ for_map |>
 ![Надгробие Гершона, сына Реувена Мизрахи (1815--1891) -- раввина Кубы и духовного лидера общины с 1853 по 1891 г.](../additional_images/QBA_16.JPG){group="my-gallery"}
 :::
 
-### [{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"}  Каталог
+### [{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;" title="Каталог"} [Каталог]{.d-none .d-md-inline}
 
 Исследование и каталогизация кладбища проведены в 2025 году в рамках [научно-исследовательской экспедиции](https://sefercenter.org/rus/education/educational_programmes/Summer/azerbaydzhan2025.php), организованной Центром «Сэфер» при поддержке фонда СТМЭГИ.
 
