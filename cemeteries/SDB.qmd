@@ -47,6 +47,10 @@ include-in-header:
           padding-bottom: 0.6em;
       }
 
+      .nav-link {
+          font-size: small;
+      }
+
       .panel-tabset { margin-top: 2em; }
 
       div.quarto-layout-panel { margin-bottom: 0; }
@@ -169,7 +173,7 @@ include-in-header:
 :::
 :::
 
-:::: {.panel-tabset}
+:::: {.panel-tabset .shrunk-tabs}
 
 ### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;" title="О кладбище"} [О кладбище]{.d-none .d-md-inline}
 
