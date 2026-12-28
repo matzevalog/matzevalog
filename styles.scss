@@ -120,12 +120,31 @@ $link-decoration: none;
 }
 
 @media (min-width: 768px) and (max-width: 991.98px) {
-  .panel-tabset .nav-link {
+  .shrunk-tabs .panel-tabset .nav-link {
     padding-left: 0.6rem;
     padding-right: 0.6rem;
     font-size: 0.9rem;
   }
 }
+
+@media (max-width: 767.98px) {
+  .equal-tabs .panel-tabset .nav-tabs {
+    display: flex;
+    flex-wrap: nowrap;
+  }
+
+  .equal-tabs .panel-tabset .nav-item {
+    flex: 1 1 0;
+  }
+
+  .equal-tabs .panel-tabset .nav-link {
+    width: 100%;
+    text-align: center;
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+  }
+}
+
 
 .tab-content {
   width: 100%;
