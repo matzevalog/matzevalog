@@ -373,6 +373,10 @@ include-in-header:
             background-color: rgba(0, 0, 0, 0.04) !important;
          }}
 
+         .nav-link {{
+            font-size: small;
+         }}
+
          table, table tr, table th, table td {{
             border: none !important;
             border-bottom: none !important;
@@ -427,9 +431,9 @@ include-in-header:
 
           table.caption-top.table-sm td:nth-child(2) {{
               color: #929292;
-              font-size: x-small;
-              padding-right: 0.5em;
-              padding-left: 0.5em;
+              font-size: 0.92em;
+              padding-right: 0.8em;
+              padding-left: 0.8em;
           }}
 
           .table-striped tr {{
@@ -501,9 +505,9 @@ suppressPackageStartupMessages(library(tidyverse))
 :::
 :::
 
-::: {{.panel-tabset}}
+::: {{.panel-tabset .shrunk-tabs}}
 
-#### Эпитафия
+#### [{{{{< fa solid align-center size=sm >}}}}]{{style="vertical-align: middle;" title="Эпитафия"}} [Эпитафия]{{.d-none .d-md-inline}}
 
 ```{{r}}
 tibble(`Оригинал` = "{Epitaph}",
@@ -533,7 +537,7 @@ tibble(`Оригинал` = "{Epitaph}",
 :::
 ::::
 
-#### Памятник
+#### [{{{{< fa solid monument size=sm >}}}}]{{style="vertical-align: middle;" title="Памятник"}} [Памятник]{{.d-none .d-md-inline}}
 
 :::: {{.custom-table-wrap .table-responsive}}
 ::: {{.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}}
@@ -558,7 +562,7 @@ tibble(`Оригинал` = "{Epitaph}",
 :::
 ::::
 
-#### Источник
+#### [{{{{< fa solid box-archive size=sm >}}}}]{{style="vertical-align: middle;" title="Источник"}} [Источник]{{.d-none .d-md-inline}}
 
 :::: {{.custom-table-wrap .table-responsive}}
 ::: {{.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}}
@@ -580,7 +584,7 @@ tibble(`Оригинал` = "{Epitaph}",
 :::
 ::::
 
-#### Ссылка для цитирования
+#### [{{{{< fa solid quote-right size=sm >}}}}]{{style="vertical-align: middle;" title="Ссылка для цитирования"}} [Ссылка для цитирования]{{.d-none .d-md-inline}}
 
 ::: {{.table-responsive}}
 ```{{.default .code-overflow-wrap}}
