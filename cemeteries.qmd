@@ -93,7 +93,9 @@ include-in-header:
           }
 
           .quarto-listing-table thead { 
-              color: #929292; 
+              color: #929292;
+              font-size: small;
+              text-wrap: nowrap;               
           }
 
           .listing-title { 
@@ -133,12 +135,12 @@ include-after-body:
 
 :::: {.panel-tabset .reduced-intervals}
 
-### {{< fa table-cells-large size=sm title="Плиткой" >}} Плиткой
+### [{{< fa table-cells-large size=sm title="Плиткой" >}}]{style="vertical-align: middle;"} Плиткой
 
 :::{#grid-view}
 :::
 
-### {{< fa table-list size=sm title="Списком" >}} Списком
+### [{{< fa table-list size=sm title="Списком" >}}]{style="vertical-align: middle;"} Списком
 
 ::: {.table-responsive}
 
