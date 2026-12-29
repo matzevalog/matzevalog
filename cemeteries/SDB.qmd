@@ -39,6 +39,8 @@ include-in-header:
 
       .extra-padding { padding-bottom: 0.4em }
 
+      .li-intervals li { margin-bottom: 0.6em; }
+
       .button-intervals p {
         margin-top: 1.5em;
         margin-bottom: 0;
@@ -207,7 +209,7 @@ include-in-header:
 
 ### [{{< fa regular map size=sm title="Карта" >}}]{style="vertical-align: middle;"} [Карта]{.d-none .d-md-inline .extra-left-margin}
 
-::: {.callout-tip appearance="default"}
+::: {.callout-tip appearance="simple" icon=false .li-intervals}
 
 ## Как работать с картой
 
