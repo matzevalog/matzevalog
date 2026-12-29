@@ -29,6 +29,10 @@ include-in-header:
       <style>
          .quarto-title { display: none; }
 
+         #quarto-content>* {
+            padding-top: 0.4em;
+         }
+
          .custom-frame,
          .tab-content {
             padding-bottom: 0.6em;
@@ -37,6 +41,10 @@ include-in-header:
          .panel-tabset { margin-top: 1em; }
          table tbody tr:nth-of-type(odd) {
             background-color: rgba(0, 0, 0, 0.04) !important;
+         }
+
+         .nav-link {
+            font-size: small;
          }
 
          table, table tr, table th, table td {
@@ -93,9 +101,9 @@ include-in-header:
 
           table.caption-top.table-sm td:nth-child(2) {
               color: #929292;
-              font-size: x-small;
-              padding-right: 0.5em;
-              padding-left: 0.5em;
+              font-size: 0.92em;
+              padding-right: 0.8em;
+              padding-left: 0.8em;
           }
 
           .table-striped tr {
@@ -124,16 +132,16 @@ include-in-header:
 
 
 
-::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.5em;"}
+::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1em;"}
 
 ::: {style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}
 [Куба (центральное)](../cemeteries/QBA.html) > QBA0107
 :::
 
 ::: {.d-flex .gap-2 style="flex: 0 0 auto;"}
-[[{{< fa solid arrow-left size=1x >}}]{style="vertical-align: top;"} QBA0106](../tombstones/QBA0106-I.qmd "Предыдущий памятник"){.btn  .btn-outline-info .btn-sm role="button"}
+[[{{< fa solid arrow-left size=1x >}}]{style="vertical-align: baseline;"} QBA0106](../tombstones/QBA0106-I.qmd "Предыдущий памятник"){.btn  .btn-outline-info .btn-sm role="button"}
 
-[QBA0108 [{{< fa solid arrow-right size=1x >}}]{style="vertical-align: top;"}](../tombstones/QBA0108-I.qmd "Следующий памятник"){.btn  .btn-outline-info .btn-sm role="button"}
+[QBA0108 [{{< fa solid arrow-right size=1x >}}]{style="vertical-align: baseline;"}](../tombstones/QBA0108-I.qmd "Следующий памятник"){.btn  .btn-outline-info .btn-sm role="button"}
 :::
 
 :::
@@ -199,9 +207,9 @@ knitr::include_graphics("../images/QBA0107_3.JPG")
 :::
 :::
 
-::: {.panel-tabset}
+::: {.panel-tabset .shrunk-tabs}
 
-#### Эпитафия
+#### [{{< fa solid align-center size=sm title="Эпитафия" >}}]{style="vertical-align: middle;"} [Эпитафия]{.d-none .d-md-inline .extra-left-margin}
 
 ```{r}
 tibble(`Оригинал` = "פה נטמן
@@ -247,7 +255,7 @@ tibble(`Оригинал` = "פה נטמן
 :::
 ::::
 
-#### Памятник
+#### [{{< fa solid monument size=sm title="Памятник" >}}]{style="vertical-align: middle;"} [Памятник]{.d-none .d-md-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
@@ -272,7 +280,7 @@ tibble(`Оригинал` = "פה נטמן
 :::
 ::::
 
-#### Источник
+#### [{{< fa solid box-archive size=sm title="Источник" >}}]{style="vertical-align: middle;"} [Источник]{.d-none .d-md-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
@@ -294,7 +302,7 @@ tibble(`Оригинал` = "פה נטמן
 :::
 ::::
 
-#### Ссылка для цитирования
+#### [{{< fa solid quote-right size=sm title="Ссылка для цитирования" >}}]{style="vertical-align: middle;"} [Ссылка для цитирования]{.d-none .d-md-inline .extra-left-margin}
 
 ::: {.table-responsive}
 ```{.default .code-overflow-wrap}

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -70,14 +73,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <meta name="quarto:offset" content="../">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-83cedbfea52f2f2ef0065b42d9fc7f57.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f61da345fbb74c99c71e8730d306710c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -129,14 +133,26 @@ background: #00000000;
 
 .reduced-intervals p { margin-bottom: 0; }
 
+.extra-padding { padding-bottom: 0.4em }
+
+.li-intervals li { margin-bottom: 0.6em; }
+
 .button-intervals p {
   margin-top: 1.5em;
   margin-bottom: 0;
 }
 
+#quarto-content>* {
+  padding-top: 0.4em;
+}
+
 .custom-frame,
 .tab-content {
     padding-bottom: 0.6em;
+}
+
+.nav-link {
+    font-size: small;
 }
 
 .panel-tabset { margin-top: 2em; }
@@ -166,9 +182,8 @@ div.quarto-layout-panel { margin-bottom: 0; }
       rgba(0, 0, 0, 0)
     ),
     url(../additional_images/SDB_banner.png);
-  background-size: contain;
+  background-size: cover;
   background-repeat: no-repeat;
-  aspect-ratio: 1920 / 360;
   min-height: 100px;
   background-position-y: top;
   margin-block-end: 0em;
@@ -247,11 +262,11 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
 
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Сайт">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
@@ -262,8 +277,7 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
     <span class="navbar-title">Мацевалог</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Поиск"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Переключить навигацию" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Переключить навигацию" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -284,6 +298,7 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Поиск"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -310,13 +325,13 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content quarto-banner-title-block column-page" id="quarto-document-content">
+<main class="content quarto-banner-title-block column-page" id="quarto-document-content" tabindex="-1">
 
 
 
 
 
-<div class="reduced-intervals" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.5em;">
+<div class="reduced-intervals" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1em;">
 <div style="flex: 0 1 auto; min-width: 0; font-size: 1em;">
 <p><a href="../cemeteries.html">Кладбища</a> &gt; SDB</p>
 </div>
@@ -368,9 +383,9 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
 </table>
 </div>
 </div>
-<div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href=""><span style="vertical-align: middle;"><i class="fa-solid fa-circle-info fa-sm" aria-label="circle-info"></i></span> <span class="d-none d-md-inline">О кладбище</span></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href=""><span style="vertical-align: middle;"><i class="fa-regular fa-map fa-sm" aria-label="map"></i></span> <span class="d-none d-md-inline">Карта</span></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href=""><span style="vertical-align: middle;"><i class="fa-regular fa-images fa-sm" aria-label="images"></i></span> <span class="d-none d-md-inline">Фотогалерея</span></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href=""><span style="vertical-align: middle;"><i class="fa-regular fa-folder-open fa-sm" aria-label="folder-open"></i></span> <span class="d-none d-md-inline">Каталог</span></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-5" role="tab" aria-controls="tabset-1-5" aria-selected="false" href=""><span style="vertical-align: middle;"><i class="fa-solid fa-chart-column fa-sm" aria-label="chart-column"></i></span> <span class="d-none d-md-inline">Статистика</span></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-6-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-6" role="tab" aria-controls="tabset-1-6" aria-selected="false" href=""><span style="vertical-align: middle;"><i class="fa-regular fa-copyright fa-sm" aria-label="copyright"></i></span> <span class="d-none d-md-inline">Права и использование</span></a></li></ul>
-<div class="tab-content">
+<div class="tabset-margin-container"></div><div class="panel-tabset shrunk-tabs">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href=""><span style="vertical-align: middle;"><i class="fa-solid fa-circle-info fa-sm" title="О кладбище" aria-label="circle-info"></i></span> <span class="d-none d-md-inline extra-left-margin">О кладбище</span></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href=""><span style="vertical-align: middle;"><i class="fa-regular fa-map fa-sm" title="Карта" aria-label="map"></i></span> <span class="d-none d-md-inline extra-left-margin">Карта</span></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href=""><span style="vertical-align: middle;"><i class="fa-regular fa-images fa-sm" title="Фотогалерея" aria-label="images"></i></span> <span class="d-none d-md-inline extra-left-margin">Фотогалерея</span></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href=""><span style="vertical-align: middle;"><i class="fa-regular fa-folder-open fa-sm" title="Каталог" aria-label="folder-open"></i></span> <span class="d-none d-md-inline extra-left-margin">Каталог</span></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-5" role="tab" aria-controls="tabset-1-5" aria-selected="false" href=""><span style="vertical-align: middle;"><i class="fa-solid fa-chart-column fa-sm" title="Статистика" aria-label="chart-column"></i></span> <span class="d-none d-md-inline extra-left-margin">Статистика</span></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-6-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-6" role="tab" aria-controls="tabset-1-6" aria-selected="false" href=""><span style="vertical-align: middle;"><i class="fa-regular fa-copyright fa-sm" title="Права и использование" aria-label="copyright"></i></span> <span class="d-none d-md-inline extra-left-margin">Права и использование</span></a></li></ul>
+<div class="tab-content shrunk-tabs">
 <div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
 <p>Кладбище расположено на юго-западной окраине г. Стародуба в небольшой роще между ул. Совхозная и озером. По периметру некрополь обнесён земляным рвом, обозначающим его границы. Общая площадь участка составляет около 3 гектар, значительная часть территории покрыта зарослями деревьев и густого кустарника.</p>
 <p>В ходе инвентаризации на кладбище выявлено свыше 790 надгробий и их фрагментов, 80% из которых расположены в его центральной и южной частях и датируются 1870–1920 гг. Датировка сохранившихся памятников указывает на то, что заполнение кладбища происходило с севера на юг. Ряды, ориентированные с запада на восток, прослеживаются только в южной части некрополя, тогда как в наиболее старой северной части сохранились лишь небольшие редкие группы или отдельно стоящие надгробия. Самый ранний из обнаруженных памятников датируется 1847 г., последнее захоронение сделано в 2011 г. (по состоянию на 2018 г.).</p>
@@ -382,24 +397,36 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
 <p>В 2018 г., благодаря усилиям местной администрации и помощи жителей г. Стародуб, была проведена масштабная работа по расчистке территории кладбища от мусора, а также кустарника и подлеска.</p>
 <p>Каталогизация и геодезическая съёмка кладбища выполнены в августе 2018 г. в рамках <a href="https://sefer.ru/rus/education/educational_programmes/Summer/breansk_starodub.php">исследовательской полевой школы</a> Центра «Сэфер» в Брянской области.</p>
 <p><em>Текст подготовил: М. Васильев</em></p>
+<div class="extra-padding">
+
+</div>
 </div>
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
-<div class="columns">
-<div class="column reduced-intervals" style="width: 50%; text-align: left;">
-<p><strong>Онлайн–карта</strong></p>
-</div><div class="column reduced-intervals" style="width: 50%; text-align: right;">
-<p><a href="../data/SDB_map.pdf" class="btn btn-outline-info btn-sm" role="button"><span style="vertical-align: baseline;"><i class="fa-regular fa-file-pdf fa-sm" aria-label="file-pdf"></i></span> Скачать pdf-карту</a></p>
+<div class="li-intervals callout callout-style-simple callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Совет</span><span style="color: #dbae63"><i class="fa-regular fa-lightbulb fa-1x" aria-label="lightbulb"></i></span> Как работать с картой
 </div>
 </div>
-<div class="gray-frame">
+<div class="callout-body-container callout-body">
 <ul>
 <li>Нажмите <span style="vertical-align: middle;"><i class="fa-solid fa-layer-group fa-sm" aria-label="layer-group"></i></span> чтобы выбрать вид карты и тип отображаемых памятников</li>
 <li>Нажмите <span style="vertical-align: middle;"><i class="fa-solid fa-magnifying-glass fa-sm" aria-label="magnifying-glass"></i></span> для поиска памятника по номеру</li>
 </ul>
 </div>
 </div>
+<div class="extra-padding">
+
+</div>
+</div>
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
 <p><em>Материалы будут добавлены позже.</em></p>
+<div class="extra-padding">
+
+</div>
 </div>
 <div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
 <p>Исследование и каталогизация кладбища проведены в 2018 году в рамках <a href="https://sefer.ru/rus/education/educational_programmes/Summer/breansk_starodub.php">исследовательской полевой школы</a>, организованной Центром «Сэфер» и Институтом славяноведения РАН.</p>
@@ -417,20 +444,26 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
 <p><a href="../data/SDB_data.xlsx" class="btn disabled btn-outline-info" role="button"><span style="vertical-align: baseline;"><i class="fa-solid fa-download fa-sm" aria-label="download"></i></span> Скачать данные</a></p>
 </div>
 </div>
+<div class="extra-padding">
+
+</div>
 </div>
 <div id="tabset-1-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-5-tab">
-<p><span style="font-size: larger"><strong>Датировка</strong></span></p>
-<p><em>Столбчатая горизонтальная диаграмма по десятилетиям с отображением доли муж. и жен. памятников</em></p>
-<p><span style="font-size: larger"><strong>Гендерное распределение</strong></span></p>
-<p><em>Круговая диаграмма</em></p>
-<p><span style="font-size: larger"><strong>Языки</strong></span></p>
-<p><em>Столбчатая вертикальная диаграмма с сортировкой по частотности</em></p>
-<p><span style="font-size: larger"><strong>Типы памятников</strong></span></p>
-<p><em>Столбчатая вертикальная диаграмма с сортировкой по частотности</em></p>
-<p><span style="font-size: larger"><strong>Материалы</strong></span></p>
-<p><em>Столбчатая вертикальная диаграмма с сортировкой по частотности</em></p>
-<p><span style="font-size: larger"><strong>Виды декора</strong></span></p>
-<p><em>Столбчатая вертикальная диаграмма с сортировкой по частотности</em></p>
+<p><strong>Датировка</strong><br>
+<em>Столбчатая горизонтальная диаграмма по десятилетиям с отображением доли муж. и жен. памятников</em></p>
+<p><strong>Гендерное распределение</strong><br>
+<em>Круговая диаграмма</em></p>
+<p><strong>Языки</strong><br>
+<em>Столбчатая вертикальная диаграмма с сортировкой по частотности</em></p>
+<p><strong>Типы памятников</strong><br>
+<em>Столбчатая вертикальная диаграмма с сортировкой по частотности</em></p>
+<p><strong>Материалы</strong><br>
+<em>Столбчатая вертикальная диаграмма с сортировкой по частотности</em></p>
+<p><strong>Виды декора</strong><br>
+<em>Столбчатая вертикальная диаграмма с сортировкой по частотности</em></p>
+<div class="extra-padding">
+
+</div>
 </div>
 <div id="tabset-1-6" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-6-tab">
 <div class="custom-table-wrap table-responsive">
@@ -548,7 +581,8 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -557,8 +591,69 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -572,6 +667,7 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -734,44 +830,54 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -869,6 +975,9 @@ div.callout-tip-callout.callout-style-default .callout-icon::before, div.callout
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Прокручиваемый код","output":"Прокручиваемый вывод"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
