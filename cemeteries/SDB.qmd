@@ -42,6 +42,10 @@ include-in-header:
         margin-bottom: 0;
       }
 
+      #quarto-content>* {
+        padding-top: 0.4em;
+      }      
+
       .custom-frame,
       .tab-content {
           padding-bottom: 0.6em;
@@ -145,7 +149,7 @@ include-in-header:
       </style>
 ---
 
-::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.5em;"}
+::: {.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1em;"}
 
 ::: {style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}
 [Кладбища](../cemeteries.qmd) > SDB
