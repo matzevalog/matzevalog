@@ -363,9 +363,9 @@ include-in-header:
       <style>
          .quarto-title {{ display: none; }}
 
-         #quarto-content>* {
+         #quarto-content>* {{
             padding-top: 0.4em;
-         }
+         }}
 
          .custom-frame,
          .tab-content {{
@@ -473,9 +473,9 @@ include-in-header:
 :::
 
 ::: {{.d-flex .gap-2 style="flex: 0 0 auto;"}}
-[[{{{{< fa solid arrow-left size=1x >}}}}]{{style="vertical-align: top;"}} {previous_tomb}](../tombstones/{previous_tomb}-I.qmd "Предыдущий памятник"){{.btn {status_for_previous} .btn-outline-info .btn-sm role="button"}}
+[[{{{{< fa solid arrow-left size=1x >}}}}]{{style="vertical-align: baseline;"}} {previous_tomb}](../tombstones/{previous_tomb}-I.qmd "Предыдущий памятник"){{.btn {status_for_previous} .btn-outline-info .btn-sm role="button"}}
 
-[{next_tomb} [{{{{< fa solid arrow-right size=1x >}}}}]{{style="vertical-align: top;"}}](../tombstones/{next_tomb}-I.qmd "Следующий памятник"){{.btn {status_for_next} .btn-outline-info .btn-sm role="button"}}
+[{next_tomb} [{{{{< fa solid arrow-right size=1x >}}}}]{{style="vertical-align: baseline;"}}](../tombstones/{next_tomb}-I.qmd "Следующий памятник"){{.btn {status_for_next} .btn-outline-info .btn-sm role="button"}}
 :::
 
 :::
@@ -511,7 +511,7 @@ suppressPackageStartupMessages(library(tidyverse))
 
 ::: {{.panel-tabset .shrunk-tabs}}
 
-#### [{{{{< fa solid align-center size=sm >}}}}]{{style="vertical-align: middle;" title="Эпитафия"}} [Эпитафия]{{.d-none .d-md-inline}}
+#### [{{{{< fa solid align-center size=sm title="Эпитафия" >}}}}]{{style="vertical-align: middle;"}} [Эпитафия]{{.d-none .d-md-inline .extra-left-margin}}
 
 ```{{r}}
 tibble(`Оригинал` = "{Epitaph}",
@@ -541,7 +541,7 @@ tibble(`Оригинал` = "{Epitaph}",
 :::
 ::::
 
-#### [{{{{< fa solid monument size=sm >}}}}]{{style="vertical-align: middle;" title="Памятник"}} [Памятник]{{.d-none .d-md-inline}}
+#### [{{{{< fa solid monument size=sm title="Памятник" >}}}}]{{style="vertical-align: middle;"}} [Памятник]{{.d-none .d-md-inline .extra-left-margin}}
 
 :::: {{.custom-table-wrap .table-responsive}}
 ::: {{.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}}
@@ -566,7 +566,7 @@ tibble(`Оригинал` = "{Epitaph}",
 :::
 ::::
 
-#### [{{{{< fa solid box-archive size=sm >}}}}]{{style="vertical-align: middle;" title="Источник"}} [Источник]{{.d-none .d-md-inline}}
+#### [{{{{< fa solid box-archive size=sm title="Источник" >}}}}]{{style="vertical-align: middle;"}} [Источник]{{.d-none .d-md-inline .extra-left-margin}}
 
 :::: {{.custom-table-wrap .table-responsive}}
 ::: {{.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}}
@@ -588,7 +588,7 @@ tibble(`Оригинал` = "{Epitaph}",
 :::
 ::::
 
-#### [{{{{< fa solid quote-right size=sm >}}}}]{{style="vertical-align: middle;" title="Ссылка для цитирования"}} [Ссылка для цитирования]{{.d-none .d-md-inline}}
+#### [{{{{< fa solid quote-right size=sm title="Ссылка для цитирования" >}}}}]{{style="vertical-align: middle;"}} [Ссылка для цитирования]{{.d-none .d-md-inline .extra-left-margin}}
 
 ::: {{.table-responsive}}
 ```{{.default .code-overflow-wrap}}
