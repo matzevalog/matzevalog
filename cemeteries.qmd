@@ -34,9 +34,11 @@ listing:
 include-in-header:
   - text: |
       <style>
-          .reduced-intervals p {
+         .reduced-intervals p {
             margin-bottom: 0.3em;
-          }
+         }
+
+         .extra-padding { padding-bottom: 0.4em }
 
          .quarto-grid-item .card-title {
             font-weight: bold;
@@ -140,7 +142,7 @@ include-after-body:
 :::{#grid-view}
 :::
 
-::: {style="padding-bottom: 0.4em"}
+::: {.extra-padding}
 :::
 
 ### [{{< fa table-list size=sm title="Списком" >}}]{style="vertical-align: middle;"} [Списком]{.extra-left-margin}
