@@ -116,7 +116,7 @@ include-in-header:
           }
 
          .tab-content {
-           padding: 0.6em;
+           padding-bottom: 0.6em;
          }
       </style>
 
@@ -135,12 +135,15 @@ include-after-body:
 
 :::: {.panel-tabset .reduced-intervals}
 
-### [{{< fa table-cells-large size=sm title="Плиткой" >}}]{style="vertical-align: middle;"} Плиткой
+### [{{< fa table-cells-large size=sm title="Плиткой" >}}]{style="vertical-align: middle;"} [Плиткой]{.extra-left-margin}
 
 :::{#grid-view}
 :::
 
-### [{{< fa table-list size=sm title="Списком" >}}]{style="vertical-align: middle;"} Списком
+::: {style="padding-bottom: 0.4em"}
+:::
+
+### [{{< fa table-list size=sm title="Списком" >}}]{style="vertical-align: middle;"} [Списком]{.extra-left-margin}
 
 ::: {.table-responsive}
 
