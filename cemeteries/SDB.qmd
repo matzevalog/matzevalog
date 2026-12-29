@@ -211,7 +211,7 @@ include-in-header:
 
 ::: {.callout-tip appearance="simple" icon=false .li-intervals}
 
-## Как работать с картой
+## [{{< fa regular lightbulb size=1x >}}]{style="color: #dbae63"} Как работать с картой
 
 - Нажмите [{{< fa layer-group size=sm >}}]{style="vertical-align: middle;"} чтобы выбрать вид карты и тип отображаемых памятников
 - Нажмите [{{< fa magnifying-glass size=sm >}}]{style="vertical-align: middle;"} для поиска памятника по номеру
