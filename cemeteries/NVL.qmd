@@ -103,9 +103,8 @@ include-in-header:
             rgba(0, 0, 0, 0)
           ),
           url(../additional_images/NVL_banner.png);
-        background-size: contain; 
+        background-size: cover; 
         background-repeat: no-repeat;
-        aspect-ratio: 1920 / 360;
         min-height: 100px;
         background-position-y: top;
         margin-block-end: 0em;
@@ -202,7 +201,7 @@ include-after-body:
 
 :::: {.panel-tabset .shrunk-tabs}
 
-### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;" title="О кладбище"} [О кладбище]{.d-none .d-md-inline}
+### [{{< fa circle-info size=sm title="О кладбище" >}}]{style="vertical-align: middle;"} [О кладбище]{.d-none .d-md-inline .extra-left-margin}
 
 Еврейское кладбище Невеля расположено в городской черте на пересечении ул. Зеленой и Белодедова. Некрополь занимает площадь ок. 4,5 га, на момент лета 2026 г. значительная часть территории покрыта густой растительностью (деревья и кустарники), центральная часть территории -- заболочена. С востока на запад кладбище пересекает дорога, надгробия в этой части кладбища сохранились частично. В восточной части некрополя расположен военный мемориал и две братские могилы солдат Красной армии, которые используются для подзахоронений останков солдат, обнаруженных поисковиками.
 
@@ -223,7 +222,7 @@ include-after-body:
 ::: {.extra-padding}
 :::
 
-### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;" title="Карта"} [Карта]{.d-none .d-md-inline}
+### [{{< fa regular map size=sm title="Карта" >}}]{style="vertical-align: middle;"} [Карта]{.d-none .d-md-inline .extra-left-margin}
 
 ::::{.columns .reduced-intervals}
 
@@ -305,7 +304,7 @@ for_map |>
 ::: {.extra-padding}
 :::
 
-### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;" title="Фотогалерея"} [Фотогалерея]{.d-none .d-md-inline}
+### [{{< fa regular images size=sm title="Фотогалерея" >}}]{style="vertical-align: middle;"} [Фотогалерея]{.d-none .d-md-inline .extra-left-margin}
 
 ::: {layout-ncol=4}
 
@@ -327,7 +326,7 @@ for_map |>
 
 :::
 
-### [{{< fa solid download size=sm >}}]{style="vertical-align: middle;" title="Скачать"} [Cкачать]{.d-none .d-md-inline}
+### [{{< fa solid download size=sm title="Скачать" >}}]{style="vertical-align: middle;"} [Cкачать]{.d-none .d-md-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive .download-listing}
 ::: {.list-table .borderless header-rows=0 aligns="c,l,r"}
@@ -341,7 +340,7 @@ for_map |>
 :::
 ::::
 
-### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;" title="Права и использование"} [Права и использование]{.d-none .d-md-inline}
+### [{{< fa regular copyright size=sm title="Права и использование" >}}]{style="vertical-align: middle;"} [Права и использование]{.d-none .d-md-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
