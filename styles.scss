@@ -257,8 +257,9 @@ input.search.form-control:focus {
   box-shadow: inset 0 0 2px 0.1rem #dbae6336;
 }
 
-div.callout-note {
-  border-left-color: #DBAE63 !important;
+div.callout-tip {
+  border-left-color: #dbae63 !important;
+  background-color: #f9f9f9 !important;
 }
 
 body {
