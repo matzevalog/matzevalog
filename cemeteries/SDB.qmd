@@ -37,6 +37,8 @@ include-in-header:
 
       .reduced-intervals p { margin-bottom: 0; }
 
+      .extra-padding { padding-bottom: 0.4em }
+
       .button-intervals p {
         margin-top: 1.5em;
         margin-bottom: 0;
@@ -82,9 +84,8 @@ include-in-header:
             rgba(0, 0, 0, 0)
           ),
           url(../additional_images/SDB_banner.png);
-        background-size: contain; 
+        background-size: cover; 
         background-repeat: no-repeat;
-        aspect-ratio: 1920 / 360;
         min-height: 100px;
         background-position-y: top;
         margin-block-end: 0em;
@@ -179,7 +180,7 @@ include-in-header:
 
 :::: {.panel-tabset .shrunk-tabs}
 
-### [{{< fa circle-info size=sm >}}]{style="vertical-align: middle;" title="О кладбище"} [О кладбище]{.d-none .d-md-inline}
+### [{{< fa circle-info size=sm  title="О кладбище" >}}]{style="vertical-align: middle;"} [О кладбище]{.d-none .d-md-inline .extra-left-margin}
 
 Кладбище расположено на юго-западной окраине г. Стародуба в небольшой роще между ул. Совхозная и озером. По периметру некрополь обнесён земляным рвом, обозначающим его границы. Общая площадь участка составляет около 3 гектар, значительная часть территории покрыта зарослями деревьев и густого кустарника.
 
@@ -201,7 +202,10 @@ include-in-header:
 
 *Текст подготовил: М. Васильев*
 
-### [{{< fa regular map size=sm >}}]{style="vertical-align: middle;" title="Карта"} [Карта]{.d-none .d-md-inline}
+::: {.extra-padding}
+:::
+
+### [{{< fa regular map size=sm title="Карта" >}}]{style="vertical-align: middle;"} [Карта]{.d-none .d-md-inline .extra-left-margin}
 
 ::::{.columns}
 
@@ -285,12 +289,17 @@ for_map |>
                                                     position = "topright"))
 ```
 
+::: {.extra-padding}
+:::
 
-### [{{< fa regular images size=sm >}}]{style="vertical-align: middle;" title="Фотогалерея"} [Фотогалерея]{.d-none .d-md-inline}
+### [{{< fa regular images size=sm  title="Фотогалерея" >}}]{style="vertical-align: middle;"} [Фотогалерея]{.d-none .d-md-inline .extra-left-margin}
 
 *Материалы будут добавлены позже.*
 
-### [{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;" title="Каталог"} [Каталог]{.d-none .d-md-inline}
+::: {.extra-padding}
+:::
+
+### [{{< fa regular folder-open size=sm title="Каталог" >}}]{style="vertical-align: middle;"} [Каталог]{.d-none .d-md-inline .extra-left-margin}
 
 Исследование и каталогизация кладбища проведены в 2018 году в рамках [исследовательской полевой школы](https://sefer.ru/rus/education/educational_programmes/Summer/breansk_starodub.php), организованной Центром «Сэфер» и Институтом славяноведения РАН.
 
@@ -318,7 +327,7 @@ for_map |>
 :::
 :::
 
-### [{{< fa solid chart-column size=sm >}}]{style="vertical-align: middle;" title="Статистика"} [Статистика]{.d-none .d-md-inline}
+### [{{< fa solid chart-column size=sm title="Статистика" >}}]{style="vertical-align: middle;"} [Статистика]{.d-none .d-md-inline .extra-left-margin}
 
 [**Датировка**]{style="font-size: larger"}
 
@@ -345,7 +354,7 @@ for_map |>
 *Столбчатая вертикальная диаграмма с сортировкой по частотности*
 
 
-### [{{< fa regular copyright size=sm >}}]{style="vertical-align: middle;" title="Права и использование"} [Права и использование]{.d-none .d-md-inline}
+### [{{< fa regular copyright size=sm title="Права и использование" >}}]{style="vertical-align: middle;"} [Права и использование]{.d-none .d-md-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
