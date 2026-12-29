@@ -363,6 +363,10 @@ include-in-header:
       <style>
          .quarto-title {{ display: none; }}
 
+         #quarto-content>* {
+            padding-top: 0.4em;
+         }
+
          .custom-frame,
          .tab-content {{
             padding-bottom: 0.6em;
@@ -462,7 +466,7 @@ include-in-header:
 
 
 
-::: {{.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1.2em;"}}
+::: {{.reduced-intervals style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: 100%; gap: 0.6rem 1rem; margin-top: 0; margin-bottom: 1em;"}}
 
 ::: {{style="flex: 0 1 auto; min-width: 0; font-size: 1em;"}}
 [{Place2}](../cemeteries/{place_tag}.html) > {Number}
