@@ -98,10 +98,6 @@ include-in-header:
           padding-bottom: 0.6em;
       }
 
-      .nav-link {
-          font-size: small;
-      }
-
       pre > code.sourceCode > span {
           color: var(--bs-body-color);
           font-size: var(--bs-body-font-size);
@@ -178,7 +174,7 @@ include-after-body:
 :::
 
 ::: {style="flex: 0 0 auto;"}
-[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: baseline;"} Cмотреть каталог](../tombstones.qmd#category=c:QBA){.btn .btn-outline-info .btn-sm role="button"}
+[[{{< fa regular folder-open >}}] Cмотреть каталог](../tombstones.qmd#category=c:QBA){.btn .btn-outline-info .btn-sm role="button"}
 :::
 
 :::
@@ -201,8 +197,9 @@ include-after-body:
 
 :::: {.panel-tabset .shrunk-tabs}
 
-### [{{< fa circle-info size=sm title="О кладбище" >}}]{style="vertical-align: middle;"} [О кладбище]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa circle-info title="О кладбище" >}} [О кладбище]{.d-none .d-sm-inline .extra-left-margin}
 
+::: {.extra-padding}
 Центральное кладбище Красной слободы *(Qırmızı Qəsəbə)* расположено на возвышенности на левом берегу р. Кудиалчай и является старейшим из трёх еврейских некрополей Кубы. 
 
 Время основания кладбища неизвестно, однако, по всей видимости, совпадет с появлением крупной еврейской общины в Кубе в середине -- второй половине XVIII в. Самые ранние датированные стелы, сохранившиеся у южной границы кладбища, относятся к 1806--1814 гг. ([1112](../tombstones/QBA1112-I.html) и  [1158](../tombstones/QBA1158-I.html) в каталоге).
@@ -220,12 +217,11 @@ include-after-body:
 Обследование и полная каталогизация кладбища проведены в 2025 году в ходе [научно-исследовательской экспедиции](https://sefercenter.org/rus/education/educational_programmes/Summer/azerbaydzhan2025.php), организованной Центром «Сэфер» при поддержке фонда СТМЭГИ.
 
 *Текст подготовил: М. Васильев*
-
-::: {.extra-padding}
 :::
 
-### [{{< fa regular map size=sm title="Карта" >}}]{style="vertical-align: middle;"} [Карта]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular map title="Карта" >}} [Карта]{.d-none .d-sm-inline .extra-left-margin}
 
+::: {.extra-padding}
 ::::{.columns .reduced-intervals}
 
 ::: {.column style="width: 50%; text-align: left;"}
@@ -302,11 +298,9 @@ for_map |>
                     options = searchFeaturesOptions(zoom = 19,
                                                     position = "topright"))
 ```
-
-::: {.extra-padding}
 :::
 
-### [{{< fa regular images size=sm title="Фотогалерея" >}}]{style="vertical-align: middle;"} [Фотогалерея]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular images title="Фотогалерея" >}} [Фотогалерея]{.d-none .d-sm-inline .extra-left-margin}
 
 ::: {layout-ncol=4}
 
@@ -343,7 +337,7 @@ for_map |>
 ![Надгробие Гершона, сына Реувена Мизрахи (1815--1891) -- раввина Кубы и духовного лидера общины с 1853 по 1891 г.](../additional_images/QBA_16.JPG){group="my-gallery"}
 :::
 
-### [{{< fa regular folder-open size=sm title="Каталог" >}}]{style="vertical-align: middle;"} [Каталог]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular folder-open title="Каталог" >}} [Каталог]{.d-none .d-sm-inline .extra-left-margin}
 
 Исследование и каталогизация кладбища проведены в 2025 году в рамках [научно-исследовательской экспедиции](https://sefercenter.org/rus/education/educational_programmes/Summer/azerbaydzhan2025.php), организованной Центром «Сэфер» при поддержке фонда СТМЭГИ.
 
@@ -372,7 +366,7 @@ for_map |>
 
 :::
 
-### [{{< fa regular copyright size=sm title="Права и использование" >}}]{style="vertical-align: middle;"} [Права и использование]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular copyright title="Права и использование" >}} [Права и использование]{.d-none .d-sm-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
