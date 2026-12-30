@@ -203,7 +203,7 @@ include-in-header:
 ### {{< fa regular map title="Карта" >}} [Карта]{.d-none .d-sm-inline .extra-left-margin}
 
 ::: {.extra-padding}
-::: {.callout-tip appearance="simple" icon=false .li-intervals}
+::: {.callout-tip appearance="simple" icon=false}
 
 ## [{{< fa regular lightbulb size=1x >}}]{style="color: #dbae63"} [Как пользоваться картой]{.ms-1}
 
