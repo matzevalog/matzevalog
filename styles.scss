@@ -206,6 +206,12 @@ div.sourceCode {
 --bs-btn-bg: transparent;
 }
 
+a.btn,
+button.btn {
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
 .info-tooltip {
     color: var(--bs-link-color);
     cursor: help;
