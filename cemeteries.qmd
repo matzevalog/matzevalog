@@ -137,7 +137,7 @@ include-after-body:
 
 :::: {.panel-tabset .reduced-intervals}
 
-### [{{< fa table-cells-large size=sm title="Плиткой" >}}]{style="vertical-align: middle;"} [Плиткой]{.extra-left-margin}
+### {{< fa table-cells-large title="Плиткой" >}} [Плиткой]{.extra-left-margin}
 
 :::{#grid-view}
 :::
@@ -145,7 +145,7 @@ include-after-body:
 ::: {.extra-padding}
 :::
 
-### [{{< fa table-list size=sm title="Списком" >}}]{style="vertical-align: middle;"} [Списком]{.extra-left-margin}
+### {{< fa table-list title="Списком" >}} [Списком]{.extra-left-margin}
 
 ::: {.table-responsive}
 
