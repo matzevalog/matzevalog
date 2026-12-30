@@ -197,7 +197,7 @@ include-after-body:
 
 :::: {.panel-tabset .shrunk-tabs}
 
-### {{< fa circle-info title="О кладбище" >}} [О кладбище]{.d-none .d-sm-inline .extra-left-margin}
+### {{< fa circle-info title="О кладбище" >}} [О кладбище]{.d-none .d-sm-inline .text-nowrap .extra-left-margin}
 
 ::: {.extra-padding}
 Центральное кладбище Красной слободы *(Qırmızı Qəsəbə)* расположено на возвышенности на левом берегу р. Кудиалчай и является старейшим из трёх еврейских некрополей Кубы. 
