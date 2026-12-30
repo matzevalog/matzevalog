@@ -30,7 +30,7 @@ include-in-header:
          }
 
          .custom-frame {
-            padding: 0.6em;
+            padding-bottom: 0.6em;
          }
 
          .quarto-listing {
@@ -48,7 +48,6 @@ include-in-header:
 
          .quarto-listing-table thead { 
             color: #929292;
-            font-size: small;
             text-wrap: nowrap;         
          }
 
