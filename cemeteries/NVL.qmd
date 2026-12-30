@@ -59,10 +59,6 @@ include-in-header:
           padding-bottom: 0.6em;
       }
 
-      .nav-link {
-          font-size: small;
-      }
-
       pre > code.sourceCode > span {
           color: var(--bs-body-color);
           font-size: var(--bs-body-font-size);
@@ -178,7 +174,7 @@ include-after-body:
 :::
 
 ::: {style="flex: 0 0 auto;"}
-[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: baseline;"} Cмотреть каталог](../tombstones.qmd#category=c:NVL){.btn .btn-outline-info .btn-sm role="button"}
+[[{{< fa regular folder-open >}}] Cмотреть каталог](../tombstones.qmd#category=c:NVL){.btn .btn-outline-info .btn-sm role="button"}
 :::
 
 :::
@@ -201,8 +197,9 @@ include-after-body:
 
 :::: {.panel-tabset .shrunk-tabs}
 
-### [{{< fa circle-info size=sm title="О кладбище" >}}]{style="vertical-align: middle;"} [О кладбище]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa circle-info title="О кладбище" >}} [О кладбище]{.d-none .d-sm-inline .extra-left-margin}
 
+::: {.extra-padding}
 Еврейское кладбище Невеля расположено в городской черте на пересечении ул. Зеленой и Белодедова. Некрополь занимает площадь ок. 4,5 га, на момент лета 2026 г. значительная часть территории покрыта густой растительностью (деревья и кустарники), центральная часть территории -- заболочена. С востока на запад кладбище пересекает дорога, надгробия в этой части кладбища сохранились частично. В восточной части некрополя расположен военный мемориал и две братские могилы солдат Красной армии, которые используются для подзахоронений останков солдат, обнаруженных поисковиками.
 
 Самые ранние надгробия невельского кладбища датируются 1820-ми гг. С этого периода территория некрополя непрерывно использовалась еврейской общиной Невеля. Захоронения на кладбище и продолжается по сей день, кладбище является действующим и используется для новых захоронений и подзахоронений.
@@ -218,12 +215,11 @@ include-after-body:
 В электронном каталоге, подготовленном по результатам первой экспедиции, доступны подробные сведения о каждом надгробии, а также карта кладбища в онлайн- и pdf-форматах. Материалы предоставлены для публикации Центром «Сэфер».
 
 *Текст подготовила: А. Киселева*
-
-::: {.extra-padding}
 :::
 
-### [{{< fa regular map size=sm title="Карта" >}}]{style="vertical-align: middle;"} [Карта]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular map title="Карта" >}} [Карта]{.d-none .d-sm-inline .extra-left-margin}
 
+::: {.extra-padding}
 ::::{.columns .reduced-intervals}
 
 ::: {.column style="width: 50%; text-align: left;"}
@@ -300,11 +296,9 @@ for_map |>
                     options = searchFeaturesOptions(zoom = 19,
                                                     position = "topright"))
 ```
-
-::: {.extra-padding}
 :::
 
-### [{{< fa regular images size=sm title="Фотогалерея" >}}]{style="vertical-align: middle;"} [Фотогалерея]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular images title="Фотогалерея" >}} [Фотогалерея]{.d-none .d-sm-inline .extra-left-margin}
 
 ::: {layout-ncol=4}
 
@@ -326,7 +320,7 @@ for_map |>
 
 :::
 
-### [{{< fa solid download size=sm title="Скачать" >}}]{style="vertical-align: middle;"} [Cкачать]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa solid download title="Скачать" >}} [Cкачать]{.d-none .d-sm-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive .download-listing}
 ::: {.list-table .borderless header-rows=0 aligns="c,l,r"}
@@ -340,7 +334,7 @@ for_map |>
 :::
 ::::
 
-### [{{< fa regular copyright size=sm title="Права и использование" >}}]{style="vertical-align: middle;"} [Права и использование]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular copyright title="Права и использование" >}} [Права и использование]{.d-none .d-sm-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
