@@ -222,20 +222,16 @@ include-after-body:
 ### {{< fa regular map title="Карта" >}} [Карта]{.d-none .d-sm-inline .extra-left-margin}
 
 ::: {.extra-padding}
-::::{.columns .reduced-intervals}
+::: {.callout-tip appearance="simple" icon=false}
 
-::: {.column style="width: 50%; text-align: left;"}
-**Онлайн--карта**
+## [{{< fa regular lightbulb size=1x >}}]{style="color: #dbae63"} [Как пользоваться картой]{.ms-1}
+
+:::{.ms-1}
+- Нажмите {{< fa layer-group >}} для выбора слоя карты (спутник/схема) и типа отображаемых памятников
+- Нажмите {{< fa magnifying-glass >}} для поиска памятника по номеру
 :::
 
-::: {.column style="width: 50%; text-align: right;"}
-[[{{< fa regular file-pdf size=sm >}}]{style="vertical-align: baseline"} Скачать pdf-карту](../data/QBA_map.pdf){.btn .btn-outline-info .btn-sm role="button"}
 :::
-
-::::
-
-- Нажмите [{{< fa layer-group size=sm >}}]{style="vertical-align: middle;"} чтобы выбрать вид карты и тип отображаемых памятников
-- Нажмите [{{< fa magnifying-glass size=sm >}}]{style="vertical-align: middle;"} для поиска памятника по номеру
 
 ```{r}
 #| fig-height: 9
