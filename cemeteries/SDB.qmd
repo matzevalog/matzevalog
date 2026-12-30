@@ -39,8 +39,6 @@ include-in-header:
 
       .extra-padding { padding-bottom: 0.4em }
 
-      .li-intervals li { margin-bottom: 0.6em; }
-
       .button-intervals p {
         margin-top: 1.5em;
         margin-bottom: 0;
@@ -207,10 +205,12 @@ include-in-header:
 ::: {.extra-padding}
 ::: {.callout-tip appearance="simple" icon=false .li-intervals}
 
-## [{{< fa regular lightbulb size=1x >}}]{style="color: #dbae63"} Как работать с картой
+## [{{< fa regular lightbulb size=1x >}}]{style="color: #dbae63"} [Как пользоваться картой]{.ms-1}
 
-- Нажмите [{{< fa layer-group size=sm >}}]{style="vertical-align: middle;"} чтобы выбрать вид карты и тип отображаемых памятников
-- Нажмите [{{< fa magnifying-glass size=sm >}}]{style="vertical-align: middle;"} для поиска памятника по номеру
+:::{.ms-1}
+- Нажмите {{< fa layer-group >}} для выбора слоя карты (спутник/схема) и типа отображаемых памятников
+- Нажмите {{< fa magnifying-glass >}} для поиска памятника по номеру
+:::
 
 :::
 
