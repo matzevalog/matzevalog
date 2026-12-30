@@ -55,10 +55,6 @@ include-in-header:
           padding-bottom: 0.6em;
       }
 
-      .nav-link {
-          font-size: small;
-      }
-
       .panel-tabset { margin-top: 2em; }
 
       div.quarto-layout-panel { margin-bottom: 0; }
@@ -159,7 +155,7 @@ include-in-header:
 :::
 
 ::: {style="flex: 0 0 auto;"}
-[[{{< fa regular folder-open size=sm >}}]{style="vertical-align: middle;"} Cмотреть каталог](../tombstones.qmd#category=c:SDB){.btn .disabled .btn-outline-info .btn-sm role="button"}
+[{{< fa regular folder-open >}} Cмотреть каталог](../tombstones.qmd#category=c:SDB){.btn .disabled .btn-outline-info .btn-sm role="button"}
 :::
 
 :::
@@ -182,8 +178,9 @@ include-in-header:
 
 :::: {.panel-tabset .shrunk-tabs}
 
-### [{{< fa circle-info size=sm  title="О кладбище" >}}]{style="vertical-align: middle;"} [О кладбище]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa circle-info title="О кладбище" >}} [О кладбище]{.d-none .d-sm-inline .extra-left-margin}
 
+::: {.extra-padding}
 Кладбище расположено на юго-западной окраине г. Стародуба в небольшой роще между ул. Совхозная и озером. По периметру некрополь обнесён земляным рвом, обозначающим его границы. Общая площадь участка составляет около 3 гектар, значительная часть территории покрыта зарослями деревьев и густого кустарника.
 
 В ходе инвентаризации на кладбище выявлено свыше 790 надгробий и их фрагментов, 80% из которых расположены в его центральной и южной частях и датируются 1870--1920 гг. Датировка сохранившихся памятников указывает на то, что заполнение кладбища происходило с севера на юг. Ряды, ориентированные с запада на восток, прослеживаются только в южной части некрополя, тогда как в наиболее старой северной части сохранились лишь небольшие редкие группы или отдельно стоящие надгробия. Самый ранний из обнаруженных памятников датируется 1847 г., последнее захоронение сделано в 2011 г. (по состоянию на 2018 г.).
@@ -203,12 +200,11 @@ include-in-header:
 Каталогизация и геодезическая съёмка кладбища выполнены в августе 2018 г. в рамках [исследовательской полевой школы](https://sefer.ru/rus/education/educational_programmes/Summer/breansk_starodub.php) Центра «Сэфер» в Брянской области.
 
 *Текст подготовил: М. Васильев*
-
-::: {.extra-padding}
 :::
 
-### [{{< fa regular map size=sm title="Карта" >}}]{style="vertical-align: middle;"} [Карта]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular map title="Карта" >}} [Карта]{.d-none .d-sm-inline .extra-left-margin}
 
+::: {.extra-padding}
 ::: {.callout-tip appearance="simple" icon=false .li-intervals}
 
 ## [{{< fa regular lightbulb size=1x >}}]{style="color: #dbae63"} Как работать с картой
@@ -280,19 +276,17 @@ for_map |>
                     options = searchFeaturesOptions(zoom = 19,
                                                     position = "topright"))
 ```
-
-::: {.extra-padding}
 :::
 
-### [{{< fa regular images size=sm  title="Фотогалерея" >}}]{style="vertical-align: middle;"} [Фотогалерея]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular images title="Фотогалерея" >}} [Фотогалерея]{.d-none .d-sm-inline .extra-left-margin}
 
+::: {.extra-padding}
 *Материалы будут добавлены позже.*
-
-::: {.extra-padding}
 :::
 
-### [{{< fa regular folder-open size=sm title="Каталог" >}}]{style="vertical-align: middle;"} [Каталог]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular folder-open title="Каталог" >}} [Каталог]{.d-none .d-sm-inline .extra-left-margin}
 
+::: {.extra-padding}
 Исследование и каталогизация кладбища проведены в 2018 году в рамках [исследовательской полевой школы](https://sefer.ru/rus/education/educational_programmes/Summer/breansk_starodub.php), организованной Центром «Сэфер» и Институтом славяноведения РАН.
 
 Работа по каталогизации включала комплексное описание всех сохранившихся надгробных памятников, а также выполнение геодезической съёмки некрополя. В электронном каталоге, подготовленном по результатам экспедиции, доступны подробные сведения о каждом надгробии, а также карта кладбища в онлайн- и pdf-форматах. 
@@ -319,11 +313,11 @@ for_map |>
 :::
 :::
 
-::: {.extra-padding}
 :::
 
-### [{{< fa solid chart-column size=sm title="Статистика" >}}]{style="vertical-align: middle;"} [Статистика]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa solid chart-column title="Статистика" >}} [Статистика]{.d-none .d-sm-inline .extra-left-margin}
 
+::: {.extra-padding}
 **Датировка**\
 *Столбчатая горизонтальная диаграмма по десятилетиям с отображением доли муж. и жен. памятников*
 
@@ -341,11 +335,9 @@ for_map |>
 
 **Виды декора**\
 *Столбчатая вертикальная диаграмма с сортировкой по частотности*
-
-::: {.extra-padding}
 :::
 
-### [{{< fa regular copyright size=sm title="Права и использование" >}}]{style="vertical-align: middle;"} [Права и использование]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa regular copyright title="Права и использование" >}} [Права и использование]{.d-none .d-sm-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
