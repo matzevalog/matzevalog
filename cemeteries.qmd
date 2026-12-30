@@ -96,7 +96,6 @@ include-in-header:
 
           .quarto-listing-table thead { 
               color: #929292;
-              font-size: small;
               text-wrap: nowrap;               
           }
 
