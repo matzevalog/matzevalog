@@ -174,7 +174,7 @@ include-after-body:
 :::
 
 ::: {style="flex: 0 0 auto;"}
-[[{{< fa regular folder-open >}}] Cмотреть каталог](../tombstones.qmd#category=c:NVL){.btn .btn-outline-info .btn-sm role="button"}
+[{{< fa regular folder-open >}} Cмотреть каталог](../tombstones.qmd#category=c:NVL){.btn .btn-outline-info .btn-sm role="button"}
 :::
 
 :::
