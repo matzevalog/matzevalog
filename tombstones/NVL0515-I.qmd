@@ -42,10 +42,6 @@ include-in-header:
             background-color: rgba(0, 0, 0, 0.04) !important;
          }
 
-         .nav-link {
-            font-size: small;
-         }
-
          table, table tr, table th, table td {
             border: none !important;
             border-bottom: none !important;
@@ -205,7 +201,7 @@ knitr::include_graphics("../images/NVL0515.jpg")
 
 ::: {.panel-tabset .shrunk-tabs}
 
-#### [{{< fa solid align-center size=sm title="Эпитафия" >}}]{style="vertical-align: middle;"} [Эпитафия]{.d-none .d-md-inline .extra-left-margin}
+#### {{< fa solid align-center title="Эпитафия" >}} [Эпитафия]{.d-none .d-sm-inline .extra-left-margin}
 
 ```{r}
 tibble(`Оригинал` = "פˇנ
@@ -261,7 +257,7 @@ tibble(`Оригинал` = "פˇנ
 :::
 ::::
 
-#### [{{< fa solid monument size=sm title="Памятник" >}}]{style="vertical-align: middle;"} [Памятник]{.d-none .d-md-inline .extra-left-margin}
+#### {{< fa solid monument title="Памятник" >}} [Памятник]{.d-none .d-sm-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
@@ -286,7 +282,7 @@ tibble(`Оригинал` = "פˇנ
 :::
 ::::
 
-#### [{{< fa solid box-archive size=sm title="Источник" >}}]{style="vertical-align: middle;"} [Источник]{.d-none .d-md-inline .extra-left-margin}
+#### {{< fa solid box-archive title="Источник" >}} [Источник]{.d-none .d-sm-inline .extra-left-margin}
 
 :::: {.custom-table-wrap .table-responsive}
 ::: {.list-table .borderless header-rows=0 aligns="l,l" tbl-colwidths="[21,79]"}
@@ -308,7 +304,7 @@ tibble(`Оригинал` = "פˇנ
 :::
 ::::
 
-#### [{{< fa solid quote-right size=sm title="Ссылка для цитирования" >}}]{style="vertical-align: middle;"} [Ссылка для цитирования]{.d-none .d-md-inline .extra-left-margin}
+#### {{< fa solid quote-right title="Ссылка для цитирования" >}} [Ссылка для цитирования]{.d-none .d-sm-inline .extra-left-margin}
 
 ::: {.table-responsive}
 ```{.default .code-overflow-wrap}
