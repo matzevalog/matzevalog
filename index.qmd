@@ -124,20 +124,20 @@ include-in-header:
 
 ::: {.panel-tabset .shrunk-tabs}
 
-### {{< fa solid globe title="Онлайн" >}} [Онлайн]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa solid globe title="Онлайн" >}} [Онлайн]{.d-none .d-sm-inline .extra-left-margin}
 
 ::: {.table-responsive .reduced-intervals}
 [«Мацевалог»](https://matzevalog.github.io/matzevalog) или [«Мацевалог: корпус еврейской надгробной эпиграфики»](https://matzevalog.github.io/matzevalog)
 :::
 
-### {{< fa solid book title="Печатные издания" >}} [Печатные издания]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa solid book title="Печатные издания" >}} [Печатные издания]{.d-none .d-sm-inline .extra-left-margin}
 
 ::: {.table-responsive .reduced-intervals}
 Мороз, Г. А., Васильев, М. Е. (2026). Мацевалог: корпус еврейской надгробной эпиграфики
 (v1.0.0). Москва. - DOI: 10.5281/zenodo.21841442. - URL: https://matzevalog.github.io/matzevalog (дата обращения: ДД.ММ.ГГГГ).
 :::
 
-### {{< fa file-code title="BibTeX формат" >}} [BibTeX формат]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa file-code title="BibTeX" >}} [BibTeX]{.d-none .d-sm-inline .extra-left-margin}
 
 ::: {.table-responsive}
 ```{.default .code-overflow-wrap style="margin-bottom: 0"}
@@ -159,7 +159,7 @@ include-in-header:
 
 ::: {.panel-tabset .shrunk-tabs}
 
-### {{< fa solid globe title="Онлайн" >}} [Онлайн]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa solid globe title="Онлайн" >}} [Онлайн]{.d-none .d-sm-inline .extra-left-margin}
 
 ::: {.table-responsive .reduced-intervals}
 Ссылка на каталог:
@@ -173,7 +173,7 @@ include-in-header:
 <https://matzevalog.github.io/matzevalog/tombstones/QBA1021-I.html>
 :::
 
-### {{< fa solid book title="Печатные издания" >}} [Печатные издания]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa solid book title="Печатные издания" >}} [Печатные издания]{.d-none .d-sm-inline .extra-left-margin}
 
 ::: {.table-responsive .reduced-intervals}
 Каталог еврейского кладбища г. Стародуба / Архив полевых исследований Центра «Сэфер» // Мацевалог: корпус еврейской надгробной эпиграфики (v1.0.0) / ред.-сост. М.Е. Васильев, Г.А. Мороз. – DOI: 10.5281/zenodo.21841442. – URL: http://matzevalog.github.io/matzevalog/сеmeteries/SDB.html (дата обращения: ДД.ММ.ГГГГ).
