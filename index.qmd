@@ -137,7 +137,7 @@ include-in-header:
 (v1.0.0). Москва. - DOI: 10.5281/zenodo.21841442. - URL: https://matzevalog.github.io/matzevalog (дата обращения: ДД.ММ.ГГГГ).
 :::
 
-### {{< fa file-code title="BibTeX формат" >}}] [BibTeX формат]{.d-none .d-md-inline .extra-left-margin}
+### {{< fa file-code title="BibTeX формат" >}} [BibTeX формат]{.d-none .d-md-inline .extra-left-margin}
 
 ::: {.table-responsive}
 ```{.default .code-overflow-wrap style="margin-bottom: 0"}
